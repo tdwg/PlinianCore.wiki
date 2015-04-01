@@ -13,7 +13,7 @@
           * [[HabitatAndDistribution|HabitatAndDistribution]]
           * [[DemographyAndThreat|DemographyAndThreat]]
           * [[UsesManagementAndConservation|UsesManagementAndConservation]]
-          * [[associated_Party|MetadataClass]]
+          * [[associated_Party|https://github.com/PlinianCore/Documentation/wiki/MetadataClass#associated-party]]
           * [[AncillaryData|AncillaryData]]
        - [[AncillaryData|AncillaryData]]
 * [[About|About]]
