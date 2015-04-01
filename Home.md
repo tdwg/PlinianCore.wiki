@@ -6,11 +6,11 @@
 
 > <b>Application profiles already defined:</b>
 
-> <b>- For the <a href='http://www.sibcolombia.net/'>SIB-COLOMBIA</a>:</b>https://pliniancore.googlecode.com/svn/trunk/xsd/ap/PliC3.2_AP_SIB-COLOMBIA.xsd
+> <b>- <a href='http://www.sibcolombia.net/'>SIB-COLOMBIA</a>:</b>https://pliniancore.googlecode.com/svn/trunk/xsd/ap/PliC3.2_AP_SIB-COLOMBIA.xsd
 
-> <b>- For the <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> https://pliniancore.googlecode.com/svn/trunk/xsd/ap/PliC3.2_AP_CONABIO.xsd
+> <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> https://pliniancore.googlecode.com/svn/trunk/xsd/ap/PliC3.2_AP_CONABIO.xsd
 
-> <b>- For the <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  https://pliniancore.googlecode.com/svn/trunk/xsd/ap/PliC3.2_AP_MAGRAMA.xsd
+> <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  https://pliniancore.googlecode.com/svn/trunk/xsd/ap/PliC3.2_AP_MAGRAMA.xsd
 
 > <b>Unstructured Documentation:</b> http://purl.org/pliniancore/doc/
 
