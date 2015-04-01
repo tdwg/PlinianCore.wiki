@@ -1,3 +1,3 @@
 **Index**
-* [[Wiki home|Home]]
+* [[Wiki home|ProjectHome]]
 * [[About|About]]
