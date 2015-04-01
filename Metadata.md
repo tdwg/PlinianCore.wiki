@@ -2,7 +2,7 @@
 
 Information about the collections of records.
 
-**Class:** https://github.com/mcubillos/pliniancore/blob/wiki/MetadataClass.md
+**Class:**  https://github.com/PlinianCore/Documentation/wiki/MetadataClass.md
 
 <h3><b>Legend:</b></h3>
 
