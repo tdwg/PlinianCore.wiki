@@ -9,7 +9,7 @@
 > <b>- <a href='http://www.sibcolombia.net/'>SIB_COLOMBIA</a>:</b>
 [AP_SIB-COLOMBIA_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_SIB-COLOMBIA.xsd)
 
-> <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> https://pliniancore.googlecode.com/svn/trunk/xsd/ap/PliC3.2_AP_CONABIO.xsd
+> <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> [AP_CONABIO_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_CONABIO.xsd)
 
 > <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  https://pliniancore.googlecode.com/svn/trunk/xsd/ap/PliC3.2_AP_MAGRAMA.xsd
 
