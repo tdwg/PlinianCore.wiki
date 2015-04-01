@@ -2,7 +2,7 @@
 
 > <a href='http://purl.org/pliniancore/About'>About Plinian Core</a>
 
-> <b>New Abstract model release:</b> https://pliniancore.googlecode.com/svn/trunk/xsd/PlinianCore_AbstractModel_v3.2.xsd
+> <b>New Abstract model release:</b> https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/PlinianCore_AbstractModel_v3.2.xsd
 
 > <b>Application profiles already defined:</b>
 
