@@ -1,3 +1,3 @@
 <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
 
-**Quick Reference:** https://github.com/mcubillos/pliniancore/blob/wiki/UsesManagementAndConservationClass.md
+**Quick Reference:** [UsesManagementAndConservationClass] (https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass)
