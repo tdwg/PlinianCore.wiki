@@ -14,13 +14,13 @@ Basic information to identify the record.
 
 > A unique identifier inside the database, for the species record.
 
-> <b>Class:</b> https://github.com/PlinianCore/Documentation/wiki/NormalString
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # taxonConceptID #
 
 > <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
 
-> <b>Quick Reference:</b>http://rs.tdwg.org/dwc/terms/taxonConceptID
+> <b>Quick Reference:</b> http://rs.tdwg.org/dwc/terms/taxonConceptID
 
 > An identifier for the taxonomic concept to which the record refers - not for the nomenclatural details of a taxon.
 
@@ -41,7 +41,7 @@ Basic information to identify the record.
 
 > General description of the taxon. This concept could point out any information about the taxon.  Its main goal is summarize the most relevant  or attractive characteristics of this taxon to the general public.
 
-> <b>Class:</b> https://github.com/PlinianCore/Documentation/wiki/NormalString
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 <h2>Legend:**</h2>**
 
