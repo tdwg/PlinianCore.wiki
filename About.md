@@ -12,8 +12,8 @@ Based on the poster presented at TDWG 2013. Fiorenze http://purl.org/pliniancore
 
 > Plinian Core design requirements included to be  easy to use, self-contained, able to support  data integration from multiple databases, and ability to handle different levels of granularity. The current version of Plinian Core specifically supports species pages publication reasonably well, it is structured in 18 classes (i.e. complex elements) and it is well-documented:
 
-> •	Abstract Model: (https://purl.org/pliniancore/am_v3.1)<br>
-<blockquote>•	Application Profile (<a href='https://purl.org/pliniancore/ap_v3.1'>https://purl.org/pliniancore/ap_v3.1</a>)<br></blockquote>
+ •	Abstract Model: (https://purl.org/pliniancore/am_v3.1)<br>
+ •	Application Profile (<a ref='https://purl.org/pliniancore/ap_v3.1'>https://purl.org/pliniancore/ap_v3.1</a>)<br>
 
 
 <blockquote>Plinian Core is currently used by the institutions mentioned above and the Chilean Ministry of Environment. Now we aim to make Plinian Core a truly global standard by bringing together teams and institutions from all over the world under the umbrella of TDWG.</blockquote>
