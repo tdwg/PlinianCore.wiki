@@ -1,6 +1,6 @@
 <h1><b>Plinian Core 3</b></h1> Plinian Core is a standard oriented to share species level information. Its hierarchical schema allows to develop species data sheets that can be shown in websites.
 
->
+
 > [About Plinian Core] (https://github.com/PlinianCore/Documentation/wiki/About)
 
 > <b>New Abstract model release:</b> [Abstract Model v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/PlinianCore_AbstractModel_v3.2.xsd)
@@ -12,7 +12,7 @@
 
 > <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> [AP_CONABIO_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_CONABIO.xsd)
 
-> <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  https://pliniancore.googlecode.com/svn/trunk/xsd/ap/PliC3.2_AP_MAGRAMA.xsd
+> <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  [AP_MAGRAMA_V3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_MAGRAMA.xsd)
 
 > <b>Unstructured Documentation:</b> http://purl.org/pliniancore/doc/
 
