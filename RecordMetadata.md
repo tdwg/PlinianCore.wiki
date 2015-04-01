@@ -43,7 +43,7 @@
 
 > Number and date of the current version.
 
-> <b>Class:</b> [VersionClass] (https://github.com/mcubillos/pliniancore/blob/wiki/VersionClass)
+> <b>Class:</b> [VersionClass] (https://github.com/PlinianCore/Documentation/wiki/VersionClass)
 
 > # Revision #
 
