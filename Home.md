@@ -19,7 +19,7 @@
 Below, you can see a structure that can  be used it to look at the elements that make up Plinian Core 3.
 
 
-<h2><b>- Elements:</b></h2>
+<h2><b>- List of elements:</b></h2>
   * [Plinian Core Elements](PlinianCore_Elements.md)
     * [Dataset](DataSet.md)
       * [Metadata](Metadata.md)
@@ -69,7 +69,7 @@ Now, you can see a legend of the properties of the elements.
 |<img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />|minOccurs=0 maxOccurs=unbounded|
 |<img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />|minOccurs=1 maxOccurs=unbounded|
 
-<h2><b>- Classes:</b></h2>
+<h2><b>- List of classes:</b></h2>
 
 In this structure you can see all the classes that are defined in Plinian Core 3:
 
