@@ -4,6 +4,6 @@
     * [[Dataset|Dataset]]
        - [[Metadata|Metadata]]
        - [[TaxonRecord|TaxonRecordClass]]
-          + [[BaseElements|BaseElements]]
+          * [[BaseElements|BaseElements]]
        - [[AncillaryData|AncillaryData]]
 * [[About|About]]
