@@ -1,5 +1,6 @@
 <h1><b>Plinian Core 3</b></h1> Plinian Core is a standard oriented to share species level information. Its hierarchical schema allows to develop species data sheets that can be shown in websites.
-<br>
+
+>
 > [About Plinian Core] (https://github.com/PlinianCore/Documentation/wiki/About)
 
 > <b>New Abstract model release:</b> [Abstract Model v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/PlinianCore_AbstractModel_v3.2.xsd)
