@@ -21,7 +21,7 @@ Information about the collections of records.
 
 > The URI of an icon/logo symbolizing the project.
 
-> <b>e.g.</b> www.unex.es/theme/unex\_theme/theme\_img/img\_logo.png
+> <b>e.g.</b> http://www.unex.es/theme/nuevo_tema/common/images/logo_60.png
 
 > <b>Class:</b> xs:anyURY
 
