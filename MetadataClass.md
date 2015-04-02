@@ -36,7 +36,7 @@ Information about the collections of records.
 
 <blockquote><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></blockquote>
 
-<blockquote><b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)</blockquote>
+<b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 </blockquote>
 
