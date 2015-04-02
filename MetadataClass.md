@@ -31,14 +31,14 @@ Information about the collections of records.
 
 > Information about the data set provenance.
 
-<blockquote>
-<blockquote><h2>Name</h2></blockquote>
+>
+><h2>Name</h2>
 
-<blockquote><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></blockquote>
+><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
-<b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+><b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
-</blockquote>
+>
 
 <blockquote>
 <blockquote><h2>URI</h2></blockquote>
