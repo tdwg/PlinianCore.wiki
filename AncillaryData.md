@@ -2,4 +2,4 @@
 
 The AncillaryData element contains information that could be an image, an audio, a list of references, a list of agents, rights, license...related with the element that they belong.
 
-<b>Class:</b> https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass
+<b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
