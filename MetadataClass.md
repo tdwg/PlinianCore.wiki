@@ -13,7 +13,7 @@ Information about the collections of records.
 
 > An identifier for the set of data.
 
-> <b>Class:</b> https://github.com/PlinianCore/Documentation/wiki/NormalString.md
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # Icon URI #
 
