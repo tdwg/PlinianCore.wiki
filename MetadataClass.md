@@ -38,16 +38,11 @@ Information about the collections of records.
 
 >><b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
->>
+>><h2>URI</h2>
 
-<blockquote>
-<blockquote><h2>URI</h2></blockquote>
+>><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
 
-<blockquote><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></blockquote>
-
-<blockquote><b>Class:</b> xs:anyURY</blockquote>
-
-</blockquote>
+>><b>Class:</b> xs:anyURY
 
 > # associated Party #
 
