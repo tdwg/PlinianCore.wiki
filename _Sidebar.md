@@ -18,3 +18,5 @@
        - [[AncillaryData|AncillaryData]]
 * [[Plinian Core Classes|PlinianCore_Classes]]
 * [[About|About]]
+* [[Examples|Examples]]
+*[[Resources|Resources]]
