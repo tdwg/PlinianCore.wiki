@@ -12,32 +12,32 @@ Based on the poster presented at TDWG 2013. Fiorenze http://purl.org/pliniancore
 
 > Plinian Core design requirements included to be  easy to use, self-contained, able to support  data integration from multiple databases, and ability to handle different levels of granularity. The current version of Plinian Core specifically supports species pages publication reasonably well, it is structured in 18 classes (i.e. complex elements) and it is well-documented:
 
- •	Abstract Model: (https://purl.org/pliniancore/am_v3.1)<br>
- •	Application Profile (<a ref='https://purl.org/pliniancore/ap_v3.1'>https://purl.org/pliniancore/ap_v3.1</a>)<br>
+> * Abstract Model: (https://purl.org/pliniancore/am_v3.1)<br>
+> * Application Profile (<a ref='https://purl.org/pliniancore/ap_v3.1'>https://purl.org/pliniancore/ap_v3.1</a>)<br>
 
 
-<blockquote>Plinian Core is currently used by the institutions mentioned above and the Chilean Ministry of Environment. Now we aim to make Plinian Core a truly global standard by bringing together teams and institutions from all over the world under the umbrella of TDWG.</blockquote>
+> Plinian Core is currently used by the institutions mentioned above and the Chilean Ministry of Environment. Now we aim to make Plinian Core a truly global standard by bringing together teams and institutions from all over the world under the umbrella of TDWG.
 
 
 <h1>History</h1>
 
 
-<blockquote>A previous version of Plinian Core, know as “Plinian Core Flat”, consisted  of a plain list of elements to represent the information associated to any given taxon. Limitations of this approach were evident and a new development was impulse to overcome them.</blockquote>
+>A previous version of Plinian Core, know as “Plinian Core Flat”, consisted  of a plain list of elements to represent the information associated to any given taxon. Limitations of this approach were evident and a new development was impulse to overcome them.
 
 
-<blockquote>As a result of the process started in 2012, a new version, Plinian Core v3.1 was defined. This  provides more flexibility to fully represent the information of a species in a variety of scenarios. New elements to deal with aspects such as IPR, related resources, referenced, etc. were introduced, and elements already included were better-defined and documented.</blockquote>
+>As a result of the process started in 2012, a new version, Plinian Core v3.1 was defined. This  provides more flexibility to fully represent the information of a species in a variety of scenarios. New elements to deal with aspects such as IPR, related resources, referenced, etc. were introduced, and elements already included were better-defined and documented.
 
-<blockquote><img src='http://img138.imageshack.us/img138/36/wpkg.jpg' /></blockquote>
+><img src='http://img138.imageshack.us/img138/36/wpkg.jpg' />
 
 
-<blockquote>Other new features are the possibility to represent each element in unstructured or structured terms,  and attach provenance, references, or license information to them.</blockquote>
+>Other new features are the possibility to represent each element in unstructured or structured terms,  and attach provenance, references, or license information to them.
 
-<blockquote><img src='http://img46.imageshack.us/img46/8936/no02.jpg' /></blockquote>
+><img src='http://img46.imageshack.us/img46/8936/no02.jpg' />
 
 
 <h1>Other standards</h1>
 
-<blockquote>Plinian Core v3.1 incorporates a number of elements already defined within standards in use. This is an important consideration in advancing towards robust semantic web architecture for biodiversity information. The following table depicts the relationships between other standards and the elements used by Plinian Core v3.1:</blockquote>
+>Plinian Core v3.1 incorporates a number of elements already defined within standards in use. This is an important consideration in advancing towards robust semantic web architecture for biodiversity information. The following table depicts the relationships between other standards and the elements used by Plinian Core v3.1:
 
 
 <table><thead><th>Standard</th><th>List of elements</th><th>url</th></thead><tbody>
@@ -53,17 +53,17 @@ Based on the poster presented at TDWG 2013. Fiorenze http://purl.org/pliniancore
 
 <h1>Application Profile</h1>
 
-<blockquote>As the Plinian Core Abstract Model would be impractical to implement, a generic application Profile –intended for production implementations, including GBIF’s IPT--  was developed. Besides, species information gathered under previous versions of Plinian Core can be easily imported into the new application profile.</blockquote>
+>As the Plinian Core Abstract Model would be impractical to implement, a generic application Profile –intended for production implementations, including GBIF’s IPT--  was developed. Besides, species information gathered under previous versions of Plinian Core can be easily imported into the new application profile.
 
-<blockquote><img src='http://img600.imageshack.us/img600/6194/x9u4.jpg'></blockquote>
+><img src='http://img600.imageshack.us/img600/6194/x9u4.jpg'>
 
-<blockquote>The use of controlled vocabularies is recommended in Plinian Core v3.1 for many elements. A controlled vocabulary will improve datasets interoperability and allow final users to search for detailed information from all structured fields.</blockquote>
+>The use of controlled vocabularies is recommended in Plinian Core v3.1 for many elements. A controlled vocabulary will improve datasets interoperability and allow final users to search for detailed information from all structured fields.
 
 
 <h1>Data Flow</h1>
 
-<blockquote><img src='http://img12.imageshack.us/img12/7862/zoxa.jpg' /></blockquote>
+><img src='http://img12.imageshack.us/img12/7862/zoxa.jpg' />
 
 <h1>Future directions</h1>
 
-<blockquote>Species data is crucial for a large number of users, including decision makers worldwide. Therefore it is central to made data available in better-structured ways; thus, we aim to make Plinian Core the product of a wider and more diverse community, embedded in the processes of TDWG. This will definitely introduce some complexity in the decision-making processes, but we are also confident that the outcome will be more robust and usable for a wider community. We count on all interested parties in this new phase of Plinian Core.
+>Species data is crucial for a large number of users, including decision makers worldwide. Therefore it is central to made data available in better-structured ways; thus, we aim to make Plinian Core the product of a wider and more diverse community, embedded in the processes of TDWG. This will definitely introduce some complexity in the decision-making processes, but we are also confident that the outcome will be more robust and usable for a wider community. We count on all interested parties in this new phase of Plinian Core.
