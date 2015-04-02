@@ -19,4 +19,5 @@
 * [[Plinian Core Classes|PlinianCore_Classes]]
 * [[About|About]]
 * [[Examples|Examples]]
-*[[Resources|Resources]]
+   - [[Plinian core & IPT| PlinianCore&IPT]]
+* [[Resources|Resources]]
