@@ -25,7 +25,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > # Ancillary Data #
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
 
 > Ancillary information.
 
@@ -45,7 +45,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > # Ancillary Data #
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
 
 > Ancillary information.
 
