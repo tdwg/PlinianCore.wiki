@@ -10,7 +10,7 @@ List of vernacular names.
 
 > # Common Names Atomized #
 
-> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
 
 > <b>Class:</b> [CommonNamesAtomized] (https://github.com/PlinianCore/Documentation/wiki/CommonNamesAtomizedClass)
 
