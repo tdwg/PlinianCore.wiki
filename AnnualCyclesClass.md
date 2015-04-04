@@ -19,7 +19,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > Structured information.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AnnualCyclesAtomizedClass.md
+> <b>Class:</b> [AnnualCyclesAtomized] (https://github.com/PlinianCore/Documentation/wiki/AnnualCyclesAtomizedClass)
 
 
 ---
@@ -33,7 +33,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > Unstructured information.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # Ancillary Data #
 
@@ -41,7 +41,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > Ancillary information.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+> <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
 
 ---
