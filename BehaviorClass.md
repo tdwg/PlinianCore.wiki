@@ -25,8 +25,6 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > <b>Class:</b> [Detail] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
-
 > # Ancillary Data #
 
 > <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
