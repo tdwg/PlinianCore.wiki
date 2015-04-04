@@ -7,9 +7,9 @@ List of the classes that makes up the standard of Plinian Core:
 * Simple Clasess:
 
      ==Complex Types:==
-     * [AncillaryData Class] (AncillaryDataClass)
-     * [CommonNames Class] (CommonNamesClass)
-        * [CommonNameAtomized Class] (CommonNameAtomized Class)
+     * [AncillaryDataClass] (AncillaryDataClass)
+     * [CommonNamesClass] (CommonNamesClass)
+        * [CommonNameAtomizedClass] (CommonNameAtomized Class)
      * [DemographyAndConservationClass DemographyAndConservation Class]
      * [DescriptionItemClass DescriptionItem Class]
      * [DispersalClass Dispersal Class]
