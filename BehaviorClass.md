@@ -5,31 +5,42 @@ Responses, reactions or movements made by an organism in a particular situation.
 ![http://img809.imageshack.us/img809/5835/0ok1.jpg](http://img809.imageshack.us/img809/5835/0ok1.jpg)
 
 
-
 <h2><b>Behavior Class:</b></h2>
-
 
 
 Responses, reactions or movements made by an organism in a particular situation.
 
-<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
+<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
 
 
 ---
 
+<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+
 > # Behavior Atomized #
+
+> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
 
 > Structured information.
 
 > <b>Class:</b> [Detail] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
+> # Ancillary Data #
+
+> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+
+> Ancillary information.
+
+> <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 ---
 
-
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
 
 > # Behavior Unstructured #
+
+> > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
 
 > Unstructured information.
 
