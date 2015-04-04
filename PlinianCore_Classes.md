@@ -59,5 +59,5 @@ List of the classes that makes up the standard of Plinian Core:
    * [Version Class] (VersionClass)
 
   ==Simplex Types:==
-   * [NormalString NormalString]
-   * [NormalDate NormalDate]
+   * [NormalString] (NormalString)
+   * [NormalDate] (NormalDate)
