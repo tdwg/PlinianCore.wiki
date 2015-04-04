@@ -17,7 +17,7 @@ List of the classes that makes up the standard of Plinian Core:
    - [AncillaryData] (AncillaryDataClass)
 
 
-==Complex Types:==
+* Complex Types:
    * [AncillaryData Class] (AncillaryDataClass)
    * [AnnualCycles Class] (AnnualCyclesClass)
    * [Behavior Class] (AnnualCyclesClass) 
@@ -58,6 +58,6 @@ List of the classes that makes up the standard of Plinian Core:
    * [Uses Class] (UsesClass)
    * [Version Class] (VersionClass)
 
-  ==Simplex Types:==
+* Simplex Types:
    * [NormalString] (NormalString)
    * [NormalDate] (NormalDate)
