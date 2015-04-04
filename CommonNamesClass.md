@@ -6,12 +6,14 @@ List of vernacular names.
 
 
 
-
+---
 > # Common Names Atomized #
 
 > <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/CommonNamesAtomizedClass.md
+> <b>Class:</b> [CommonNamesAtomized] (https://github.com/PlinianCore/Documentation/wiki/CommonNamesAtomizedClass)
+
+---
 
 > # Common Names Unstructured #
 
@@ -27,7 +29,8 @@ List of vernacular names.
 
 > <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
 
-<br>
+---
+
 <h2><b>Legend:</b></h2>
 <table><thead><th>Image</th><th>Description</th></thead><tbody>
 <tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
