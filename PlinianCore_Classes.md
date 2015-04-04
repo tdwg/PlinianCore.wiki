@@ -1,4 +1,4 @@
-List of the classes that make up the standard of Plinian Core:
+List of the classes that makes up the standard of Plinian Core:
 
 * General classes:
 
