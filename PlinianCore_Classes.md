@@ -1,7 +1,6 @@
 List of the classes that makes up the standard of Plinian Core:
 
 * General classes:
-
    - [Metadata] (MetadataClass)
    - [BaseElements] (BaseElementsClass)
    - [RecordMetadata] (RecordMetadataClass)
@@ -17,7 +16,7 @@ List of the classes that makes up the standard of Plinian Core:
    - [AncillaryData] (AncillaryDataClass)
 
 
-* Complex Types:
+* List of all complex types that are sorted alphabetically:
    * [AncillaryData Class] (AncillaryDataClass)
    * [AnnualCycles Class] (AnnualCyclesClass)
    * [Behavior Class] (AnnualCyclesClass) 
