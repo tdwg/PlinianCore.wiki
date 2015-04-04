@@ -8,13 +8,14 @@ List of the classes that makes up the standard of Plinian Core:
    - [NomenclatureAndClassification] (NomenclatureAndClassificationClass)
    - [TaxonomicalDescription] (TaxonomicalDescriptionClass)
    - [NaturalHistory] (NaturalHistoryClass)
-   - [] ()
-   - [] ()
-   - [] ()
-   - [] ()
-* Atomized Classes:
+   - [Invasiveness] (InvasivenessClass)
+   - [HabitatAndDistribution] (HabitatAndDistributionClass)
+   - [DemographyAndThreat] (DemograhpyAndThreatClass)
+   - [UsesManagementAndConservation] (UsesManagementAndConservationClass)
+   - [associatedParty] (associatedPartyClass)
+   - [References] (ReferencesClass)
+   - [AncillaryData] (AncillaryDataClass)
 
-* Simple Clasess:
 
 ==Complex Types:==
    * [AncillaryData Class] (AncillaryDataClass)
