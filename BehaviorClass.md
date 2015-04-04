@@ -21,7 +21,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Structured information.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b>Class:</b> [Detail] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
 
 ---
@@ -33,7 +33,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Unstructured information.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # Ancillary Data #
 
@@ -41,9 +41,10 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Ancillary information.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+> <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-<br>
+---
+
 <h2><b>Legend:</b></h2>
 <table><thead><th>Image</th><th>Description</th></thead><tbody>
 <tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
