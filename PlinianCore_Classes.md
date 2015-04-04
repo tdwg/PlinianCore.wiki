@@ -58,6 +58,6 @@ List of the classes that makes up the standard of Plinian Core:
    * [Version Class] (VersionClass)
 
 * Simplex Types:
-   * [NormalString] (NormalString)
-> List of elements that belongs to this type of simple type: AnnualCycleunstructured, 
+   * [NormalString] (NormalString):
+   > List of elements that belongs to this simple type: AnnualCycleunstructured, 
    * [NormalDate] (NormalDate)
