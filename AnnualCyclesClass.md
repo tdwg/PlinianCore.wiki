@@ -6,10 +6,12 @@ Set of changes or events that recurrently take place at the same time of year an
 
 
 
-<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
+<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
 
 
 ---
+
+<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
 
 > # Annual Cycle Atomized #
 
@@ -21,9 +23,15 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > <b>Class:</b> [AnnualCyclesAtomized] (https://github.com/PlinianCore/Documentation/wiki/AnnualCyclesAtomizedClass)
 
+> # Ancillary Data #
+
+> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+
+> Ancillary information.
+
+> <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
 ---
-
 
 <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
 
