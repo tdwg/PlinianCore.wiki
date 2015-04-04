@@ -19,7 +19,7 @@ List of the classes that makes up the standard of Plinian Core:
 * List of all complex types that are sorted alphabetically:
    * [AncillaryData Class] (AncillaryDataClass)
    * [AnnualCycles Class] (AnnualCyclesClass)
-   * [Behavior Class] (AnnualCyclesClass) 
+   * [Behavior Class] (BehaviorClass) 
    * [CommonNames Class] (CommonNamesClass)
    * [DemographyAndThreat Class] (DemographyAndThreatClass)
    * [Detail Class] (DetailClass)
