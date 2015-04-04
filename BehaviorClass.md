@@ -15,7 +15,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 ---
 
-<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
 
 > # Behavior Atomized #
 
@@ -32,13 +32,14 @@ Responses, reactions or movements made by an organism in a particular situation.
 > Ancillary information.
 
 > <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+
 ---
 
 > <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
 
 > # Behavior Unstructured #
 
-> > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
 
 > Unstructured information.
 
