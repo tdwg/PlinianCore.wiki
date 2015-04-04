@@ -15,7 +15,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > # Annual Cycle Atomized #
 
-> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
 
 > <b>Controlled vocabulary.</b>
 
