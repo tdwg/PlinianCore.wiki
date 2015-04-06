@@ -3,7 +3,7 @@
 
 > [About Plinian Core] (https://github.com/PlinianCore/Documentation/wiki/About)
 
-> <b>New Abstract model release:</b> [Abstract Model v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/abstract%20models/stable%20version%203.2.1/PlinianCore_AbstractModel_v3.2.1.xsd)
+> <b>New Abstract model release:</b> [Abstract Model v3.2.1](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/abstract%20models/stable%20version%203.2.1/PlinianCore_AbstractModel_v3.2.1.xsd)
 
 > <b>Application profiles already defined:</b>
 
@@ -14,7 +14,7 @@
 
 > <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  [AP_MAGRAMA_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/application%20profiles/deprecated%20versions/3.2/PliC3.2_AP_MAGRAMA.xsd)
 
-> <b>Documentation: </b>[Flat format] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index.html) 
+> <b>Documentation AM v3.2.1: </b>[Flat format] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index.html) 
 
 > <b>Poster:</b> [posterTDWG2013] (http://purl.org/pliniancore/posterTDWG2013)
 
