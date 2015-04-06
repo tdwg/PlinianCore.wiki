@@ -14,7 +14,7 @@
 
 > <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  [AP_MAGRAMA_V3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_MAGRAMA.xsd)
 
-> [<b>Unstructured Documentation:</b>] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index.html) http://purl.org/pliniancore/doc/
+> [<b>Unstructured Documentation:</b>] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index.html) http://purl.org/pliniancore/doc/
 
 > <b>Poster:</b> http://purl.org/pliniancore/posterTDWG2013
 
