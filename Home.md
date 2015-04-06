@@ -12,7 +12,7 @@
 
 > <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> [AP_CONABIO_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_CONABIO.xsd)
 
-> <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  [AP_MAGRAMA_V3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_MAGRAMA.xsd)
+> <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  [AP_MAGRAMA_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_MAGRAMA.xsd)
 
 > <b>Documentation: </b>[Flat format] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index.html) 
 
