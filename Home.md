@@ -3,16 +3,16 @@
 
 > [About Plinian Core] (https://github.com/PlinianCore/Documentation/wiki/About)
 
-> <b>New Abstract model release:</b> [Abstract Model v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/PlinianCore_AbstractModel_v3.2.xsd)
+> <b>New Abstract model release:</b> [Abstract Model v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/abstract%20models/stable%20version%203.2.1/PlinianCore_AbstractModel_v3.2.1.xsd)
 
 > <b>Application profiles already defined:</b>
 
 > <b>- <a href='http://www.sibcolombia.net/'>SIB_COLOMBIA</a>:</b>
-[AP_SIB-COLOMBIA_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_SIB-COLOMBIA.xsd)
+[AP_SIB-COLOMBIA_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/application%20profiles/deprecated%20versions/3.2/PliC3.2_AP_SIB-COLOMBIA.xsd)
 
-> <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> [AP_CONABIO_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_CONABIO.xsd)
+> <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> [AP_CONABIO_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/application%20profiles/deprecated%20versions/3.2/PliC3.2_AP_CONABIO.xsd)
 
-> <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  [AP_MAGRAMA_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/ap/PliC3.2_AP_MAGRAMA.xsd)
+> <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  [AP_MAGRAMA_v3.2](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/application%20profiles/deprecated%20versions/3.2/PliC3.2_AP_MAGRAMA.xsd)
 
 > <b>Documentation: </b>[Flat format] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index.html) 
 
