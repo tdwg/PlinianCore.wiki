@@ -2,6 +2,8 @@
 
 Information about the record.
 
+![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p105.png)
+
 ![http://img854.imageshack.us/img854/7996/rleh.jpg](http://img854.imageshack.us/img854/7996/rleh.jpg)
 
 <h3><b>Legend:</b></h3>
