@@ -1,4 +1,4 @@
-###  Term index:
+###  Element index:
 
 >This quick guide provides a list of all current terms of the Plinian core. The terms are organized by categories (in bold) in the index. The categories correspond to Plinian Core elements that are classes (elemetns that have other elements to describe them). The elements that describe a given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the term descriptions in the table below the index.
 
@@ -46,6 +46,6 @@
     <tbody>
 <!-- Begin Terms Table -->
 
-<TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>	<TR><TD>Identifier:</TD><TD>https://purl.org/pliniancore/terms/BaseElements</TD></TR>	<TR><TD>Class:</TD><TD>https://purl.org/pliniancore/classes/BaseElementsClass</TD></TR>	<TR><TD>Definition:</TD><TD>Basic information to identify the record. </TD></TR>	<TR><TD>Comment:</TD><TD>Examples: </TD></TR>	<TR><TD>Details:</TD><TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElements">BaseElements</a></TD>
+<TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>	<TR><TD>Identifier:</TD><TD><a href="https://purl.org/pliniancore/terms/BaseElements">https://purl.org/pliniancore/terms/BaseElements</a></TD></TR>	<TR><TD>Class:</TD><TD><a href="https://purl.org/pliniancore/classes/BaseElementsClass">https://purl.org/pliniancore/classes/BaseElementsClass</a></TD></TR>	<TR><TD>Definition:</TD><TD>Basic information to identify the record. </TD></TR>	<TR><TD>Comment:</TD><TD>Examples: </TD></TR>	<TR><TD>Details:</TD><TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElements">BaseElements</a></TD>
 </tbody>
 </table>
