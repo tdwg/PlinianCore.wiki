@@ -48,18 +48,29 @@
 
   <h3><a href="#Base Element">Record Metadata</a></h3>
 
-  <h3><a href="#Base Element">Nomenclature and Classification</a></h3>
+  <h3><a href="#NomenclarureAndClassification">Nomenclature and Classification</a></h3>
+  > <a href="#TaxonRecordName">TaxonRecordName</a> 
+  >> <a href="#ScientificName">ScientificName</a> | <a href="#AncillaryData">AncillaryData</a>
 
+ <a id="Synonyms" name="Synonymsx"></a> <a href=
+  "#Synonymsn">Synonyms</a> | <a id="CommonsNames" name=
+  "CommonsNames"></a> <a href=
+  "#CommonsNames">CommonsNames</a> | <a id="Hierarchy"
+  name="Hierarchy"></a> <a href=
+  "#Hierarchy">Hierarchy</a> | <a id="MiscDetails"
+  name="MiscDetails"></a> <a href=
+  "#MiscDetails">MiscDetails</a>
+  >> 
   <h3><a href="#Base Element">Taxonomical Description</a></h3>
 
   <h3><a href="#Base Element">Ivasiveness</a></h3>
-     <h2><a href="#MaterialSample">MaterialSample</a> | <a id=
+  > <a href="#MaterialSample">MaterialSample</a> | <a id=
   "livingspecimenindex" name="livingspecimenindex"></a> <a href=
   "#LivingSpecimen">LivingSpecimen</a> | <a id="preservedspecimenindex" name=
   "preservedspecimenindex"></a> <a href=
   "#PreservedSpecimen">PreservedSpecimen</a> | <a id="fossilspecimenindex"
   name="fossilspecimenindex"></a> <a href=
-  "#FossilSpecimen">FossilSpecimen</a></h3>
+  "#FossilSpecimen">FossilSpecimen</a>
 
 
 <table cellspacing="0" class="border">
