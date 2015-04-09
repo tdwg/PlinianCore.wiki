@@ -6,7 +6,7 @@
 
   <h3><a href="#NomenclarureAndClassification">Nomenclature and Classification</a></h3>
   > <a href="#TaxonRecordName">TaxonRecordName</a> 
-  >> <a href="#ScientificName">ScientificName</a> | <a href="#AncillaryData">AncillaryData</a>
+  >> <a href="#ScientificName">ScientificName</a> | <a href="#AncillaryData">AncillaryData</a><br>
   > <a href="#Synonyms">Synonyms</a> 
   >> <a href="#SynonymName">SynonymName</a> | <a href="#SynonymStatus">SynonymStatus</a> | <a href="#SynonymUnstructured">SynonymUnstructured</a>
 
