@@ -24,7 +24,7 @@
   "#dynamicProperties">dynamicProperties</a> <a id="occurrenceindex" name=
   "occurrencecindex"></a></p>
 
-  <h3><a href="#Occurrence">Occurrence</a></h3>
+  <h3><a href="#Base Element">Base Elements</a></h3>
 
   <p><a href="#occurrenceID">occurrenceID</a> | <a href=
   "#catalogNumber">catalogNumber</a> | <a href="#recordNumber">recordNumber</a>
@@ -45,6 +45,21 @@
   "#otherCatalogNumbers">otherCatalogNumbers</a> | <a href=
   "#occurrenceRemarks">occurrenceRemarks</a> <a id="organismindex" name=
   "organismindex"></a></p>
+
+  <h3><a href="#Base Element">Record Metadata</a></h3>
+
+  <h3><a href="#Base Element">Nomenclature and Classification</a></h3>
+
+  <h3><a href="#Base Element">Taxonomical Description</a></h3>
+
+  <h3><a href="#Base Element">Ivasiveness</a></h3>
+     <h2><a href="#MaterialSample">MaterialSample</a> | <a id=
+  "livingspecimenindex" name="livingspecimenindex"></a> <a href=
+  "#LivingSpecimen">LivingSpecimen</a> | <a id="preservedspecimenindex" name=
+  "preservedspecimenindex"></a> <a href=
+  "#PreservedSpecimen">PreservedSpecimen</a> | <a id="fossilspecimenindex"
+  name="fossilspecimenindex"></a> <a href=
+  "#FossilSpecimen">FossilSpecimen</a></h3>
 
 
 <table cellspacing="0" class="border">
