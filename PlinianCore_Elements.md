@@ -3,34 +3,29 @@
 >This quick guide provides a list of all current terms of the Plinian core. The terms are organized by categories (in bold) in the index. The categories correspond to Plinian Core elements that are classes (elemetns that have other elements to describe them). The elements that describe a given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the term descriptions in the table below the index.
 
 
+  <h3><a href="#BaseElements">Base Elements</a></h3>
+  > <a href="#TaxonRecordID">TaxonRecordID</a> | <a href="#taxonConceptID">taxonConceptID</a> | <a href="#GlobalUniqueIdentifier">GlobalUniqueIdentifier</a> | <a href="#Abstract">Abstract</a><br>
+
+  <h3><a href="#RecordMetadata">Record Metadata</a></h3>
+  > <a href="#Language">Language</a><br>
+  > (<a href="#TargetAudiences">TargetAudiences</a>) > <a href="#Audience">Audience</a> | <a href="#AudiencesUnstructured">AudiencesUnstructured</a> <br>
+  > (<a href="#Version">Version</a>) > <a href="#Major">Major</a> | <a href="#Minor">Minor</a> | <a href="#Modifier">Modifier</a> | <a href="#DateIssued">Dateissued</a> | <a href="#PreferredFlag">PreferredFlag</a> <br>
+  > (<a href="#Revision">Revision</a>) > <a href="#associatedParty">associatedParty</a> | <a href="#pubDate">pubDate</a> | <a href="#created">created</a> <br>
+
 
   <h3><a href="#NomenclarureAndClassification">Nomenclature and Classification</a></h3>
-  > <a href="#TaxonRecordName">TaxonRecordName</a> 
-  >> <a href="#ScientificName">ScientificName</a> | <a href="#AncillaryData">AncillaryData</a><br>
-  > <a href="#Synonyms">Synonyms</a> 
-  >> <a href="#SynonymName">SynonymName</a> | <a href="#SynonymStatus">SynonymStatus</a> | <a href="#SynonymUnstructured">SynonymUnstructured</a>
+  > (<a href="#TaxonRecordName">TaxonRecordName</a>) > <a href="#ScientificName">ScientificName</a><br>
+  > (<a href="#Synonyms">Synonyms</a>) > <a href="#SynonymName">SynonymName</a> | <a href="#SynonymStatus">SynonymStatus</a> | <a href="#SynonymsUnstructured">SynonymUnstructured</a> <br>
+  > (<a href="#CommonNames">CommonNames</a>) > <a href="#Name">Name</a> | <a href="#Language">Language</a> | <a href="#UsedIn">UsedIn</a> | <a href="#UsedBy">UsedBy</a> | <a href="#CommonNamesUnstructured">CommonNamesUnstructured</a><br>
+  > (<a href="#Hiererchy">Hiererchy</a>) > <a href="#kingdom">kingdom</a> | <a href="#phylum">phylum</a> | <a href="#class">class</a> | <a href="#order">order</a> | <a href="#family">family</a> | <a href="#genus">genus</a> | <a href="#subgenus">subgenus</a> | <a href="#taxonRank">taxonRank</a> | <a href="#specificEpithet">specificEpithet</a> | <a href="#infraspecificEpithet">infraspecificEpithet</a> | <a href="#higherClassification">higherClassification</a> | <a href="#ParentTaxon">ParentTaxon</a><br>
+  > (<a href="#MiscDetails">MiscDetails</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#DetailUnstructured">DetailUnstructured</a><br>
+  > <a href="#NomenclatureAndClassification">NomenclatureAndClassificationUnstructured</a>
 
-
- <a id="Synonyms" name="Synonyms"></a> <a href=
-  "#Synonyms">Synonyms</a> | <a id="CommonsNames" name=
-  "CommonsNames"></a> <a href=
-  "#CommonsNames">CommonsNames</a> | <a id="Hierarchy"
-  name="Hierarchy"></a> <a href=
-  "#Hierarchy">Hierarchy</a> | <a id="MiscDetails"
-  name="MiscDetails"></a> <a href=
-  "#MiscDetails">MiscDetails</a>
-  >> 
-  <h3><a href="#Base Element">Taxonomical Description</a></h3>
-
-  <h3><a href="#Base Element">Ivasiveness</a></h3>
-  > <a href="#MaterialSample">MaterialSample</a> | <a id=
-  "livingspecimenindex" name="livingspecimenindex"></a> <a href=
-  "#LivingSpecimen">LivingSpecimen</a> | <a id="preservedspecimenindex" name=
-  "preservedspecimenindex"></a> <a href=
-  "#PreservedSpecimen">PreservedSpecimen</a> | <a id="fossilspecimenindex"
-  name="fossilspecimenindex"></a> <a href=
-  "#FossilSpecimen">FossilSpecimen</a>
-
+  <h3><a href="#TaxonomicalDescription">Taxonomical Description</a></h3>
+  > <a href="#BriefDescription">BriefDescription</a><br>
+  > (<a href="#FullDescription">FullDescription</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#FullDescriptionUnstructured">FullDescriptionUnstructured</a><br>
+  > (<a href="#IdentificationKeys">IdentificationKeys</a>) > <a href="#Keys">Keys</a><br>  
+  > <a href="#TaxonomicalDescriptionUnstructured">TaxonomicalDescriptionUnstructured</a><br>
 
 <table cellspacing="0" class="border">
     <tbody>
