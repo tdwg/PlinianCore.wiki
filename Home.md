@@ -3,7 +3,7 @@
 
 > [About Plinian Core] (https://github.com/PlinianCore/Documentation/wiki/About)
 
-> <b>New Abstract model release:</b> [Abstract Model v3.2.1](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/abstract%20models/stable%20version/PlinianCore_AbstractModel_v3.2.1.xsd)
+> <b>Stable Abstract Model release (during the next 18 months):</b> [Abstract Model v3.2.1](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/abstract%20models/stable%20version/PlinianCore_AbstractModel_v3.2.1.xsd)
 
 > <b>Application profiles already defined:</b>
 
