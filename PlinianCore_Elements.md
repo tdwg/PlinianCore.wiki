@@ -24,7 +24,7 @@
   <h3><a href="#TaxonomicalDescription">Taxonomical Description</a></h3>
   > <a href="#BriefDescription">BriefDescription</a><br>
   > (<a href="#FullDescription">FullDescription</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#FullDescriptionUnstructured">FullDescriptionUnstructured</a><br>
-  > (<a href="#IdentificationKeys">IdentificationKeys</a>) > <a href="#Keys">Keys</a><br>  
+  > (<a href="#IdentificationKeys">IdentificationKeys</a>) > <a href="#Keys">Keys</a><br>
   > <a href="#TaxonomicalDescriptionUnstructured">TaxonomicalDescriptionUnstructured</a><br>
 
 <table cellspacing="0" class="border">
