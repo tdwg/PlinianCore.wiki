@@ -1,0 +1,1 @@
+* Plinian Core in the [Wikipedia](http://es.wikipedia.org/wiki/Plinian_Core)
