@@ -56,6 +56,8 @@
   > (<a href="#Legislation">Legislation</a>) > <a href="#LegislationName">LegislationName</a> | <a href="#ProtectionLegalStatus">ProtectionLegalStatus</a> | <a href="#LegislationRead">LegislationRead</a> | <a href="#Status">Status</a> | <a href="#Type">Type</a> | <a href="#Norm">Norm</a> | <a href="#AppliesTo">AppliesTo</a>| <a href="#LegislationUnstructured">LegislationUnstructured</a></br>
   > <a href="#DemographyAndThreatUnstructured">DemographyAndThreatUnstructured</a></br>
 
+
+</br>
 <table cellspacing="0" class="border">
     <tbody>
 <!-- Begin Terms Table -->
