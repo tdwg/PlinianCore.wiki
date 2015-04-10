@@ -3,6 +3,9 @@
 >This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core elements that are classes (elements that have other elements to describe them). The elements that describe a given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index.
 
 
+  <h3><a href="#Metdata">Metadata</a></h3>
+  > <a href="#Dataset_ID">Dataset_ID</a> | <a href="#dateStamp">dateStamp</a> | <a href="#citation">citation</a> | <a href="#dataset">dataset</a> | <a href="#resourceLogoUrl">resourceLogoUrl</a> | <a href="#References">References</a><br>
+
   <h3><a href="#BaseElements">Base Elements</a></h3>
   > <a href="#TaxonRecordID">TaxonRecordID</a> | <a href="#taxonConceptID">taxonConceptID</a> | <a href="#GlobalUniqueIdentifier">GlobalUniqueIdentifier</a> | <a href="#Abstract">Abstract</a><br>
 
@@ -60,6 +63,10 @@
   > (<a href="#Uses">Uses</a>) > <a href="#SourceOfInformation">SourceOfInformation</a> | <a href="#Use-Value">Use-Value</a> | <a href="#PartUsed">PartUsed</a> | <a href="#Users">Users</a> | <a href="#Organisms">Organisms</a> | <a href="#VernacularNameUseAnnotations">VernacularNameUseAnnotations</a> | <a href="#ProductionDetails">ProductionDetails</a> | <a href="#MeansOfApplication-Administration">MeansOfApplication-Administration</a> | <a href="#SeasonOfAvailability-Use">SeasonOfAvailability-Use</a> | <a href="#Conservation-ExplotationData">Conservation-ExplotationData</a> | <a href="#UseTypeAtomized">UseTypeAtomized</a> | <a href="#Economics">Economics</a> | <a href="#RatingPopularity">RatingPopularity</a> | <a href="#Properties">Properties</a> | <a href="#Potential">Potential</a> | <a href="#UseNotes">UseNotes</a> | <a href="#UsesUnstructured">UsesUnstructured</a><br>
   > (<a href="#ManagementAndConservation">ManagementAndConservation</a>) > <a href="#Objetives">Objetives</a> | <a href="#ManagementPlan">ManagementPlan</a> | <a href="#Actions">Actions</a> | <a href="#HumanAndEnvironmentalrrelevance">HumanAndEnvironmentalrrelevance</a> | <a href="#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></br>
   > <a href="#UsesManagementAndConservationUnstructured">UsesManagementAndConservationUnstructured</a></br>
+
+  <h3><a href="#associatedParty">associatedParty</a></h3>
+  <h3><a href="#References">References</a></h3>
+  <h3><a href="#AncillaryData">AncillaryData</a></h3>
 
 </br>
 <table cellspacing="0" class="border">
