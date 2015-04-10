@@ -40,7 +40,12 @@
 
   <h3><a href="#Invasiveness">Invasiveness</a></h3>
   > <a href="#origin">origin</a> | <a href="#presence">presence</a> | <a href="#persistence">persistence</a> | <a href="#distribution">distribution</a> | <a href="#harmful">harmful</a> | <a href="#modified">modified</a> | <a href="#startValidDate">startValidDate</a> | <a href="#endValidDate">endValidDate</a> | <a href="#countryCode">countryCode</a> | <a href="#stateProvince">stateProvince</a> | <a href="#county">county</a> | <a href="#localityName">localityName</a> | <a href="#language">language</a> | <a href="#citation">citation</a> | <a href="#abundance">abundance</a> | <a href="#trend">trend</a> | <a href="#rateOfSpread">rateOfSpread</a> | <a href="#regulatoryListing">regulatoryListing</a> | <a href="#memo">memo</a> | <a href="#publicationDate">publicationDate</a> | <a href="#localityType">localityType</a> | <a href="#WhatImpact">WhatImpact</a> | <a href="#vector">vector</a> | <a href="#Route">Route</a> | <a href="#impactTarget">impactTarget</a> | <a href="#impactMechanism">impactMechanism</a><br>
- > <a href="#InvasivenessUnstructured">InvasivenessUnstructured</a>
+ > <a href="#InvasivenessUnstructured">InvasivenessUnstructured</a><br>
+
+  <h3><a href="#HabitatAndDistribution">Habitat and Distribution</a></h3>
+  > (<a href="#Habitats">Habitats</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a><br>
+  > (<a href="#Habitats">Distribution</a>) > <a href="#DistributionScope">DistributionScope</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateprovince">stateprovince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
+  > (<a href="#Endemic">Endemic</a>) > <a href="#EndemicTo">EndemicTo</a> | <a href="#EndemicIn">EndemicIn</a> | <a href="#EndemicUnstructured">EndemicUnstructured</a></br>
 
 <table cellspacing="0" class="border">
     <tbody>
