@@ -118,7 +118,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/BaseElementsClass">https://purl.org/pliniancore/classes/BaseElementsClass</a>
+    <a href="https://purl.org/pliniancore/classes/BaseElementsClass">purl.org/pliniancore/classes/BaseElementsClass</a>
     </TD>
 </TR>
 <TR>
@@ -151,7 +151,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/RecordMetadataClass">https://purl.org/pliniancore/classes/RecordMetadataClass</a>
+    <a href="https://purl.org/pliniancore/classes/RecordMetadataClass">purl.org/pliniancore/classes/RecordMetadataClass</a>
     </TD>
 </TR>
 <TR>
@@ -185,7 +185,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/NomenclatureAndClassificationClass">https://purl.org/pliniancore/classes/NomenclatureAndClassificationClass</a>
+    <a href="https://purl.org/pliniancore/classes/NomenclatureAndClassificationClass">purl.org/pliniancore/classes/NomenclatureAndClassificationClass</a>
     </TD>
 </TR>
 <TR>
