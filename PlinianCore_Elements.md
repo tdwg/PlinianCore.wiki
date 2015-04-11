@@ -79,6 +79,15 @@
 <!-- Begin Terms Table -->
 
 <TR><TH colspan="2"><A name="Metadata">Element Name: Metadata</A></TH></TR>
+<TR><TD>Source:</TD>
+    <TD>![https://github.com/PlinianCore/Documentation/wiki/DataSet](Dataset)</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/elements/Metadata</TD>
 </TR>
@@ -91,10 +100,6 @@
 <TR>
     <TD>Definition:</TD>
     <TD>Information about the collections of records. This is an extension of the metadata  of eml-gbif-profile. </TD>
-</TR>
-<TR>
-    <TD>Cardinality:</TD>
-    <TD><B>Mandatory</B></TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
