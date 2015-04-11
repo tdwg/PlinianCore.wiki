@@ -87,7 +87,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/MetadataClass">https://purl.org/pliniancore/classes/MetadataClass</a>
+    <a href="https://purl.org/pliniancore/classes/MetadataClass">https://purl.org/pliniancore/classes/Metadata</a>
     </TD>
 </TR>
 <TR>
