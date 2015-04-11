@@ -96,7 +96,7 @@
 </TR>
 <TR>
     <TD>Cardinality:</TD>
-    <TD><B>Obligatory</B></TD>
+    <TD><B>Mandatory</B></TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
