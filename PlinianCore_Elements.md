@@ -173,7 +173,6 @@
 </tbody>
 </table>
 
-
 <BR />
 
 <table cellspacing="0" class="border">
@@ -203,6 +202,39 @@
 <TR>
     <TD>Details:</TD>
     <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassification">NomenclatureAndClassification</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="TaxonomicalDescription">Element Name: TaxonomicalDescription</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/TaxonomicalDescription</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/TaxonomicalDescriptionClass">purl.org/pliniancore/classes/TaxonomicalDescriptionClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Description of Taxon: Brief description, Full description, Identification keys and Ancillary Data.</TD>
+</TR>
+<TR>
+    <TD>Cardinality:</TD>
+    <TD><B>Optional</B></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonomicalDescription">TaxonomicalDescription</a></TD>
 </TR>
 </tbody>
 </table>
