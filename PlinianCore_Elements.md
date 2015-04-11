@@ -80,7 +80,7 @@
 
 <TR><TH colspan="2"><A name="Metadata">Element Name: Metadata</A></TH></TR>
 <TR><TD>Source:</TD>
-    <TD>[Dataset](https://github.com/PlinianCore/Documentation/wiki/DataSet)</TD>
+    <TD>[[Dataset|Dataset]]</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
