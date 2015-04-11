@@ -79,17 +79,17 @@
 <!-- Begin Terms Table -->
 
 <TR><TH colspan="2"><A name="Metadata">Element Name: Metadata</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/Metadata</TD>
+</TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]]</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> Metadata</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
 </TR>
 <TR><TD>MaxOccurs:</TD>
     <TD>1</TD>
-</TR>
-<TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/Metadata</TD>
 </TR>
 <TR>
     <TD>Class:</TD>
@@ -117,17 +117,17 @@
 <table cellspacing="0" class="border">
 <tbody>
 <TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/BaseElements</TD>
+</TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]]:[[TaxonRecord|TaxonRecord]]</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> BaseElements</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
 </TR>
 <TR><TD>MaxOccurs:</TD>
     <TD>1</TD>
-</TR>
-<TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/BaseElements</TD>
 </TR>
 <TR>
     <TD>Class:</TD>
@@ -159,7 +159,7 @@
     <TD>purl.org/pliniancore/elements/RecordMetadata</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]]:[[TaxonRecord|TaxonRecord]]</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> RecordMetadata</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -193,17 +193,17 @@
 <table cellspacing="0" class="border">
 <tbody>
 <TR><TH colspan="2"><A name="NomenclatureAndClassification">Element Name: NomenclatureAndClassification</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/NomenclatureAndClassification</TD>
+</TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]]:[[TaxonRecord|TaxonRecord]]</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> NomenclaturaAndClassification</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
 </TR>
 <TR><TD>MaxOccurs:</TD>
     <TD>1</TD>
-</TR>
-<TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/NomenclatureAndClassification</TD>
 </TR>
 <TR>
     <TD>Class:</TD>
@@ -235,7 +235,7 @@
     <TD>purl.org/pliniancore/elements/TaxonomicalDescription</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]]:[[TaxonRecord|TaxonRecord]]</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> TaxonomicalDescription</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
