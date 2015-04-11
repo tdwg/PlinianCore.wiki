@@ -106,5 +106,34 @@
     <TD>Details:</TD>
     <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElements">BaseElements</a></TD>
 </TR>
+
+<TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/elements/BaseElements">https://purl.org/pliniancore/terms/BaseElements</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/BaseElementsClass">https://purl.org/pliniancore/classes/BaseElementsClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Basic information to identify the record. </TD>
+</TR>
+<TR>
+    <TD>Cardinality:</TD>
+    <TD><B>Mandatory</B></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElements">BaseElements</a></TD>
+</TR>
 </tbody>
 </table>
