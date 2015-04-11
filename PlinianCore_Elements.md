@@ -80,9 +80,7 @@
 
 <TR><TH colspan="2"><A name="Metadata">Element Name: Metadata</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>
-    <a href="https://purl.org/pliniancore/elements/Metadata">https://purl.org/pliniancore/elements/Metadata</a>
-    </TD>
+    <TD>https://purl.org/pliniancore/elements/Metadata</TD>
 </TR>
 <TR>
     <TD>Class:</TD>
@@ -115,9 +113,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>
-    <a href="https://purl.org/pliniancore/elements/BaseElements">https://purl.org/pliniancore/elements/BaseElements</a>
-    </TD>
+    <TD>https://purl.org/pliniancore/elements/BaseElements</TD>
 </TR>
 <TR>
     <TD>Class:</TD>
@@ -150,9 +146,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="RecordMetadata">Element Name: RecordMetadata</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>
-    <a href="https://purl.org/pliniancore/elements/RecordMetadata">https://purl.org/pliniancore/elements/RecordMetadata</a>
-    </TD>
+    <TD>https://purl.org/pliniancore/elements/RecordMetadata</TD>
 </TR>
 <TR>
     <TD>Class:</TD>
@@ -186,9 +180,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="NomenclatureAndClassification">Element Name: NomenclatureAndClassification</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>
-    <a href="https://purl.org/pliniancore/elements/NomenclatureAndClassification">https://purl.org/pliniancore/elements/NomenclatureAndClassification</a>
-    </TD>
+    <TD>https://purl.org/pliniancore/elements/NomenclatureAndClassification</TD>
 </TR>
 <TR>
     <TD>Class:</TD>
