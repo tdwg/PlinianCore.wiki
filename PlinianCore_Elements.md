@@ -78,16 +78,16 @@
     <tbody>
 <!-- Begin Terms Table -->
 
-<TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>
+<TR><TH colspan="2"><A name="Metadata">Element Name: Metadata</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/elements/BaseElements">https://purl.org/pliniancore/terms/BaseElements</a>
+    <a href="https://purl.org/pliniancore/elements/Metadata">https://purl.org/pliniancore/elements/Metadata</a>
     </TD>
 </TR>
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/BaseElementsClass">https://purl.org/pliniancore/classes/BaseElementsClass</a>
+    <a href="https://purl.org/pliniancore/classes/MetadataClass">https://purl.org/pliniancore/classes/MetadataClass</a>
     </TD>
 </TR>
 <TR>
@@ -104,7 +104,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElements">BaseElements</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/Metadata">Metadata</a></TD>
 </TR>
 </tbody>
 </table>
@@ -116,7 +116,7 @@
 <TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/elements/BaseElements">https://purl.org/pliniancore/terms/BaseElements</a>
+    <a href="https://purl.org/pliniancore/elements/BaseElements">https://purl.org/pliniancore/elements/BaseElements</a>
     </TD>
 </TR>
 <TR>
