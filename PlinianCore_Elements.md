@@ -18,11 +18,11 @@
 
   <h3><a href="#NomenclarureAndClassification">Nomenclature and Classification</a></h3>
   > (<a href="#TaxonRecordName">TaxonRecordName</a>) > <a href="#ScientificName">ScientificName</a><br>
-  > (<a href="#Synonyms">Synonyms</a>) > <a href="#SynonymName">SynonymName</a> | <a href="#SynonymStatus">SynonymStatus</a> | <a href="#SynonymsUnstructured">SynonymUnstructured</a> <br>
+  > (<a href="#Synonyms">Synonyms</a>) > <a href="#SynonymName">SynonymName</a> | <a href="#SynonymStatus">SynonymStatus</a> | <a href="#SynonymsUnstructured">SynonymsUnstructured</a> <br>
   > (<a href="#CommonNames">CommonNames</a>) > <a href="#Name">Name</a> | <a href="#Language">Language</a> | <a href="#UsedIn">UsedIn</a> | <a href="#UsedBy">UsedBy</a> | <a href="#CommonNamesUnstructured">CommonNamesUnstructured</a><br>
-  > (<a href="#Hiererchy">Hiererchy</a>) > <a href="#kingdom">kingdom</a> | <a href="#phylum">phylum</a> | <a href="#class">class</a> | <a href="#order">order</a> | <a href="#family">family</a> | <a href="#genus">genus</a> | <a href="#subgenus">subgenus</a> | <a href="#taxonRank">taxonRank</a> | <a href="#specificEpithet">specificEpithet</a> | <a href="#infraspecificEpithet">infraspecificEpithet</a> | <a href="#higherClassification">higherClassification</a> | <a href="#ParentTaxon">ParentTaxon</a><br>
+  > (<a href="#Hierarchy">Hierarchy</a>) > <a href="#kingdom">kingdom</a> | <a href="#phylum">phylum</a> | <a href="#class">class</a> | <a href="#order">order</a> | <a href="#family">family</a> | <a href="#genus">genus</a> | <a href="#subgenus">subgenus</a> | <a href="#taxonRank">taxonRank</a> | <a href="#specificEpithet">specificEpithet</a> | <a href="#infraspecificEpithet">infraspecificEpithet</a> | <a href="#higherClassification">higherClassification</a> | <a href="#ParentTaxon">ParentTaxon</a><br>
   > (<a href="#MiscDetails">MiscDetails</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#DetailUnstructured">DetailUnstructured</a><br>
-  > <a href="#NomenclatureAndClassification">NomenclatureAndClassificationUnstructured</a>
+  > <a href="#NomenclatureAndClassificationUnstructured">NomenclatureAndClassificationUnstructured</a>
 
   <h3><a href="#TaxonomicalDescription">Taxonomical Description</a></h3>
   > <a href="#BriefDescription">BriefDescription</a><br>
