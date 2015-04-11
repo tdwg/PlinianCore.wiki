@@ -117,6 +117,15 @@
 <table cellspacing="0" class="border">
 <tbody>
 <TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]]:[[TaxonRecord|TaxonRecord]]</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/elements/BaseElements</TD>
 </TR>
@@ -129,10 +138,6 @@
 <TR>
     <TD>Definition:</TD>
     <TD>Basic information to identify the record. </TD>
-</TR>
-<TR>
-    <TD>Cardinality:</TD>
-    <TD><B>Mandatory</B></TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -153,6 +158,15 @@
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/elements/RecordMetadata</TD>
 </TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]]:[[TaxonRecord|TaxonRecord]]</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
 <TR>
     <TD>Class:</TD>
     <TD>
@@ -162,10 +176,6 @@
 <TR>
     <TD>Definition:</TD>
     <TD></TD>
-</TR>
-<TR>
-    <TD>Cardinality:</TD>
-    <TD><B>Mandatory</B></TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -183,6 +193,15 @@
 <table cellspacing="0" class="border">
 <tbody>
 <TR><TH colspan="2"><A name="NomenclatureAndClassification">Element Name: NomenclatureAndClassification</A></TH></TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]]:[[TaxonRecord|TaxonRecord]]</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/elements/NomenclatureAndClassification</TD>
 </TR>
@@ -195,10 +214,6 @@
 <TR>
     <TD>Definition:</TD>
     <TD>Standard information for every known taxon.</TD>
-</TR>
-<TR>
-    <TD>Cardinality:</TD>
-    <TD><B>Optional</B></TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -219,6 +234,15 @@
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/elements/TaxonomicalDescription</TD>
 </TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]]:[[TaxonRecord|TaxonRecord]]</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
 <TR>
     <TD>Class:</TD>
     <TD>
@@ -228,10 +252,6 @@
 <TR>
     <TD>Definition:</TD>
     <TD>Description of Taxon: Brief description, Full description, Identification keys and Ancillary Data.</TD>
-</TR>
-<TR>
-    <TD>Cardinality:</TD>
-    <TD><B>Optional</B></TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
