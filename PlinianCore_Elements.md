@@ -92,7 +92,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Basic information to identify the record. </TD>
+    <TD>Information about the collections of records. This is an extension of the metadata  of eml-gbif-profile. </TD>
 </TR>
 <TR>
     <TD>Cardinality:</TD>
@@ -140,6 +140,77 @@
 <TR>
     <TD>Details:</TD>
     <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElements">BaseElements</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="RecordMetadata">Element Name: RecordMetadata</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/elements/RecordMetadata">https://purl.org/pliniancore/elements/RecordMetadata</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/RecordMetadataClass">https://purl.org/pliniancore/classes/RecordMetadataClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Cardinality:</TD>
+    <TD><B>Mandatory</B></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/RecordMetadata">RecordMetadata</a></TD>
+</TR>
+</tbody>
+</table>
+
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="NomenclatureAndClassification">Element Name: NomenclatureAndClassification</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/elements/NomenclatureAndClassification">https://purl.org/pliniancore/elements/NomenclatureAndClassification</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/NomenclatureAndClassificationClass">https://purl.org/pliniancore/classes/NomenclatureAndClassificationClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Standard information for every known taxon.</TD>
+</TR>
+<TR>
+    <TD>Cardinality:</TD>
+    <TD><B>Optional</B></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassification">NomenclatureAndClassification</a></TD>
 </TR>
 </tbody>
 </table>
