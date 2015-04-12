@@ -2,7 +2,7 @@
 
 Standard information for every known taxon.
 
-![http://img594.imageshack.us/img594/9922/s4hp.jpg](http://img594.imageshack.us/img594/9922/s4hp.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p210.png)
 
 
 
