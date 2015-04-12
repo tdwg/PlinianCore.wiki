@@ -521,7 +521,7 @@
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD> This elements is a redefinition of the DataObject elements that belongs to EOL. This element is used, in the context of Plinian core, to store the ancillary information of the TaxonRecord or any element that we can use to define: Habitat, Distribution, Reproduction. In this way, we can use this element to store the images of the Distribution or the references of the Habitats. Also this element will be used to transform Plinian core in EOL xml files.</TD>
+    <TD> This elements is a redefinition of the DataObject element that belongs to EOL. This element is used, in the context of Plinian core, to store the ancillary information of the TaxonRecord or any element that we can use to define. e.g: Habitats, Distributions, Reproductions, LifeForm,.. In this way, we can use this element to store the images of the Distribution, the references of the Habitats or the rights of LifeForm. <BR /> Also this element will be used to facilitate the transformation process between Plinian core and EOL schemes.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
