@@ -1,6 +1,6 @@
 <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
 
-![http://img30.imageshack.us/img30/9088/znpp.jpg](http://img30.imageshack.us/img30/9088/znpp.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p93.png)
 
 
 
