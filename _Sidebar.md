@@ -14,6 +14,7 @@
           * [[DemographyAndThreat|DemographyAndThreat]]
           * [[UsesManagementAndConservation|UsesManagementAndConservation]]
           * [[associated_Party|https://github.com/PlinianCore/Documentation/wiki/MetadataClass#associated-party]]
+          * [[References|References]]
           * [[AncillaryData|AncillaryData]]
        - [[AncillaryData|AncillaryData]]
 * [[Plinian Core Classes|PlinianCore_Classes]]
