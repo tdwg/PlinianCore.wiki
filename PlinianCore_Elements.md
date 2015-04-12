@@ -453,3 +453,79 @@
 </TR>
 </tbody>
 </table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="References">References</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/References</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> References</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>Unbounded</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="http://eol.org/info/148">EOL</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/References">References</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="References">AncillaryData</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/AncillaryData</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> AncillaryData</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>Unbounded</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/elements/AncillaryDataClass">purl.org/pliniancore/elements/AncillaryDataClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> This elements is a redefinition of the DataObject elements that belongs to EOL. This element is used, in the context of Plinian core, to store the ancillary information of the TaxonRecord or any element that we can use to define: Habitat, Distribution, Reproduction. In this way, we can use this element to store the images of the Distribution or the references of the Habitats. Also this element will be used to transform Plinian core in EOL xml files.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/AncillaryData">AncillaryData</a></TD>
+</TR>
+</tbody>
+</table>
