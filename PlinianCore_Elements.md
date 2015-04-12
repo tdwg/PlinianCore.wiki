@@ -64,7 +64,7 @@
   > (<a href="#ManagementAndConservation">ManagementAndConservation</a>) > <a href="#Objetives">Objetives</a> | <a href="#ManagementPlan">ManagementPlan</a> | <a href="#Actions">Actions</a> | <a href="#HumanAndEnvironmentalrrelevance">HumanAndEnvironmentalrrelevance</a> | <a href="#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></br>
   > <a href="#UsesManagementAndConservationUnstructured">UsesManagementAndConservationUnstructured</a></br>
 
-  <h3><a href="#associatedParty">associatedParty</a>, <a href="#References">References</a>, <a href="#AncillaryData">AncillaryData</a></h3></br>
+  <h3><a href="https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-resource.html#associatedParty" target="_blanck">associatedParty</a>, <a href="#References">References</a>, <a href="#AncillaryData">AncillaryData</a></h3></br>
 
 <BR />
 
