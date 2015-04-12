@@ -263,3 +263,193 @@
 </TR>
 </tbody>
 </table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="NaturalHistory">Element Name: TaxonomicalDescription</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/NaturalHistory</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> NaturalHistory</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/NaturalHistoryClass">purl.org/pliniancore/classes/NaturalHistoryClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Most relevant description about the species.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistory">NaturalHistory</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="Invasiveness">Element Name: Invasiveness</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/Invasiveness</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> Invasiveness</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/InvasivenessClass">purl.org/pliniancore/classes/InvasivenessClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Information about introduce exotic species that could threaten to ecosystem, habitats and species. Ref: <a href="www.cbd.int/doc/legal/cbd-es.pdf" target="_blank">www.cbd.int/doc/legal/cbd-es.pdf</a>.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/Invasiveness">Invasiveness</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="HabitatAndDistribution">Element Name: HabitatAndDistribution</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/HabitatAndDistribution</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> HabitatAndDistribution</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/HabitatAndDistributionClass">purl.org/pliniancore/classes/HabitatAndDistributionClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Habitat and distribution of the species.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistribution">HabitatAndDistribution</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="DemographyAndThreat">Element Name: DemographyAndThreat</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/DemographyAndThreat</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> DemographyAndThreat</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/DemographyAndThreatClass">purl.org/pliniancore/classes/DemographyAndThreatClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Information concerning the demographic aspects of the species, as well as the conservation status.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreat">DemographyAndThreat</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="UsesManagementAndConservation">Element Name: UsesManagementAndConservation</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/elements/UsesManagementAndConservation</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> UsesManagementAndConservation</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/UsesManagementAndConservationClass">purl.org/pliniancore/classes/UsesManagementAndConservationClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Information concerning the demographic aspects of the species, as well as the conservation status.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> </TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservation">UsesManagementAndConservation</a></TD>
+</TR>
+</tbody>
+</table>
