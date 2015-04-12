@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-![http://img811.imageshack.us/img811/5388/r2vx.jpg](http://img811.imageshack.us/img811/5388/r2vx.jpg)
+![](hhttps://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p94.png)
 
 <b>Class Reference:</b> [eol:referenceType] (http://eol.org/info/148).
 
