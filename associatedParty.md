@@ -1,9 +1,9 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
-A party associated with the resource. Parties have particular role.
+A party associated with the resource. Parties have particular role. (EML-RESOURCE)
 
-**Class:** [agentWithRoleType] (https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass)
+**Class:** [agentWithRoleType] (https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-resource.html#associatedParty)
 
 
 
