@@ -3,7 +3,7 @@
 
 A party associated with the resource. Parties have particular role.
 
-**Class:** [NomenclatureAndClassificationClass] (https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass)
+**Class:** [agentWithRoleType] (https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass)
 
 
 
