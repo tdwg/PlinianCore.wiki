@@ -25,12 +25,12 @@ Below, you can see a structure that can  be used it to look at the elements that
 >  * [Plinian Core Elements](PlinianCore_Elements.md)
 >    * [Dataset](DataSet.md)
 >      * [Metadata](Metadata.md)
->        * [Dataset_ID](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id)
->        * [dateStamp](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dateStamp)
->        * [citation](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#citation)
->        * [dataset](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)
->        * [resourceLogoUrl](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#respurceLogoUrl)
->        * [References](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#References)
+>        * [Dataset_ID](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id)<br/>
+>        * [dateStamp](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dateStamp)<br/>
+>        * [citation](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#citation)<br/>
+>        * [dataset](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)<br/>
+>        * [resourceLogoUrl](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#respurceLogoUrl)<br/>
+>        * [References](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#References)<br/>
 >      * [TaxonRecord](TaxonRecord.md)
 >        * [RecordMetadata](RecordMetadata)
 >        * [BaseElements](BaseElements)
