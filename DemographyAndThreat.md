@@ -4,6 +4,7 @@ Information concerning the demographic aspects of the species: Territory, Popula
 
 **Class:** [DemographyAndThreatClass] (https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass)
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p21.png)
 <h3><b>Legend:</b></h3>
 |Image|Description|
 |:----|:----------|
