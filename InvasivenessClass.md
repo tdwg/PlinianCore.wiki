@@ -15,13 +15,13 @@
 
 > <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/InvasivenessAtomizedClass
+> <b>Class:</b> [Invasiveness](https://github.com/pliniancore/documentation/wiki/InvasivenessAtomizedClass)
 
 > # Ancillary Data #
 
 > <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/AncillaryDataClass
+> <b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 ***
 
@@ -33,13 +33,13 @@
 
 > Unstructured information.
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/NormalString
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Ancillary Data #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/AncillaryDataClass
+> <b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 
 <br>
