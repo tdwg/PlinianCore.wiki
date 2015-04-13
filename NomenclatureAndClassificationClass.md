@@ -28,7 +28,7 @@ Standard information for every known taxon.
 
 >>Ancillary Data.
 
->><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md'>https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md</a>
+>><b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 > # Synonyms #
 
@@ -36,7 +36,7 @@ Standard information for every known taxon.
 
 > Different names for this taxon. This concept is a placeholder field.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/SynonymsClass.md
+> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/SynonymsClass
 
 
 > # Common Names #
@@ -45,7 +45,7 @@ Standard information for every known taxon.
 
 > A list of common names, in alphabetic order, optionally followed by language and region where it is used. For example, name1 (language, region), name2 (language, region). If language or region is omitted, it is assumed to be unknown.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/CommonNamesClass.md
+> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/CommonNamesClass
 
 > # Hierarchy #
 
@@ -53,7 +53,7 @@ Standard information for every known taxon.
 
 > Hierarchical categories. Modified from Linnean Core. Option: fill all or principal ranks and optionally provide keys.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/HierarchyClass.md
+> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/HierarchyClass
 
 
 > # Misc Details #
@@ -62,9 +62,9 @@ Standard information for every known taxon.
 
 > Miscellaneus: notes attached to the taxon information. E.g. Pronunciation, etymology, ...
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/MiscDetailClass.md
+> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/MiscDetailClass
+***
 
-###
 
 > # Nomenclature and Classification unstructured #
 
@@ -94,5 +94,4 @@ Standard information for every known taxon.
 |![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
 |![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
 |![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
-
 
