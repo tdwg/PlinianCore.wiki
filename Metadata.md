@@ -4,6 +4,7 @@ Information about the collections of records.
 
 **Class:** [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p79.png)
 <h3><b>Legend:</b></h3>
 
 |Image|Description|
