@@ -31,7 +31,7 @@ Plinian core is made up for a group of elements that you can see below:
          * [dataset](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)<br/>
          * [resourceLogoUrl](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#respurceLogoUrl)<br/>
          * [References](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#References)<br/>
-       * [TaxonRecord](TaxonRecord.md)
+       * [TaxonRecord](TaxonRecord)
          * [RecordMetadata](RecordMetadata)
          * [BaseElements](BaseElements)
          * [NomenclatureAndClassification](NomenclatureAndClassification)
@@ -42,16 +42,23 @@ Plinian core is made up for a group of elements that you can see below:
          * [DemographyAndConservation](DemographyAndConservation)
          * [UsesManagementAndConservation](UsesManagementAndConservation)
          * [associatedParty](associatedParty)
-         * [References](References.md)
+         * [References](References)
          * [AncillaryData](AncillaryData)
        * [AncillaryData](AncillaryData)
 
 
 Each element is of a kind of data or Class. So, in each definition in Plinian Core 3, you can see: the name, the properties, the definition, class and, if the element belongs to other standard, a Quick Reference to the source standard.
 
-e.g.
+<b>e.g:</b>
 
-![http://img801.imageshack.us/img801/4161/nyba.jpg](http://img801.imageshack.us/img801/4161/nyba.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+
+<style:"font-color:red>Definition:</style>Information about the collections of records.
+
+<span style="color: red">Class references:</span>**Class:** [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p79.png)
+<h3><b>Legend:</b></h3>
 
 Now, you can see a legend of the properties of the elements.
 
