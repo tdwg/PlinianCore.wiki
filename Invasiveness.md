@@ -4,6 +4,8 @@ Information about invasive exotic species that could threaten to ecosystem, habi
 
 **Class:**  [InvasivenessClass] (https://github.com/PlinianCore/Documentation/wiki/InvasivenessClass)
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p61.png)
+
 <h3><b>Legend:</b></h3>
 
 |Image|Description|
