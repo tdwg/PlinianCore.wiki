@@ -64,6 +64,7 @@ Standard information for every known taxon.
 
 > <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/MiscDetailClass.md
 
+###
 
 > # Nomenclature and Classification unstructured #
 
