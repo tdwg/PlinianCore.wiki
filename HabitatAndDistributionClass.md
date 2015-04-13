@@ -33,7 +33,7 @@ Distribution of the species
 
 > Organism that lives exclusively in a particular territory and not found anywhere else.
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/EndemicClass
+> <b>Class:</b> [EndemicClass](https://github.com/pliniancore/documentation/wiki/EndemicClass)
 
 
 ---
@@ -45,6 +45,8 @@ Distribution of the species
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
+Habitat and Distribution element in block text format.
+
 > <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
@@ -52,6 +54,8 @@ Distribution of the species
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
+Ancillary information of HabitatAndDistributionUnstructured element.
+ 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 
