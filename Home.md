@@ -31,20 +31,20 @@ Below, you can see a structure that can  be used it to look at the elements that
          * [dataset](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)<br/>
          * [resourceLogoUrl](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#respurceLogoUrl)<br/>
          * [References](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#References)<br/>
->      * [TaxonRecord](TaxonRecord.md)
->        * [RecordMetadata](RecordMetadata)
->        * [BaseElements](BaseElements)
->        * [NomenclatureAndClassification](NomenclatureAndClassification)
->        * [TaxonomicalDescription](TaxonomicalDescription)
->        * [NaturalHistory](NaturalHistory)
->        * [Invasiveness](Invasiveness)
->        * [HabitatAndDistribution](HabitatAndDistribution)
->        * [DemographyAndConservation](DemographyAndConservation)
->        * [UsesManagementAndConservation](UsesManagementAndConservation)
->        * [associatedParty](associatedParty)
->        * [References](References.md)
->        * [AncillaryData](AncillaryData)
->      * [AncillaryData](AncillaryData)
+       * [TaxonRecord](TaxonRecord.md)
+         * [RecordMetadata](RecordMetadata)
+         * [BaseElements](BaseElements)
+         * [NomenclatureAndClassification](NomenclatureAndClassification)
+         * [TaxonomicalDescription](TaxonomicalDescription)
+         * [NaturalHistory](NaturalHistory)
+         * [Invasiveness](Invasiveness)
+         * [HabitatAndDistribution](HabitatAndDistribution)
+         * [DemographyAndConservation](DemographyAndConservation)
+         * [UsesManagementAndConservation](UsesManagementAndConservation)
+         * [associatedParty](associatedParty)
+         * [References](References.md)
+         * [AncillaryData](AncillaryData)
+       * [AncillaryData](AncillaryData)
 
 
 Each element is of a kind of data or Class. So, in each definition in Plinian Core 3, you can see: the name, the properties, the definition, class and, if the element belongs to other standard, a Quick Reference to the source standard.
