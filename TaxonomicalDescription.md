@@ -4,6 +4,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 **Class:** [TaxonomicalDescriptionClass] (https://github.com/PlinianCore/Documentation/wiki/TaxonomicalDescriptionClass)
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p103.png)
 
 <h3><b>Legend:</b></h3>
 |Image|Description|
