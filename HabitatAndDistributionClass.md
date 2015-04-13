@@ -5,9 +5,6 @@ Distribution of the species
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p158.png)
 
 
----
-
-
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Habitats #
