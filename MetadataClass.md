@@ -17,11 +17,13 @@ Information about the collections of records.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> The URI of an icon/logo symbolizing the project.
+> <B>Quick Reference:<B/> http://www.w3.org/TR/xmlschema-2/#date
 
-> <b>e.g.</b> http://www.unex.es/theme/nuevo_tema/common/images/logo_60.png
+> The date the metadata document was created or modified.
 
-> <b>Class:</b> xs:anyURY
+> <b>e.g:</b> 2002-10-10+13:00 
+
+> <b>Class:</b> xs:date.
 
 > # citation #
 
@@ -38,13 +40,14 @@ Information about the collections of records.
 
 > The dataset element is a wrapper for all other elements relating to a single dataset.
 
-> <b>Class references:</b> [DatasetType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./././eml-dataset.html#DatasetType) EML.
+> <b>Class:</b> [DatasetType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./././eml-dataset.html#DatasetType) EML.
 
 
 > # resourceLogoUrl #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
+> <b>Quick Reference:</b> http://www.w3.org/TR/xmlschema-2/#anyURI
 > The URI of an icon/logo symbolizing the project.
 
 > <b>e.g.</b> http://www.unex.es/theme/nuevo_tema/common/images/logo_60.png
