@@ -10,7 +10,7 @@
 
 > Brief description, presented in a simple technical language, to distinguish the species from other close or similar ones.
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/NormalString
+> <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Full Description #
 
@@ -18,7 +18,7 @@
 
 > Complete and detailed account of the taxonomic and systematic characters, i.e. those that define and allow to recognize an organism.
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/FullDescriptionClass
+> <b>Class:</b> [FullDescription] (https://github.com/pliniancore/documentation/wiki/FullDescriptionClass)
 
 > # Identification Keys #
 
@@ -44,13 +44,11 @@
 
 >><b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
-
+***
 
 > # Taxonomical Description Unstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-***
 
 > Unstructured information.
 
