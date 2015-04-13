@@ -17,7 +17,7 @@ Information about the collections of records.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> <B>Quick Reference:<B/> http://www.w3.org/TR/xmlschema-2/#date
+> <b>Quick Reference:<b /> http://www.w3.org/TR/xmlschema-2/#date
 
 > The date the metadata document was created or modified.
 
