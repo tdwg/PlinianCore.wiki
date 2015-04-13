@@ -15,7 +15,7 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.)
 
-> <b>Class:</b> [Territory](https://github.com/pliniancore/documentation/wiki/TerritoryClass)
+> <b>Class:</b> [TerritoryClass](https://github.com/pliniancore/documentation/wiki/TerritoryClass)
 
 
 > # Population Biology #
@@ -41,8 +41,7 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > Direct threats are the proximate human activities or processes that have caused, are causing, or may cause the destruction, degradation, and/or impairment of biodiversity targets (e.g., unsustainable fishing or logging). Direct threats are synonymous with sources of stress and proximate pressures. Threats can be past (historical), ongoing, and/or likely to occur in the future.
 
-> A <b>controlled vocabulary</b>  is recommended to use by user in <b>Attribute</b> field of <b>DetailClass</b>.
-> <b>e.g.</b> IUCN Threats Classification Scheme
+> A <b>controlled vocabulary</b>  is recommended.
 
 > <b>Class:</b> [DirectThreatsClass](https://github.com/pliniancore/documentation/wiki/DirectThreatsClass)
 
