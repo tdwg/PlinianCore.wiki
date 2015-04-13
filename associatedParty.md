@@ -6,8 +6,6 @@ A party associated with the resource. Parties have particular role. (EML-RESOURC
 
 **Class:** [AgentWithRoleType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p94.png)
-
 <h3><b>Legend:</b></h3>
 
 |Image|Description|
