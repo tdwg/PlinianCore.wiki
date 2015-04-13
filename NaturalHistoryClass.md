@@ -126,10 +126,13 @@ Most relevant description about the species.
 
 > <b>Quick Reference:</b> Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.
 
+***
+
 > # Natural History Unstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
+> Natural history in block text format.
 
 > <b>Class:</b> https://github.com/pliniancore/documentation/wiki/NormalString
 
@@ -138,6 +141,7 @@ Most relevant description about the species.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
+> Ancillary information of Natural history.
 
 > <b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
