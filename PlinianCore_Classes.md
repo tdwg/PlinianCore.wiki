@@ -17,7 +17,7 @@ List of the classes that makes up the standard of Plinian Core:
    - [NaturalHistory] (NaturalHistoryClass)
    - [Invasiveness] (InvasivenessClass)
    - [HabitatAndDistribution] (HabitatAndDistributionClass)
-   - [DemographyAndThreat] (DemograhpyAndThreatClass)
+   - [DemographyAndThreat] (DemographyAndThreatClass)
    - [UsesManagementAndConservation] (UsesManagementAndConservationClass)
    - [associatedParty] (associatedPartyClass)
    - [References] (ReferencesClass)
