@@ -62,7 +62,8 @@ Standard information for every known taxon.
 
 > Miscellaneus: notes attached to the taxon information. E.g. Pronunciation, etymology, ...
 
-> <b>Class:</b> [MiscDetails](https://github.com/pliniancore/documentation/wiki/MiscDetailClass)
+> <b>Class:</b> [MiscDetails](https://github.com/pliniancore/documentation/wiki/MiscDetailClass) <BR />
+
 ***
 
 
