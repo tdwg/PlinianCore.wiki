@@ -1,9 +1,8 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p94.png)
-
 <b>Class Reference:</b> [eol:referenceType] (http://eol.org/info/148).
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p94.png)
 <h3><b>Legend:</b></h3>
 
 |Image|Description|
