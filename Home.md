@@ -55,7 +55,7 @@ e.g.
 
 Now, you can see a legend of the properties of the elements.
 
-<h2><b>- List of Properties:</b></h2>
+<h2><b>- Properties legend:</b></h2>
 
 |Image|Description|
 |:----|:----------|
