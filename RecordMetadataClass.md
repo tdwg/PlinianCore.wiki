@@ -3,7 +3,7 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p93.png)
 
 
-
+This element includes the information about the Version, Revision,the language and target audiences of the Taxon Record.
 
 > # Language #
 
