@@ -45,7 +45,7 @@ Distribution of the species
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-Habitat and Distribution element in block text format.
+> Habitat and Distribution element in block text format.
 
 > <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -54,7 +54,7 @@ Habitat and Distribution element in block text format.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-Ancillary information of HabitatAndDistributionUnstructured element.
+> Ancillary information of HabitatAndDistributionUnstructured element.
  
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
