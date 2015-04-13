@@ -1,65 +1,58 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 Distribution of the species
 
-![http://img841.imageshack.us/img841/6128/81cr.jpg](http://img841.imageshack.us/img841/6128/81cr.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p158.png)
 
-
-
-
-<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
 
 ---
 
 
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Habitats #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > General description of the sites where the species is found (ecosystem, forest, environment or microhabitat). (Placeholder).
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/HabitatClass.md
+> <b>Class:</b> [HabitatClass](https://github.com/pliniancore/documentation/wiki/HabitatClass)
 
 > # Distribution #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> !![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Species geographical  distribution.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DistributionClass.md
+> <b>Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
 
 
 > # Endemic #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Organism that lives exclusively in a particular territory and not found anywhere else.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/EndemicClass.md
+> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/EndemicClass
 
 
 ---
 
 
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Habitat And Distribution Unstructured #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
 > # Ancillary Data #
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
-
-
----
+> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 
 <br>
