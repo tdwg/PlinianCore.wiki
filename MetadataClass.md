@@ -48,6 +48,7 @@ Information about the collections of records.
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
 > <b>Quick Reference:</b> http://www.w3.org/TR/xmlschema-2/#anyURI
+
 > The URI of an icon/logo symbolizing the project.
 
 > <b>e.g.</b> http://www.unex.es/theme/nuevo_tema/common/images/logo_60.png
