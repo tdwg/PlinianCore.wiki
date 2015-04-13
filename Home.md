@@ -27,10 +27,10 @@ Below, you can see a structure that can  be used it to look at the elements that
 >      * [Metadata](Metadata.md)
          * [Dataset_ID](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id)
          * [dateStamp](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dateStamp)<br/>
->        * [citation](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#citation)<br/>
->        * [dataset](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)<br/>
->        * [resourceLogoUrl](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#respurceLogoUrl)<br/>
->        * [References](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#References)<br/>
+         * [citation](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#citation)<br/>
+         * [dataset](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)<br/>
+         * [resourceLogoUrl](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#respurceLogoUrl)<br/>
+         * [References](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#References)<br/>
 >      * [TaxonRecord](TaxonRecord.md)
 >        * [RecordMetadata](RecordMetadata)
 >        * [BaseElements](BaseElements)
