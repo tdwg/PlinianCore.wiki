@@ -41,10 +41,9 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > Direct threats are the proximate human activities or processes that have caused, are causing, or may cause the destruction, degradation, and/or impairment of biodiversity targets (e.g., unsustainable fishing or logging). Direct threats are synonymous with sources of stress and proximate pressures. Threats can be past (historical), ongoing, and/or likely to occur in the future.
 
-> A <b>controlled vocabulary</b>  is recommended to use by user in <b>Attribute</b> field of <b>DetailClass</b>.
-> <b>e.g.</b> IUCN Threats Classification Scheme
+> A <b>controlled vocabulary</b>  is recommended.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DirectThreatsClass](https://github.com/pliniancore/documentation/wiki/DirectThreatsClass)
 
 > # Legislation #
 
