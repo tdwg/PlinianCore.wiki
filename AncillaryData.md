@@ -4,6 +4,8 @@ The AncillaryData element contains information that could be an image, an audio,
 
 <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p2.png)
+
 <h3><b>Legend:</b></h3>
 
 |Image|Description|
