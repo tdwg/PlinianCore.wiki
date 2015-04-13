@@ -134,7 +134,7 @@ Most relevant description about the species.
 
 > Natural history in block text format.
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/NormalString
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
 > # Ancillary Data #
