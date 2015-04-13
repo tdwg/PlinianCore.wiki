@@ -65,7 +65,7 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > Demography and Threat in block text format.
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/NormalString
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Ancillary Data #
 
