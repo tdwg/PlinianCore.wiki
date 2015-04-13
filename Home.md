@@ -19,7 +19,7 @@
 > <b>Poster:</b> [posterTDWG2013] (http://purl.org/pliniancore/posterTDWG2013)
 
 Below, you can see a structure that can  be used it to look at the elements that make up Plinian Core 3.
-
+Plinian core is made up for a group of elements that you can see below:
 
 <h2><b>- List of elements:</b></h2>
 >  * [Plinian Core Elements](PlinianCore_Elements.md)
@@ -57,15 +57,15 @@ Now, you can see a legend of the properties of the elements.
 
 <h2><b>- List of Properties:</b></h2>
 
->|Image|Description|
->|:----|:----------|
->|<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />|Complex Type, the element is structured by more elements|
->|<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />|Sequence structure, the element is structured by a sequence of elements.|
->|<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />|Choice structure, the element is structured by only one element of the sequence.|
->|<img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />|Obligatory element|
->|<img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />|Optional element|
->|<img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />|minOccurs=0 maxOccurs=unbounded|
->|<img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />|minOccurs=1 maxOccurs=unbounded|
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
 
 <h2><b>- List of classes:</b></h2>
 
