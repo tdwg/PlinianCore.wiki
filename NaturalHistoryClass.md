@@ -1,4 +1,4 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /><img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
 
 Most relevant description about the species.
 
@@ -6,151 +6,151 @@ Most relevant description about the species.
 
 
 
-
 > # Life Form #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
-> <b>Controlled Vocabulary</b>
+> <b>Controlled vocabulary recommended</b>
 
 > General appearance. Characteristic mode of growth or occurrence associated to its environment, particularly for plants.  Comprising its size, shape, texture and orientation. Example:  tree, shrubs, herbs.
 
-> <b>Class:</b>  https://github.com/mcubillos/pliniancore/blob/wiki/LifeFormClass.md
+> <b>Class:</b>  [LifeForm](https://github.com/pliniancore/documentation/wiki/LifeFormClass)
 
 > # Life Cycle #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
 > Life history of a living organism: The course of developmental changes in an organism from fertilized zygote to maturity or stages through which an organism passes.
 
-> <b>Class:</b>  https://github.com/mcubillos/pliniancore/blob/wiki/LifeCycleClass.md
+> <b>Class:</b>  [LifeCycle](https://github.com/pliniancore/documentation/wiki/LifeCycleClass)
 
 
 > # Reproduction #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />  <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
 > <b>Controlled Vocabulary</b>
 
 > All data related to the production of offspring.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/ReproductionClass.md
+> <b>Class:</b> [Reproduction](https://github.com/pliniancore/documentation/wiki/ReproductionClass)
 
 
 > # Annual Cycles #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
 > Set of changes or events that recurrently take place at the same time of year and are influenced by seasonal and interannual climate variations. For example: reproduction, flowering, fruiting, emergence of insects, etc. Also called phenology, mainly in plants. In the case of migration, refers only to the timing of it; other data about this are gathered in MigratoryData.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AnnualCyclesClass.md
+> <b>Class:</b> [AnnualCycles](https://github.com/pliniancore/documentation/wiki/AnnualCyclesClass)
 
 
 > # Feeding #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
 > Information related to supply food for the development and sustenance of the individual and/or its offspring.
 
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/FeedingClass.md
+> <b>Class:</b> [Feeding](https://github.com/pliniancore/documentation/wiki/FeedingClass)
 
 
 > # Dispersal #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > The permanent spreading of individuals away from each other not including return. Dispersal determines the range over which genetic mixing occurs, and thus, the degree of homogeneity and inbreeding in a population.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DispersalClass.md
+> <b>Class:</b> [Dispersal](https://github.com/pliniancore/documentation/wiki/DispersalClass)
 
 > # Behavior #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Responses, reactions or movements made by an organism in a particular situation.
 
-> <b>Class:</b>  https://github.com/mcubillos/pliniancore/blob/wiki/BehaviorClass.md
+> <b>Class:</b>  [Behavior](https://github.com/pliniancore/documentation/wiki/BehaviorClass)
 
 > # Interactions #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Mutual or reciprocal actions or influences.  For example, predation, parasitism, mutualism, etc.  Relations with products grown and stored by man (plagues) are also included.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/InteractionsClass.md
+> <b>Class:</b> [Interactions](https://github.com/pliniancore/documentation/wiki/InteractionsClass)
 
 > # Molecular #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Information on the chemical structures and biological processes at the molecular level: DNA and proteins sequences, protein structures, expression profiles of genes protein domains, families of genes,  mutations, polymorphisms, involvement in disease, ... Undeveloped. Placeholder for connecting with standards developed by specialists. For example, Standards for Data Exchange and Management from Scalalife (http://www.scalalife.eu/content/data)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/MolecularDataClass.md
+> <b>Class:</b> [MolecularData](https://github.com/pliniancore/documentation/wiki/MolecularDataClass)
 
 > # Migratory #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > The regular, usually seasonal, movement of all or part of an animal population to and from a given area, which can occur in variable periods of time and even involve more than one generation.
 
-> <b>Class:</b>https://github.com/mcubillos/pliniancore/blob/wiki/MigratoryDataClass.md
+> <b>Class:</b> [Migratory](https://github.com/pliniancore/documentation/wiki/MigratoryClass)
 
 > # Ecological Significance #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
 > Ecological importance of the taxon. (Placeholder)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/EcologicalClass.md
+> <b>Class:</b> [Ecological](https://github.com/pliniancore/documentation/wiki/EcologicalClass)
 
 > # Misc Details #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
 > Miscellaneus: notes attached to the taxon natural history information.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/MiscDetailClass.md
+> <b>Class:</b> [MiscDetail] (https://github.com/pliniancore/documentation/wiki/MiscDetailClass)
 
 > # Environmental Envelope #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Set of environmental conditions within which it is believed that the species can persist; that is where its environmental requirements can be satisfied.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/EnvironmentalClass.md
+> <b>Class:</b> [Environmental] (https://github.com/pliniancore/documentation/wiki/EnvironmentalClass)
 
 > <b>Quick Reference:</b> Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.
 
 > # Natural History Unstructured #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/NormalString
 
 
 > # Ancillary Data #
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
-> <b>Class:</b>https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+> <b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 <br>
 
-<h2><b>Legend:</b></h2>
+<h3><b>Legend:</b></h3>
 
-<table><thead><th>Image</th><th>Description</th></thead><tbody>
-<tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
-<tr><td><img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /></td><td>Sequence structure</td></tr>
-<tr><td><img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' /></td><td>Choice structure</td></tr>
-<tr><td><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></td><td>Obligatory element</td></tr>
-<tr><td><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></td><td>Optional element</td></tr>
-<tr><td><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></td><td>minOccurs=0 maxOccurs=unbounded</td></tr>
-<tr><td><img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /></td><td>minOccurs=1 maxOccurs=unbounded</td></tr>
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
