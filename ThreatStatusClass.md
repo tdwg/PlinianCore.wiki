@@ -1,78 +1,44 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
-
-Information concerning the demographic aspects of the species, as well as the conservation status.
-
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p133.png)
-
-
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
-
-> # Territory #
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
-
-> Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.)
-
-> <b>Class:</b> [Territory](https://github.com/pliniancore/documentation/wiki/TerritoryClass)
-
-
-> # Population Biology #
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
-
-> Study of the variations in time and space as well as size and density of populations, and the factors that cause such variations.
-
-> <b>Class:</b> [PopulationBiologyClass](https://github.com/pliniancore/documentation/wiki/PopulationBiologyClass)
-
 > # Threat Status #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg) <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
 
 > Information about the status of the taxon.
 
-><B>Class:</B>[ThreatStatusClass](https://github.com/PlinianCore/Documentation/wiki/ThreatStatusClass)
+
+<blockquote><blockquote>
+<blockquote><h2>Threat Category</h2></blockquote>
+
+<blockquote><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></blockquote>
+
+<blockquote>Description of the threat status. A <b>controlled vocabulary</b> is recommended.</blockquote>
+
+<blockquote><b>e.g.</b> IUCN Red List Categories.</blockquote>
+
+<blockquote><h2>Authority</h2></blockquote>
+
+<blockquote><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></blockquote>
+
+<blockquote>Organism or institution that assess the status.</blockquote>
+
+<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md'>https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md</a></blockquote>
 
 
-> # Direct Threats #
+<blockquote><h2>Applies To</h2></blockquote>
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+<blockquote><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></blockquote>
 
-> Direct threats are the proximate human activities or processes that have caused, are causing, or may cause the destruction, degradation, and/or impairment of biodiversity targets (e.g., unsustainable fishing or logging). Direct threats are synonymous with sources of stress and proximate pressures. Threats can be past (historical), ongoing, and/or likely to occur in the future.
+<blockquote>Location where the status is used.</blockquote>
 
-> A <b>controlled vocabulary</b>  is recommended.
+<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/DistributionClass.md'>https://github.com/mcubillos/pliniancore/blob/wiki/DistributionClass.md</a></blockquote>
 
-> <b>Class:</b> [DirectThreatsClass](https://github.com/pliniancore/documentation/wiki/DirectThreatsClass)
+<blockquote><h2>Ancillary Data</h2></blockquote>
 
-> # Legislation #
+<blockquote><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></blockquote>
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+<blockquote>Ancillary information.</blockquote>
 
-> A national proposed  law or group of laws. A regional proposed  law or group of laws.
-
-> <b>Class:</b> [LegislationClass](https://github.com/pliniancore/documentation/wiki/LegislationClass)
-
-
----
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
-
-> # DemographyAndThreatUnstructured #
-
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
-
-> Demography and Threat in block text format.
-
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/NormalString
-
-> # Ancillary Data #
-
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
-
-> Ancillary information of DemographyAndThreatUnstructured element.
-
-> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md'>https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md</a>
+</blockquote></blockquote>
 
 
 <br>
