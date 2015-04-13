@@ -59,7 +59,7 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # Demography and Threat Unstructured #
+> # DemographyAndThreatUnstructured #
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
@@ -69,7 +69,7 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > # Ancillary Data #
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Ancillary information of DemographyAndThreatUnstructured element.
 
