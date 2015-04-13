@@ -44,7 +44,7 @@ Information concerning the demographic aspects of the species, as well as the co
 > A <b>controlled vocabulary</b>  is recommended to use by user in <b>Attribute</b> field of <b>DetailClass</b>.
 > <b>e.g.</b> IUCN Threats Classification Scheme
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DirectThreatsClass](https://github.com/pliniancore/documentation/wiki/DirectThreatsClass)
 
 > # Legislation #
 
