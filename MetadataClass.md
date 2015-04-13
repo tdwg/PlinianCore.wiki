@@ -7,7 +7,7 @@ Information about the collections of records.
 
 > # Dataset_ID #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
 > An identifier for the set of data.
 
@@ -15,7 +15,7 @@ Information about the collections of records.
 
 > # dateStamp #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
 > The URI of an icon/logo symbolizing the project.
 
@@ -34,11 +34,11 @@ Information about the collections of records.
 
 > # dataset #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
 > The dataset element is a wrapper for all other elements relating to a single dataset.
 
-> <b>Class:</b> [DatasetType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./././eml-dataset.html#DatasetType) EML.
+> <b>Class references:</b> [DatasetType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./././eml-dataset.html#DatasetType) EML.
 
 
 > # resourceLogoUrl #
@@ -51,13 +51,13 @@ Information about the collections of records.
 
 > <b>Class:</b> xs:anyURY
 
-> # keyword Set #
+> # References #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > This element is from EOL standard.
 
-> <b>Class Reference:</b> http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-resource.html#keywordSet
+> <b>Class Reference:</b> ![referenceType](https://github.com/PlinianCore/Documentation/wiki/associatedParty) EOL.
 
 
 <h3><b>Legend:</b></h3>
