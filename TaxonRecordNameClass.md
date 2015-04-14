@@ -2,7 +2,7 @@
 
 Complete information about the name of the taxon.
 
-index_p245.png
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p245.png)
 
 <h2>Scientific Name</h2>
 
