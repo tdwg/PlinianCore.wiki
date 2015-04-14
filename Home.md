@@ -7,7 +7,7 @@
 
 > <b>Application profiles already defined:</b>
 
-> It's important know how we can deploy a particular Application Profile. If we can check an AP, we have to download in the same folder that we have our AP, all the files that are located here: [xsd abstract-model stable-version](https://github.com/PlinianCore/Sources/tree/master/xsd/abstract%20models/stable%20version) 
+> It's important know how we can deploy an Application Profile. If we want to check an AP, we have to download in the same folder that we have our AP, all the files that are located in this link: [xsd abstract-model stable-version](https://github.com/PlinianCore/Sources/tree/master/xsd/abstract%20models/stable%20version). Then, when we open the AP in the editor, e.g: Altova, This one will validate the AP correctly.
 
 > <b>- <a href='http://www.sibcolombia.net/'>SIB_COLOMBIA</a>:</b>
 [AP_SIB-COLOMBIA_v3.2.1](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/application%20profiles/stable%20version//PliC3.2.1_AP_SIB-COLOMBIA.xsd) 
