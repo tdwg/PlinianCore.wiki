@@ -53,22 +53,27 @@ Each element is of a kind of data or Class. So, in each definition in Plinian Co
 
 The first thing that we can see it's the properties of the elements. In this case these properties are Complex element and Sequence. We can see the legend to know the different terms that we can see in this section and what is their definitions:
 
+<B>Name:</B> Medatada
+
+<B>Properties:</B>
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
+<B>Quick Reference:</B>
 If the element belongs to other scheme, we'll see the section Quick Reference, with the link to the web in which we can read the definition of the element in his own repository.
 
 After that, we can read the definition of the element.
 
-> Definition: Information about the collections of records.
+<B>Definition:</B>
+> Information about the collections of records.
 
+<B>Class:</B>
 Each element could be a complex element, in this case, the element defines a new structure:
-
 > **Class:** [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
 
+<B>Image:</B>
 Below we see the structure of the element in the scheme:
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p79.png)
-
 
 <h3><b>Legend:</b></h3>
 
