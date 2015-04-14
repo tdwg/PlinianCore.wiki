@@ -17,6 +17,8 @@ The recommended controlled vocabulary list includes:
 |02. Knowledgeable (Medium).|
 |03. General (Low).|
 
+<b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+
 ## Audiences Unstructured ##
 
 List audience codes separated by means of comma or /.
