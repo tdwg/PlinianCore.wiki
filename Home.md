@@ -91,7 +91,7 @@ In this structure you can see all the classes that are defined in Plinian Core 3
 
   * [Plinian Core Classes](PlinianCore_Classes)
     * [Metadata Class](MetadataClass)
-       * [DatasetType](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)
+       * [eml:DatasetType](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)
     * [BaseElementsClass](BaseElementsClass)
     * [RecordMetadataClass](RecordMetadataClass)
         * [VersionClass](VersionClass)
