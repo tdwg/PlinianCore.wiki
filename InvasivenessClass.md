@@ -4,34 +4,34 @@
 
 > <b>Quick Reference:</b> http://www.cbd.int/doc/legal/cbd-es.pdf.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p174.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p176.png)
 
 
 ***
 
 >![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg) 
 
-> # Invasiveness Atomized #
+> # InvasivenessAtomized #
 
 > <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)
 
 > Invasiveness information in structured format.
 
-> <b>Class:</b> [Invasiveness](https://github.com/pliniancore/documentation/wiki/InvasivenessAtomizedClass)
+> <b>Class:</b> [InvasivenessAtomizedClass](https://github.com/pliniancore/documentation/wiki/InvasivenessAtomizedClass)
 
-> # Ancillary Data #
+> # AncillaryData #
 
 > <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
 
 > Ancillary information of atomized invasiveness element.
 
-> <b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 ***
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # Invasiveness Unstructured #
+> # InvasivenessUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
@@ -39,13 +39,13 @@
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> # Ancillary Data #
+> # AncillaryData #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Ancillary information of unstructured invasiveness element.
 
-> <b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 
 <br>
