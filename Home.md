@@ -52,9 +52,9 @@ Each element is of a kind of data or Class. So, in each definition in Plinian Co
 <b>e.g:</b>
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
-```
+
 <style:"font-color:red>Definition:</style>Information about the collections of records.
-```
+
 <span style="color: red">Class references:</span>**Class:** [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p79.png)
