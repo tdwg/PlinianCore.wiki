@@ -72,7 +72,7 @@ Most relevant description about the species.
 
 > Responses, reactions or movements made by an organism in a particular situation.
 
-> <b>Class:</b>  [Behavior](https://github.com/pliniancore/documentation/wiki/BehaviorClass)
+> <b>Class:</b>  [BehaviorClass](https://github.com/pliniancore/documentation/wiki/BehaviorClass)
 
 > # Interactions #
 
@@ -80,7 +80,7 @@ Most relevant description about the species.
 
 > Mutual or reciprocal actions or influences.  For example, predation, parasitism, mutualism, etc.  Relations with products grown and stored by man (plagues) are also included.
 
-> <b>Class:</b> [Interactions](https://github.com/pliniancore/documentation/wiki/InteractionsClass)
+> <b>Class:</b> [InteractionsClass](https://github.com/pliniancore/documentation/wiki/InteractionsClass)
 
 > # MolecularData #
 
