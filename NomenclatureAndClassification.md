@@ -6,7 +6,7 @@ Standard information for every known taxon: Taxon Record Name, Synomyms, Common 
 **Class:** [NomenclatureAndClassificationClass] (https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass)
 
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p89.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p85.png)
 
 
 <h3><b>Legend:</b></h3>
