@@ -28,21 +28,7 @@
 > For example:
 > If we are in a register of a genre, this register would include the keys of the species that this register includes, and if it´s one specie, then it would include the key of the infraspecific rank (For plants: subspecies, variety forms)
 
->><h2>Keys</h2>
-
->>![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
-
->>Dichotomic or multientrance keys.
-
->><b>Class:</b> [NormalString](hhttps://github.com/pliniancore/documentation/wiki/NormalString)
-
->><h2>Ancillary Data</h2>
-
->>![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
-
->>Ancillary Data.
-
->><b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [IdentificationKeysClass](https://github.com/pliniancore/documentation/wiki/IdentificationKeyClass)
 
 ***
 
@@ -62,7 +48,7 @@
 
 > Ancillary Data.
 
-> <b>Class:</b> [AncillaryData] (https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 
 <h3><b>Legend:</b></h3>
