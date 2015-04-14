@@ -13,15 +13,6 @@ Standard information for every known taxon.
 
 > **Class:** [TaxonRecordNameClass](https://github.com/pliniancore/documentation/wiki/TaxonRecordNameClass)
 
-
->><h2>Ancillary Data</h2>
-
->>![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
-
->>Ancillary Data.
-
->><b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
-
 > # Synonyms #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
