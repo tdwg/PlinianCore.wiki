@@ -4,6 +4,7 @@ This element includes the information about the Version, Revision,the language a
 
 > <b>Class:</b> [RecordMetadataClass](https://github.com/PlinianCore/Documentation/wiki/RecordMetadataClass)
 
+![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p89.png)
 
 <h3><b>Legend:</b></h3>
 
