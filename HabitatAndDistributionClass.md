@@ -2,7 +2,7 @@
 
 Distribution of the species
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p158.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p159.png)
 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
@@ -47,7 +47,7 @@ Distribution of the species
 > <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
-> # Ancillary Data #
+> # AncillaryData #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
