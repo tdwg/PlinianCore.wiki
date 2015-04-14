@@ -32,7 +32,7 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > Information about the status of the taxon.
 
-><B>Class:</B>[ThreatStatusClass](https://github.com/PlinianCore/Documentation/wiki/ThreatStatusClass)
+><B>Class:</B> [ThreatStatusClass](https://github.com/PlinianCore/Documentation/wiki/ThreatStatusClass)
 
 
 > # Direct Threats #
