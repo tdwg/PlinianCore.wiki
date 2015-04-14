@@ -18,7 +18,7 @@
 
 > Complete and detailed account of the taxonomic and systematic characters, i.e. those that define and allow to recognize an organism.
 
-> <b>Class:</b> [FullDescription] (https://github.com/pliniancore/documentation/wiki/FullDescriptionClass)
+> <b>Class:</b> [FullDescriptionClass] (https://github.com/pliniancore/documentation/wiki/FullDescriptionClass)
 
 > # Identification Keys #
 
