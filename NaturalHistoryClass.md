@@ -105,7 +105,7 @@ Most relevant description about the species.
 
 > Ecological importance of the taxon. (Placeholder)
 
-> <b>Class:</b> [EcologicalSignificanceClass](https://github.com/pliniancore/documentation/wiki/EcologicalClass)
+> <b>Class:</b> [EcologicalSignificanceClass](https://github.com/pliniancore/documentation/wiki/EcologicalSignificanceClass)
 
 > # MiscDetails #
 
@@ -122,7 +122,7 @@ Most relevant description about the species.
 
 > Set of environmental conditions within which it is believed that the species can persist; that is where its environmental requirements can be satisfied.
 
-> <b>Class:</b> [EnvironmentalEnvelope] (https://github.com/pliniancore/documentation/wiki/EnvironmentalClass)
+> <b>Class:</b> [EnvironmentalEnvelopeClass] (https://github.com/pliniancore/documentation/wiki/EnvironmentalEnvelopeClass)
 
 > <b>Quick Reference:</b> Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.
 
