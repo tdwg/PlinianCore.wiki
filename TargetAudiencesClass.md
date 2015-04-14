@@ -4,6 +4,8 @@
 Users to which the information is addressed. The defined audiences are: Biodiversity researchers, teachers and students, decision makers, professionals from another areas and general public.
 
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p243.png)
+
 ## Audience ##
 
 <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
