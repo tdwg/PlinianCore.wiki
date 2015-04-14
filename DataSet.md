@@ -2,7 +2,7 @@
 
 Root element from which all other elements will branch from.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p20.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p18.png)
 
 
 
