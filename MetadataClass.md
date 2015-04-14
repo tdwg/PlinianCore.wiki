@@ -2,7 +2,7 @@
 
 Information about the collections of records.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p194.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p196.png)
 
 
 > # Dataset_ID #
