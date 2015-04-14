@@ -51,18 +51,24 @@ Each element is of a kind of data or Class. So, in each definition in Plinian Co
 
 <b>e.g:</b>
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+1. The first thing that we can see it's the properties of the elements. In this case these properties are Complex element and Sequence. We can see the legend to know the different terms that we can see in this section and what is their definitions:
 
-color.Red("Definition:")Information about the collections of records.
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-<span style="color: red">Class references:</span>**Class:** [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
+2. After that, we can read the definition of the element.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p79.png)
+> Definition: Information about the collections of records.
+
+3. Each element could be a complex element, in this case, the element defines a new structure:
+
+> **Class:** [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
+
+4. Below we see the structure of the element in the scheme:
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p79.png)
+
+> 5.
 <h3><b>Legend:</b></h3>
-
-Now, you can see a legend of the properties of the elements.
-
-<h2><b>- Properties legend:</b></h2>
 
 |Image|Description|
 |:----|:----------|
