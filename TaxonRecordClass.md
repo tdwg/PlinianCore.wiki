@@ -2,7 +2,7 @@
 
 Information about the record.
 
-![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p105.png)
+![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p101.png)
 
 <h3><b>Legend:</b></h3>
 
