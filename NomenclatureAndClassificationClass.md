@@ -2,7 +2,7 @@
 
 Standard information for every known taxon.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p210.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p212.png)
 
 
 > # Taxon Record Name #
