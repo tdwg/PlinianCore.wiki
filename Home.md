@@ -160,6 +160,6 @@ In this structure you can see all the classes that are defined in Plinian Core 3
         * [UsesAtomized Class](UsesAtomizedClass)
       * [ManagementAndConservation Class](ManagementAndConservationClass)
         * [ManagementAndConservationAtomized Class](ManagementAndConservationAtomizedClass)
-    * [AgentWithRoleType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty)
+    * [eml:AgentWithRoleType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty)
     * [eol:referenceType](http://eol.org/info/148)
     * [AncillaryData Class](AncillaryDataClass)
