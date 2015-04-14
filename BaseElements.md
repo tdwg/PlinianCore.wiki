@@ -4,6 +4,8 @@ Basic information to identify the record.
 
 > <b>Class:</b> [BaseElementsClass] (https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass)
 
+![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p8.png)
+
 <h3><b>Legend:</b></h3>
 
 |Image|Description|
