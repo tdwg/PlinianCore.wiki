@@ -2,7 +2,7 @@
 
 **Class:** [UsesManagementAndConservationClass] (https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p113.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p112.png)
 <h3><b>Legend:</b></h3>
 |Image|Description|
 |:----|:----------|
