@@ -13,7 +13,8 @@ index_p245.png
 Canonical name enforcing strict inclusion of only nomenclatural information - <i>not</i> taxonomic information. The name entered here must comply with rules and recommendations of the international nomenclatural code pertaining to the organisms (Zoological, Botanical, of Cultivated Pants, or Bacteriological).
 
 <b>Class:</b> <a href='http://www.tdwg.org/uploads/media/v101.xsd'>http://www.tdwg.org/uploads/media/v101.xsd</a> (tcs: Scientific Name)<br />
->><h2>Ancillary Data</h2>
+
+<h2>Ancillary Data</h2>
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
