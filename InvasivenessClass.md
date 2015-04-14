@@ -7,7 +7,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p176.png)
 
 
-***
 
 >![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg) 
 
