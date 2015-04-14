@@ -4,7 +4,7 @@ Most relevant description about the species: Life Form, Life Cycle, Reproduction
 
 **Class:** [NaturalHistoryClass] (https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p87.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p83.png)
 
 <h3><b>Legend:</b></h3>
 
