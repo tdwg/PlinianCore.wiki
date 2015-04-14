@@ -28,7 +28,7 @@ Standard information for every known taxon.
 
 >>Ancillary Data.
 
->><b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+>><b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 > # Synonyms #
 
@@ -36,7 +36,7 @@ Standard information for every known taxon.
 
 > Different names for this taxon. This concept is a placeholder field.
 
-> <b>Class:</b> [Synonyms](https://github.com/pliniancore/documentation/wiki/SynonymsClass)
+> <b>Class:</b> [SynonymsClass](https://github.com/pliniancore/documentation/wiki/SynonymsClass)
 
 
 > # Common Names #
@@ -45,7 +45,7 @@ Standard information for every known taxon.
 
 > A list of common names, in alphabetic order, optionally followed by language and region where it is used. For example, name1 (language, region), name2 (language, region). If language or region is omitted, it is assumed to be unknown.
 
-> <b>Class:</b> [CommonNames](https://github.com/pliniancore/documentation/wiki/CommonNamesClass)
+> <b>Class:</b> [CommonNamesClass](https://github.com/pliniancore/documentation/wiki/CommonNamesClass)
 
 > # Hierarchy #
 
@@ -53,7 +53,7 @@ Standard information for every known taxon.
 
 > Hierarchical categories. Modified from Linnean Core. Option: fill all or principal ranks and optionally provide keys.
 
-> <b>Class:</b> [Hierarchy](https://github.com/pliniancore/documentation/wiki/HierarchyClass)
+> <b>Class:</b> [HierarchyClass](https://github.com/pliniancore/documentation/wiki/HierarchyClass)
 
 
 > # Misc Details #
@@ -62,7 +62,7 @@ Standard information for every known taxon.
 
 > Miscellaneus: notes attached to the taxon information. E.g. Pronunciation, etymology, ...
 
-> <b>Class:</b> [MiscDetails](https://github.com/pliniancore/documentation/wiki/MiscDetailClass) <BR />
+> <b>Class:</b> [MiscDetailsClass](https://github.com/pliniancore/documentation/wiki/MiscDetailClass) <BR />
 
 ***
 
@@ -81,7 +81,7 @@ Standard information for every known taxon.
 
 > Ancillary information of the unstructured nomenclature and classification element.
 
-> <b>Class:</b> [AncillaryData](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 
 <h3><b>Legend:</b></h3>
