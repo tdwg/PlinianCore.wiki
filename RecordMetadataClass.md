@@ -20,7 +20,7 @@ This element includes the information about the Version, Revision,the language a
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p98.png)
 
-> **Class:**[TargetAudiencesClass](https://github.com/PlinianCore/Documentation/wiki/TargetAudiencesClass)
+> **Class:** [TargetAudiencesClass](https://github.com/PlinianCore/Documentation/wiki/TargetAudiencesClass)
 
 
 > # Version #
