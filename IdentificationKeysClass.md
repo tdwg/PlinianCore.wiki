@@ -7,18 +7,18 @@ For example:
 
 **Class:** [NormalString](hhttps://github.com/pliniancore/documentation/wiki/NormalString)
 
-<h2>Keys</h2>
+><h2>Keys</h2>
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+>![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-Dichotomic or multientrance keys.
+>Dichotomic or multientrance keys.
 
-<b>Class:</b> [NormalString](hhttps://github.com/pliniancore/documentation/wiki/NormalString)
+><b>Class:</b> [NormalString](hhttps://github.com/pliniancore/documentation/wiki/NormalString)
 
-<h2>Ancillary Data</h2>
+><h2>Ancillary Data</h2>
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+>![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-Ancillary Data.
+>Ancillary Data.
 
-<b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+><b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
