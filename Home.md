@@ -7,6 +7,8 @@
 
 > <b>Application profiles already defined:</b>
 
+> Wiki: [How to deploy an Application Profile](HowToDeployAP)
+
 > <b>- <a href='http://www.sibcolombia.net/'>SIB_COLOMBIA</a>:</b>
 [AP_SIB-COLOMBIA_v3.2.1](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/application%20profiles/stable%20version//PliC3.2.1_AP_SIB-COLOMBIA.xsd) 
 
