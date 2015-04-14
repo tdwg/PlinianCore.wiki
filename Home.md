@@ -22,9 +22,9 @@ Below, you can see a structure that can  be used it to look at the elements that
 Plinian core is made up for a group of elements that you can see below:
 
 <h2><b>- List of elements:</b></h2>
->  * [Plinian Core Elements](PlinianCore_Elements.md)
->    * [Dataset](DataSet.md)
->      * [Metadata](Metadata.md)
+>  * [Plinian Core Elements](PlinianCore_Elements)
+>    * [Dataset](DataSet)
+>      * [Metadata](Metadata)
          * [Dataset_ID](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id)
          * [dateStamp](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dateStamp)<br/>
          * [citation](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#citation)<br/>
@@ -54,6 +54,8 @@ Each element is of a kind of data or Class. So, in each definition in Plinian Co
 The first thing that we can see it's the properties of the elements. In this case these properties are Complex element and Sequence. We can see the legend to know the different terms that we can see in this section and what is their definitions:
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+
+If the element belongs to other scheme, we'll see the section Quick Reference, with the link to the web in which we can read the definition of the element in his own repository.
 
 After that, we can read the definition of the element.
 
