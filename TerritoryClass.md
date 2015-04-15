@@ -1,56 +1,62 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.)
+Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.).
 
-![http://img29.imageshack.us/img29/5427/cske.jpg](http://img29.imageshack.us/img29/5427/cske.jpg)
-
-
-
-<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p249.png)
 
 
----
+##Atomized branch##
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> # TerritoryAtomized #
 
-> # Territory Atomized #
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> Territory in structured format.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/TerritoryAtomizedClass.md
+> <b>Class:</b> [TerritoryAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/TerritoryAtomizedClass)
 
+> # AncillaryData #
 
----
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> Ancillary information of the TerritoryAtomized element.
 
-> # Territory Unstructured #
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+<BR />
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+##Unstructured branch##
 
-> # Ancillary Data #
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> # TerritoryUnstructured #
 
-> Ancillary information.
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+> Territory in block text format.
 
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
----
+> # AncillaryData #
 
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-<h2><b>Legend:</b></h2>
+> Ancillary information of the element TerritoryUnstructured.
+
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+
+<BR />
+
+<h3><b>Legend:</b></h3>
 
 |Image|Description|
 |:----|:----------|
-|<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />|Complex Type|
-|<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />|Sequence structure|
-|<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />|Choice structure|
-|<img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />|Obligatory element|
-|<img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />|Optional element|
-|<img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />|minOccurs=0 maxOccurs=unbounded|
-|<img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
