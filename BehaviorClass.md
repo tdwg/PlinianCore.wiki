@@ -5,13 +5,6 @@ Responses, reactions or movements made by an organism in a particular situation.
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p123.png)
 
 
-<h2><b>Behavior Class:</b></h2>
-
-Responses, reactions or movements made by an organism in a particular situation.
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
-
-
 ##Atomized branch##
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
