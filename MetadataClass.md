@@ -61,7 +61,7 @@ Information about the collections of records.
 
 > This element is from EOL standard.
 
-> <b>Class Reference:</b> [referenceType](https://github.com/PlinianCore/Documentation/wiki/associatedParty) EOL.
+> <b>Class Reference:</b> [ReferencesClass](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass) EOL.
 
 
 <h3><b>Legend:</b></h3>
