@@ -91,6 +91,6 @@ List of the classes that makes up the standard of Plinian Core:
    - [UsesAtomized Class] (UsesAtomizedClass)
 
 
-* Simplex classes:
+##Simplex classes:##
    - [NormalString] (NormalString)
    - [NormalDate] (NormalDate)
