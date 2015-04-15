@@ -25,9 +25,9 @@ Below, you can see a structure that can  be used it to look at the elements that
 Plinian core is made up for a group of elements that you can see below:
 
 <h2><b>- List of elements:</b></h2>
->  * [Plinian Core Elements](PlinianCore_Elements)
->    * [Dataset](DataSet)
->      * [Metadata](Metadata)
+  * [Plinian Core Elements](PlinianCore_Elements)
+    * [Dataset](DataSet)
+      * [Metadata](Metadata)
          * [Dataset_ID](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id)
          * [dateStamp](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dateStamp)<br/>
          * [citation](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#citation)<br/>
