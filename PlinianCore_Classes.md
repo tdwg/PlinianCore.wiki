@@ -64,10 +64,33 @@ List of the classes that makes up the standard of Plinian Core:
    - [Version Class] (VersionClass)
 
 ##Atomized classes:##
-   - [AnnualCylesAtomized Class] (AnnualCyclesAtomizedClass)
+   - [AnnualCyclesAtomized Class] (AnnualCyclesAtomizedClass)
+   - [BehaviorAtomized Class] (BehaviorAtomizedClass)
+   - [CommonNamesAtomized Class] (CommonNamesAtomizedClass)
+   - [DetailAtomized Class] (DetailAtomizedClass)
+   - [DispersalAtomized Class] (DispersalAtomizedClass)
+   - [DistributionAtomized Class] (DistributionAtomizedClass)
+   - [DirectThreats AtomizedClass] (DirectThreatsAtomizedClass)
+   - [EndemicAtomized Class] (EndemicAtomizedClass)
+   - [EcologicalSignificanceAtomized Class] (EcologicalSignificanceAtomizedClass)
+   - [EnvironmentalEnvelopeAtomized Class] (EnviromentalEnvelopeAtomizedClass)
+   - [FeedingAtomized Class] (FeedingAtomizedClass)
+   - [FullDescriptionAtomized Class] (FullDescriptionAtomizedClass)
+   - [Habitats Class] (HabitatsClass)
+   - [Interactions Class] (InteractionsClass)
+   - [InvasivenessAtomized Class] (InvasivenessAtomizedClass)
+   - [LegislationsAtomized Class] (LegislationsAtomizedClass)
+   - [LyfeCycleAtomized Class] (LyfeCycleAtomizedClass)
+   - [LifeFormAtomized Class] (LifeFormAtomizedClass)
+   - [ManagementAndConservationAtomized Class] (ManagementAndConservationAtomizedClass)     
+   - [MigratoryAtomized Class] (MigratoryAtomizedClass)
+   - [MolecularDataAtomized Class] (MolecularDataAtomizedClass)
+   - [PopulationBiologyAtomized Class] (PopulationBiologyAtomizedClass)
+   - [SynonymsAtomized Class] (SynonymsAtomizedClass)
+   - [TerritoryAtomized Class] (TerritoryAtomizedClass)
+   - [UsesAtomized Class] (UsesAtomizedClass)
 
 
-
-* Simplex Types:
-   * [NormalString] (NormalString)
-   * [NormalDate] (NormalDate)
+* Simplex classes:
+   - [NormalString] (NormalString)
+   - [NormalDate] (NormalDate)
