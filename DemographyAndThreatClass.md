@@ -1,13 +1,13 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 Information concerning the demographic aspects of the species, as well as the conservation status.
 
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p131.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p130.png)
 
+##Atomized branch##
 
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Territory #
 
@@ -28,7 +28,7 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > # ThreatStatus #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Information about the status of the taxon.
 
@@ -53,16 +53,18 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > <b>Class:</b> [LegislationClass](https://github.com/pliniancore/documentation/wiki/LegislationClass)
 
+<BR />
 
----
+##Unstructured branch##
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+
 
 > # DemographyAndThreatUnstructured #
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
-> Demography and Threat in block text format.
+> DemographyAndThreat in block text format.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
