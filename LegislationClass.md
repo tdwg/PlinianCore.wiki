@@ -13,6 +13,8 @@ A national proposed law or group of laws. A regional proposed law or group of la
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
+> Legislation in structured format.
+
 > <b>Class:</b> [LegislationAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass)
 
 > # AncillaryData #
