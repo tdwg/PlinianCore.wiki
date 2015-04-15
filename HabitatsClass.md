@@ -9,7 +9,7 @@ General description of the sites where the species is found (ecosystem, forest, 
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # HabitatsAtomized #
+> # HabitatAtomized #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
@@ -24,7 +24,7 @@ General description of the sites where the species is found (ecosystem, forest, 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the HabitatsAtomized element.
+> Ancillary information of the HabitatAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
@@ -34,7 +34,7 @@ General description of the sites where the species is found (ecosystem, forest, 
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # HabitatsUnstructured #
+> # HabitatUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
@@ -46,7 +46,7 @@ General description of the sites where the species is found (ecosystem, forest, 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element HabitatsUnstructured.
+> Ancillary information of the element HabitatUnstructured.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
