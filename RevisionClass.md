@@ -25,6 +25,8 @@ Creators, revision status and dates of the entire data collection.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
+> The date on which the resource was created.
+
 > <b>Quick Reference:</b> http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-created
 
 <BR />
