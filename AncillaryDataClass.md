@@ -6,10 +6,6 @@
 **Quick reference:** [eol:dataObjectbaseType](http://eol.org/info/148)
 
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
-
-**Quick Reference:**
-
 
 # dc:identifier #
 
