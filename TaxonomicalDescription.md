@@ -2,9 +2,9 @@
 
 Description of Taxon: Brief description, Full description, Identification keys and Ancillary Data.
 
-**Class:** [TaxonomicalDescriptionClass] (https://github.com/PlinianCore/Documentation/wiki/TaxonomicalDescriptionClass)
+> **Class:** [TaxonomicalDescriptionClass] (https://github.com/PlinianCore/Documentation/wiki/TaxonomicalDescriptionClass)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p99.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p98.png)
 
 <h3><b>Legend:</b></h3>
 |Image|Description|
