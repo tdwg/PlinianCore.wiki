@@ -52,6 +52,7 @@ Plinian core is made up for a group of elements that you can see below:
 
 Each element is of a kind of data or Class. So, in each definition in Plinian Core 3, you can see: the name, the properties, the definition, class and, if the element belongs to other standard, a Quick Reference to the source standard.
 
+---
 <b>e.g:</b>
 
 The first thing that we can see it's the properties of the elements. In this case these properties are Complex element and Sequence. We can see the legend to know the different terms that we can see in this section and what is their definitions:
@@ -87,6 +88,8 @@ Each element could be a complex element, in this case, the element defines a new
 Below we see the structure of the element in the scheme:
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p79.png)
+
+---
 
 <h2><b>- List of classes:</b></h2>
 
