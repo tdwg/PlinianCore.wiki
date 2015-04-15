@@ -9,11 +9,11 @@ VC. Life history of a living organism: The course of developmental changes in an
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # LyfeCycleAtomized #
+> # LifeCycleAtomized #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> LyfeCycle in structured format. <b>Controlled vocabulary</b> is recommended.
+> LifeCycle in structured format. Controlled vocabulary is recommended.
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
@@ -21,7 +21,7 @@ VC. Life history of a living organism: The course of developmental changes in an
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the LyfeCycleAtomized element.
+> Ancillary information of the LifeCycleAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
@@ -31,11 +31,11 @@ VC. Life history of a living organism: The course of developmental changes in an
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # LyfeCycleUnstructured #
+> # LifeCycleUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> LyfeCycles in block text format.
+> LifeCycles in block text format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -43,7 +43,7 @@ VC. Life history of a living organism: The course of developmental changes in an
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element LyfeCycleUnstructured.
+> Ancillary information of the element LifeCycleUnstructured.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
