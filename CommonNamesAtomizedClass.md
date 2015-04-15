@@ -23,7 +23,7 @@
 
 > Location where de common name is used.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DistributionClass.md
+> <b>Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
 
 > # Used By #
 
