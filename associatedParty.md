@@ -1,10 +1,10 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-**Quick reference:** [agentWithRoleType] (https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-resource.html#associatedParty)
-
 A party associated with the resource. Parties have particular role. (EML-RESOURCE)
 
-**Class:** [AgentWithRoleType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty)
+> **Quick reference:** [agentWithRoleType] (https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-resource.html#associatedParty)
+
+> **Class:** [AgentWithRoleType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty)
 
 <h3><b>Legend:</b></h3>
 
