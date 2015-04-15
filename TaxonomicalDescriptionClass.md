@@ -1,10 +1,13 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p244.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p243.png)
 
+##Atomized branch##
 
-> # Brief Description #
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+
+> # BriefDescription #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
@@ -12,7 +15,7 @@
 
 > <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> # Full Description #
+> # FullDescription #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
@@ -20,7 +23,7 @@
 
 > <b>Class:</b> [FullDescriptionClass] (https://github.com/pliniancore/documentation/wiki/FullDescriptionClass)
 
-> # Identification Keys #
+> # IdentificationKeys #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
@@ -30,7 +33,9 @@
 
 > <b>Class:</b> [IdentificationKeysClass](https://github.com/pliniancore/documentation/wiki/IdentificationKeyClass)
 
-***
+##Unstructured branch##
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # TaxonomicalDescriptionUnstructured #
 
@@ -46,7 +51,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary Data.
+> Ancillary information of the unstructured element TaxonomicalDescription.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
