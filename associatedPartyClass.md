@@ -2,7 +2,7 @@
 
 A party associated with the resource. Parties have a particular role.
 
-**Quick Reference:** https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty
+**Quick Reference:** [eml-ReponsibleParty](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty)
 
 <h2><b>Legend:</b></h2>
 
