@@ -23,13 +23,13 @@ Comment about the distribution of the species based on information from the coll
 
 >> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-<h2>Ancillary Data</h2>
+>> <h2>Ancillary Data</h2>
 
-<img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+>> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
 
-Ancillary information.
+>> Ancillary information.
 
-<b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+>> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 
 
