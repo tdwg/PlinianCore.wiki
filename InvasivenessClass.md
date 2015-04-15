@@ -1,14 +1,14 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> Information about invasive exotic species that could threaten native species, their habitats, and negatively impact human health, the economy (i.e. tourism, agriculture), and native ecosystems.
+Information about invasive exotic species that could threaten native species, their habitats, and negatively impact human health, the economy (i.e. tourism, agriculture), and native ecosystems.
 
-> <b>Quick Reference:</b> http://www.cbd.int/doc/legal/cbd-es.pdf.
+<b>Quick Reference:</b> http://www.cbd.int/doc/legal/cbd-es.pdf.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p176.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p175.png)
 
 
 
->![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg) 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg) 
 
 > # InvasivenessAtomized #
 
@@ -22,7 +22,7 @@
 
 > <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
 
-> Ancillary information of atomized invasiveness element.
+> Ancillary information of InvasivenessAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
@@ -42,7 +42,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of unstructured invasiveness element.
+> Ancillary information of  InvasivenessUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
