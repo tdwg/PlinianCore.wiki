@@ -35,7 +35,7 @@
 
 > UsesManagementAndConservation in block text format.
 
-> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/AncillaryDataClass
+> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
 > # AncillaryData #
 
