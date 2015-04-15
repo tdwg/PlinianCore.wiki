@@ -29,7 +29,6 @@ List of the classes that makes up the standard of Plinian Core:
    - [Behavior Class] (BehaviorClass)
    - [CommonNames Class] (CommonNamesClass)
    - [DemographyAndThreat Class] (DemographyAndThreatClass)
-   - [Detail Class] (DetailClass)
    - [Dispersal Class] (DispersalClass)
    - [Distribution Class] (DistributionClass)
    - [DirectThreats Class] (DirectThreatsClass)
