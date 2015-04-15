@@ -39,7 +39,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> LifeForms in block text format.
+> LifeForm in block text format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
