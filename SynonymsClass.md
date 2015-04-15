@@ -1,45 +1,62 @@
-<img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 Different names for this taxon. This concept is a placeholder field.
 
-![http://img46.imageshack.us/img46/4500/c61h.jpg](http://img46.imageshack.us/img46/4500/c61h.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p241.png)
 
 
+##Atomized branch##
 
-> # Synonyms Atomized #
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> # SynonymsAtomized #
 
-> Structured information. Name for this taxon. This concept is a placeholder field.
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/SynonymsAtomizedClass.md
+> Synonyms in structured format. Name for this taxon. This concept is a placeholder field.
 
-> # Synonyms Unstructured #
+> <b>Class:</b> [SynonymsAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/SynonymsAtomizedClass)
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> # AncillaryData #
 
-> Unstructured information.
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> Ancillary information of the SynonymsAtomized element.
 
-# Ancillary Data #
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-<img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+<BR />
 
-Ancillary information.
+##Unstructured branch##
 
-**Class:** https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
+> # SynonymsUnstructured #
 
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-<h2><b>Legend:</b></h2>
+> Synonyms in block text format.
+
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+
+> # AncillaryData #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+
+> Ancillary information of the element SynonymsUnstructured.
+
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+
+<BR />
+
+<h3><b>Legend:</b></h3>
 
 |Image|Description|
 |:----|:----------|
-|<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />|Complex Type|
-|<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />|Sequence structure|
-|<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />|Choice structure|
-|<img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />|Obligatory element|
-|<img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />|Optional element|
-|<img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />|minOccurs=0 maxOccurs=unbounded|
-|<img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
