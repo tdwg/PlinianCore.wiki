@@ -59,7 +59,7 @@ List of the classes that makes up the standard of Plinian Core:
 ##Simplex classes:##
    - [AnnualCyclesAtomized Class] (AnnualCyclesAtomizedClass)
    - [CommonNamesAtomized Class] (CommonNamesAtomizedClass)
-   - [DetailAtomized Class] (DetailAtomizedClass)
+   - [Detail Class] (DetailClass)
    - [DispersalAtomized Class] (DispersalAtomizedClass)
    - [DistributionAtomized Class] (DistributionAtomizedClass)
    - [EndemicAtomized Class] (EndemicAtomizedClass)
