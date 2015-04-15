@@ -45,7 +45,6 @@ List of the classes that makes up the standard of Plinian Core:
    - [LifeForm Class] (LifeFormClass)
    - [ManagementAndConservation Class] (ManagementAndConservationClass)     
    - [MeasurementOrFact Class] (MeasurementOrFactClass)
-   - [Metadata Class] (MetadataClass)
    - [Migratory Class] (MigratoryClass)
    - [MiscDetail Class] (MiscDetailClass)
    - [MolecularDataClass] (MolecularData Class)
