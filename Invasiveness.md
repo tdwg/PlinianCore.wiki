@@ -2,9 +2,9 @@
 
 Information about invasive exotic species that could threaten to ecosystem, habitats and species
 
-**Class:**  [InvasivenessClass] (https://github.com/PlinianCore/Documentation/wiki/InvasivenessClass)
+> **Class:**  [InvasivenessClass] (https://github.com/PlinianCore/Documentation/wiki/InvasivenessClass)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p58.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p56.png)
 
 <h3><b>Legend:</b></h3>
 
