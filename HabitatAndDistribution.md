@@ -2,9 +2,9 @@
 
 Habitat and Distribution of the species.
 
-**Class:** [HabitatAndDistributionClass] (https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass)
+> **Class:** [HabitatAndDistributionClass] (https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p47.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p45.png)
 
 <h3><b>Legend:</b></h3>
 |Image|Description|
