@@ -50,7 +50,7 @@ Plinian core is made up for a group of elements that you can see below:
        * [AncillaryData](AncillaryData)
 
 
----
+
 <BR />
 
 Each element is of a kind of data or Class. 
@@ -134,8 +134,7 @@ In this structure you can see all the classes that are defined in Plinian Core 3
     * [eol:referenceType](http://eol.org/info/148)
     * [AncillaryData Class](AncillaryDataClass)
 
-
----
+<BR />
 
 <h2><b>- Element Definition:</b></h2>
 
