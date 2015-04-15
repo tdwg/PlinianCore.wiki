@@ -40,7 +40,6 @@ List of the classes that makes up the standard of Plinian Core:
    - [Habitats Class] (HabitatsClass)
    - [Hierarchy Class] (HierarchyClass)
    - [Interactions Class] (InteractionsClass)
-   - [Invasiveness Class] (InvasivenessClass)
    - [Legislations Class] (LegislationsClass)
    - [LyfeCycle Class] (LyfeCycleClass)
    - [LifeForm Class] (LifeFormClass)
