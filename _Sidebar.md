@@ -19,6 +19,7 @@
        - [[AncillaryData|AncillaryData]]
 * [[Plinian Core Classes|PlinianCore_Classes]]
    - [[Generic Classes|PlinianCore_Classes#generic-classes]]
+   - [[Specific Classes|PlinianCore_Classes#specific-classes]]
    - [[Atomized Classes|PlinianCore_Classes#atomized-classes]]
 * [[About|About]]
 * [[Examples|Examples]]
