@@ -1,9 +1,9 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 Basic information to identify the record.
 
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p121.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p120.png)
 
 
 > # TaxonRecordID #
@@ -32,6 +32,8 @@ Basic information to identify the record.
 > According to Darwin Core: An Uniform Resource Name (URN) used as an unique identifier of the taxon record.
 
 > <b>e.g:</b> urn:lsid:ubio.org:namebank:11815
+
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # Abstract #
 
