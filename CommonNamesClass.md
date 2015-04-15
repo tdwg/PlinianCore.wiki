@@ -47,6 +47,7 @@ List of vernacular names.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
+<BR />
 
 <h3><b>Legend:</b></h3>
 
