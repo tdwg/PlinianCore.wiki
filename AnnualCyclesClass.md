@@ -2,7 +2,7 @@
 
 Set of changes or events that recurrently take place at the same time of year and are influenced by seasonal and interannual climate variations. For example: reproduction, flowering, fruiting, emergence of insects, etc. Also called phenology, mainly in plants. In the case of migration, refers only to the timing of it; other data about this are gathered in MigratoryClass.
 
-![http://img69.imageshack.us/img69/5277/6gum.jpg](http://img69.imageshack.us/img69/5277/6gum.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p119.png)
 
 
 
