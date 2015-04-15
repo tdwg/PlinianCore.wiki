@@ -5,20 +5,20 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p193.png)
 
 
-#dwc:measurementOrFact#
+>#dwc:measurementOrFact#
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
+>![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-<b>Class:</b>[dwc:MeassurementOrFactClass](http://rs.tdwg.org/dwc/terms/MeasurementOrFact)
+><b>Class:</b>[dwc:MeassurementOrFactClass](http://rs.tdwg.org/dwc/terms/MeasurementOrFact)
 
 
-The category of information pertaining to measurements, facts,  characteristics, or assertions about a resource (instance of data record, such as Occurrence, Taxon, Location, Event).
+>The category of information pertaining to measurements, facts,  characteristics, or assertions about a resource (instance of data record, such as Occurrence, Taxon, Location, Event).
 
-#relatedTo#
+>#relatedTo#
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+>![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-<b>Class:</b> [NormalString](https://github.com/mcubillos/pliniancore/blob/wiki/NormalString)
+><b>Class:</b> [NormalString](https://github.com/mcubillos/pliniancore/blob/wiki/NormalString)
 
 
 <BR />
