@@ -59,7 +59,7 @@ Each element is of a kind of data or Class.
 
 In this structure you can see all the classes that are defined in Plinian Core 3:
 
-  * [Plinian Core Classes](PlinianCore_Classes)
+>  * [Plinian Core Classes](PlinianCore_Classes)
     * [Metadata Class](MetadataClass)
        * [eml:DatasetType](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)
     * [BaseElementsClass](BaseElementsClass)
