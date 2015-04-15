@@ -1,9 +1,13 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 Standard information for every known taxon.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p212.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p211.png)
 
+
+##Atomized branch##
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Taxon Record Name #
 
@@ -49,8 +53,9 @@ Standard information for every known taxon.
 
 ***
 
+##Unstructured branch##
 
-> # Nomenclature and Classification unstructured #
+> # NomenclatureAndClassificationUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
