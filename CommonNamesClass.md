@@ -1,53 +1,61 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /><img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 List of vernacular names.
 
-![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/images/CommonNamesClass.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p129.png)
 
-![http://img706.imageshack.us/img706/4496/2kf3.jpg](http://img706.imageshack.us/img706/4496/2kf3.jpg)
 
----
+##Atomized branch##
 
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # Common Names Atomized #
+> # CommonNamesAtomized #
 
-> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Class:</b> [CommonNamesAtomized] (https://github.com/PlinianCore/Documentation/wiki/CommonNamesAtomizedClass)
+> CommonNames in structured format.
 
-> # Ancillary Data #
+> <b>Class:</b> [CommonNamesAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/CommonNamesAtomizedClass)
 
-> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> # AncillaryData #
 
-> <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
----
+> Ancillary information of the CommonNamesAtomized element.
 
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-> # Common Names Unstructured #
+<BR />
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+##Unstructured branch##
 
-> Unstructured information.
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+
+> # Behavior Unstructured #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
+
+> CommonNames in block text format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # Ancillary Data #
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> Ancillary information of the element CommonNamesUnstructured.
 
----
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-<h2><b>Legend:</b></h2>
-<table><thead><th>Image</th><th>Description</th></thead><tbody>
-<tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
-<tr><td><img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /></td><td>Sequence structure</td></tr>
-<tr><td><img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' /></td><td>Choice structure</td></tr>
-<tr><td><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></td><td>Obligatory element</td></tr>
-<tr><td><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></td><td>Optional element</td></tr>
-<tr><td><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></td><td>minOccurs=0 maxOccurs=unbounded</td></tr>
-<tr><td><img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /></td><td>minOccurs=1 maxOccurs=unbounded</td></tr>
+
+<h3><b>Legend:</b></h3>
+
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
