@@ -1,10 +1,13 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 Most relevant description about the species.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p211.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p210.png)
 
 
+##Atomized branch##
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # LifeForm #
 
@@ -30,7 +33,7 @@ Most relevant description about the species.
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
-> <b>Controlled Vocabulary</b>
+> <b>Controlled Vocabulary recommended.</b>
 
 > All data related to the production of offspring.
 
@@ -112,7 +115,7 @@ Most relevant description about the species.
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
-> Miscellaneus: notes attached to the taxon natural history information.
+> Miscellaneous: notes attached to the taxon natural history information.
 
 > <b>Class:</b> [MiscDetailClass] (https://github.com/pliniancore/documentation/wiki/MiscDetailClass)
 
@@ -126,13 +129,15 @@ Most relevant description about the species.
 
 > <b>Quick Reference:</b> Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.
 
-***
+##unstructured branch##
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # NaturalHistoryUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> Natural history in block text format.
+> NaturalHistory in block text format.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -141,7 +146,7 @@ Most relevant description about the species.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of Natural history.
+> Ancillary information of the unstructured element NaturalHistory.
 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
