@@ -1,64 +1,64 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
 
-![http://img11.imageshack.us/img11/9599/yuce.jpg](http://img11.imageshack.us/img11/9599/yuce.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p276.png)
 
 
 
-<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
 
 ---
 
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Uses #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Ways in which species are utilized by people. Including Folklore
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/UsesClass.md
+> <b>Class:</b> [UsesClass](https://github.com/pliniancore/documentation/wiki/UsesClass)
 
 > # Management and Conservation #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Management: actions directed at conserving or restoring species / Conservation: interventions undertaken designed to preserve species.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/ManagementAndConservationClass.md
+> <b>Class:</b> [ManagementAndConservationClass](https://github.com/pliniancore/documentation/wiki/ManagementAndConservationClass)
 
 
 ---
 
 
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # Use Management and Conservation Unstructured #
+> # UseManagementAndConservationUnstructured #
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
 > Unstructured information.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+> <b>Class:</b> https://github.com/pliniancore/documentation/wiki/AncillaryDataClass
 
-> # Ancillary Data #
+> # AncillaryData #
 
-> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
 > Ancillary information.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
-
----
 
 <br>
-<h2><b>Legend:</b></h2>
 
-<table><thead><th>Image</th><th>Description</th></thead><tbody>
-<tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
-<tr><td><img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /></td><td>Sequence structure</td></tr>
-<tr><td><img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' /></td><td>Choice structure</td></tr>
-<tr><td><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></td><td>Obligatory element</td></tr>
-<tr><td><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></td><td>Optional element</td></tr>
-<tr><td><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></td><td>minOccurs=0 maxOccurs=unbounded</td></tr>
-<tr><td><img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /></td><td>minOccurs=1 maxOccurs=unbounded</td></tr>
+<h3><b>Legend:</b></h3>
+
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
