@@ -53,16 +53,16 @@ Plinian core is made up for a group of elements that you can see below:
 Each element is of a kind of data or Class. So, in each definition in Plinian Core 3, you can see: the name, the properties, the definition, class and, if the element belongs to other standard, a Quick Reference to the source standard.
 
 ---
-<b>e.g:</b>
+><b>e.g:</b>
 
-The first thing that we can see it's the properties of the elements. In this case these properties are Complex element and Sequence. We can see the legend to know the different terms that we can see in this section and what is their definitions:
+>The first thing that we can see it's the properties of the elements. In this case these properties are Complex element and Sequence. We can see the legend to know the different terms that we can see in this section and what is their definitions:
 
-<B>Name:</B> Metadata
+><B>Name:</B> Metadata
 
-<B>Properties:</B>
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+><B>Properties:</B>
+>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-|Image|Description|
+>>|Image|Description|
 |:----|:----------|
 |![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
 |![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
@@ -72,22 +72,22 @@ The first thing that we can see it's the properties of the elements. In this cas
 |![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
 |![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
 
-<B>Quick Reference:</B>
-If the element belongs to other scheme, we'll see the section Quick Reference, with the link to the web in which we can read the definition of the element in his own repository.
+><B>Quick Reference:</B>
+>If the element belongs to other scheme, we'll see the section Quick Reference, with the link to the web in which we can read the definition of the element in his own repository.
 
-After that, we can read the definition of the element.
+>After that, we can read the definition of the element.
 
-<B>Definition:</B>
-> Information about the collections of records.
+><B>Definition:</B>
+>> Information about the collections of records.
 
-<B>Class:</B>
-Each element could be a complex element, in this case, the element defines a new structure:
-> **Class:** [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
+><B>Class:</B>
+>Each element could be a complex element, in this case, the element defines a new structure:
+>> **Class:** [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
 
-<B>Image:</B>
-Below we see the structure of the element in the scheme:
+><B>Image:</B>
+>Below we see the structure of the element in the scheme:
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p79.png)
+>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p79.png)
 
 ---
 
