@@ -15,7 +15,7 @@ Management: actions directed at conserving or restoring species / Conservation: 
 
 > ManagementAndConservation in structured format. <b>Controlled vocabulary</b> is recommended.
 
-> <b>Class:</b> [ManagementAndConservationClass] (https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass)
+> <b>Class:</b> [ManagementAndConservationClass] (https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationAtomizedClass)
 
 > # AncillaryData #
 
