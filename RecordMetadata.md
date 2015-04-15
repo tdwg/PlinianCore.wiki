@@ -1,10 +1,10 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 This element includes the information about the Version, Revision,the language and target audiences of the Taxon Record.
 
 > <b>Class:</b> [RecordMetadataClass](https://github.com/PlinianCore/Documentation/wiki/RecordMetadataClass)
 
-![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p89.png)
+![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p88.png)
 
 <h3><b>Legend:</b></h3>
 
