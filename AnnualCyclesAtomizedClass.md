@@ -5,7 +5,7 @@
 
 > # Event #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
+>![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
 > A <b>controlled vocabulary</b> is recommended.
 
