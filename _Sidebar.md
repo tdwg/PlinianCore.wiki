@@ -20,7 +20,6 @@
 * [[Plinian Core Classes|PlinianCore_Classes]]
    - [[Generic|PlinianCore_Classes#generic-classes]]
    - [[Specific|PlinianCore_Classes#specific-classes]]
-   - [[Atomized|PlinianCore_Classes#atomized-classes]]
    - [[Simplex|PlinianCore_Classes#simplex-classes]]
 * [[About|About]]
 * [[Examples|Examples]]
