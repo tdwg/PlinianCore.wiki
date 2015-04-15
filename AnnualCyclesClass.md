@@ -15,7 +15,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > <b>Controlled vocabulary.</b> is recommended
 
-> Structured information.
+> AnnualCycles in structured format.
 
 > <b>Class:</b> [AnnualCyclesAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/AnnualCyclesAtomizedClass)
 
@@ -23,7 +23,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information.
+> Ancillary information of the AnnualCylesAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
