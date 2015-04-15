@@ -13,7 +13,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Controlled vocabulary.</b> is recommended
+> <b>Controlled vocabulary</b> is recommended
 
 > AnnualCycles in structured format.
 
