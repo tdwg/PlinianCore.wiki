@@ -47,6 +47,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
+<BR />
 
 <h3><b>Legend:</b></h3>
 
