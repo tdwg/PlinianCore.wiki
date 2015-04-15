@@ -7,6 +7,7 @@ Information about invasive exotic species that could threaten native species, th
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p175.png)
 
 
+##Atomized branch##
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg) 
 
@@ -26,9 +27,9 @@ Information about invasive exotic species that could threaten native species, th
 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
-***
+##Unstructured branch##
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # InvasivenessUnstructured #
 
