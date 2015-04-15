@@ -11,7 +11,7 @@
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
-> # start Time Interval #
+> # startTimeInterval #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
@@ -23,7 +23,7 @@
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
-> # end Time Interval #
+> # endTimeInterval #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
