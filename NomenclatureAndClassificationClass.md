@@ -59,7 +59,7 @@ Standard information for every known taxon.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> Nomenclature and Classification in block text format.
+> NomenclatureAndClassification in block text format.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
