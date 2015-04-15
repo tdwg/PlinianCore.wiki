@@ -49,6 +49,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
+<BR />
 
 <h3><b>Legend:</b></h3>
 
