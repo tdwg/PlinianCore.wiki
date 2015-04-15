@@ -29,11 +29,11 @@
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # UseManagementAndConservationUnstructured #
+> # UsesManagementAndConservationUnstructured #
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
-> Unstructured information.
+> UsesManagementAndConservation in block text format.
 
 > <b>Class:</b> https://github.com/pliniancore/documentation/wiki/AncillaryDataClass
 
@@ -41,7 +41,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Ancillary information.
+> Ancillary information of the unstructured element UsesManagementAndConservation.
 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
