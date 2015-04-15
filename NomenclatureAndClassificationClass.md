@@ -9,9 +9,9 @@ Standard information for every known taxon.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # Taxon Record Name #
+> # TaxonRecordName #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Complete information about the name of the taxon.
 
@@ -19,16 +19,16 @@ Standard information for every known taxon.
 
 > # Synonyms #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Different names for this taxon. This concept is a placeholder field.
 
 > <b>Class:</b> [SynonymsClass](https://github.com/pliniancore/documentation/wiki/SynonymsClass)
 
 
-> # Common Names #
+> # CommonNames #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > A list of common names, in alphabetic order, optionally followed by language and region where it is used. For example, name1 (language, region), name2 (language, region). If language or region is omitted, it is assumed to be unknown.
 
@@ -36,7 +36,7 @@ Standard information for every known taxon.
 
 > # Hierarchy #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Hierarchical categories. Modified from Linnean Core. Option: fill all or principal ranks and optionally provide keys.
 
@@ -45,7 +45,7 @@ Standard information for every known taxon.
 
 > # Misc Details #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Miscellaneus: notes attached to the taxon information. E.g. Pronunciation, etymology, ...
 
@@ -55,6 +55,8 @@ Standard information for every known taxon.
 
 ##Unstructured branch##
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+
 > # NomenclatureAndClassificationUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
@@ -63,7 +65,7 @@ Standard information for every known taxon.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> # Ancillary Data #
+> # AncillaryData #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
