@@ -1,10 +1,10 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
 Information about the collections of records.
 
 **Class:** [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p75.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p74.png)
 <h3><b>Legend:</b></h3>
 
 |Image|Description|
