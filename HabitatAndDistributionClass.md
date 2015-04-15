@@ -2,10 +2,12 @@
 
 Distribution of the species
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p159.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p158.png)
 
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+##Atomized branch##
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Habitats #
 
@@ -33,16 +35,15 @@ Distribution of the species
 > <b>Class:</b> [EndemicClass](https://github.com/pliniancore/documentation/wiki/EndemicClass)
 
 
----
+##Unstructured branch##
 
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # HabitatAndDistributionUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> Habitat and Distribution element in block text format.
+> HabitatAndDistribution element in block text format.
 
 > <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
 
