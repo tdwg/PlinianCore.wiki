@@ -2,7 +2,7 @@
 
 It represents the references that an element could have, in different formats.
 
-<b>Class Reference:</b> [eol:referenceType] (http://eol.org/info/148).
+><b>Class Reference:</b> [eol:referenceType] (http://eol.org/info/148).
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p89.png)
 
