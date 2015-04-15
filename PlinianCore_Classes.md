@@ -8,7 +8,7 @@ The schema of Plinian Core allows us use both branches and this characteristic i
 
 List of the classes that makes up the standard of Plinian Core:
 
-* General classes:
+* Generic classes:
    - [Metadata] (MetadataClass)
    - [BaseElements] (BaseElementsClass)
    - [RecordMetadata] (RecordMetadataClass)
@@ -23,6 +23,9 @@ List of the classes that makes up the standard of Plinian Core:
    - [References] (ReferencesClass)
    - [AncillaryData] (AncillaryDataClass)
 
+
+* Atomized classes:
+   -
 
 * List of all complex types that are sorted alphabetically:
    * [AncillaryData Class] (AncillaryDataClass)
