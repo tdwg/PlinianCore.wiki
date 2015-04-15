@@ -13,7 +13,7 @@ VC. Life history of a living organism: The course of developmental changes in an
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> LyfeCycle in structured format. Controlled vocabulary is recommended.
+> LyfeCycle in structured format. <b>Controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
