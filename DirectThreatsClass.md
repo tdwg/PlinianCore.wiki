@@ -9,7 +9,7 @@ VCR. Direct threats are the proximate human activities or processes that have ca
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # DirectThreatsAtomized #
+> # DirectThreatAtomized #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
@@ -31,7 +31,7 @@ VCR. Direct threats are the proximate human activities or processes that have ca
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # DirectThreatsUnstructured #
+> # DirectThreatUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
