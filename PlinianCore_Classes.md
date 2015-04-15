@@ -41,7 +41,7 @@ List of the classes that makes up the standard of Plinian Core:
    - [Hierarchy Class] (HierarchyClass)
    - [Interactions Class] (InteractionsClass)
    - [Legislation Class] (LegislationClass)
-   - [LyfeCycle Class] (LyfeCycleClass)
+   - [LifeCycle Class] (LifeCycleClass)
    - [LifeForm Class] (LifeFormClass)
    - [ManagementAndConservation Class] (ManagementAndConservationClass)     
    - [MeasurementOrFact Class] (MeasurementOrFactClass)
