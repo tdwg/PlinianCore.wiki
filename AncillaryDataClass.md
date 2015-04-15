@@ -1,11 +1,8 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p2.png)
-
-
 **Quick reference:** [eol:dataObjectbaseType](http://eol.org/info/148)
 
-
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p2.png)
 
 # dc:identifier #
 
