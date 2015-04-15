@@ -64,7 +64,6 @@ List of the classes that makes up the standard of Plinian Core:
    - [DistributionAtomized Class] (DistributionAtomizedClass)
    - [EndemicAtomized Class] (EndemicAtomizedClass)
    - [FeedingAtomized Class] (FeedingAtomizedClass)
-   - [FullDescriptionAtomized Class] (FullDescriptionAtomizedClass)
    - [Interaction Class] (InteractionClass)
    - [InvasivenessAtomized Class] (InvasivenessAtomizedClass)
    - [LegislationAtomized Class] (LegislationAtomizedClass)
