@@ -1,14 +1,11 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p275.png)
 
 
+##Atomized branch##
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
-
----
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Uses #
 
@@ -18,7 +15,7 @@
 
 > <b>Class:</b> [UsesClass](https://github.com/pliniancore/documentation/wiki/UsesClass)
 
-> # Management and Conservation #
+> # ManagementAndConservation #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
@@ -26,11 +23,11 @@
 
 > <b>Class:</b> [ManagementAndConservationClass](https://github.com/pliniancore/documentation/wiki/ManagementAndConservationClass)
 
+<BR />
 
----
+##Unstructured branch##
 
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # UseManagementAndConservationUnstructured #
 
