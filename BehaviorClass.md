@@ -9,13 +9,13 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # Behavior Atomized #
+> # BehaviorAtomized #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Behavior in structured format.
 
-> <b>Class:</b> [Detail] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Ancillary information of the BehaviorAtomized element.
 
-> <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -31,21 +31,21 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> # Behavior Unstructured #
+> # BehaviorUnstructured #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
 > Behavior in block text format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
-> # Ancillary Data #
+> # AncillaryData #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Ancillary information of the element BehaviorUnstructured.
 
-> <b>Class:</b> [AncillaryData] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
 <BR />
 
