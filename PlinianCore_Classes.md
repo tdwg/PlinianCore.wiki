@@ -25,7 +25,7 @@ List of the classes that makes up the standard of Plinian Core:
 
 
 ##Atomized classes:##
-   - [AnnualCylesAtomized Class] (AnnualCylesAtomizedClass)
+   - [AnnualCylesAtomized Class] (AnnualCyclesAtomizedClass)
 
 * List of all complex types that are sorted alphabetically:
    * [AncillaryData Class] (AncillaryDataClass)
