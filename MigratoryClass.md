@@ -35,7 +35,7 @@ The regular, usually seasonal, movement of all or part of an animal population o
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Migratorys in block text format.
+> Migratory in block text format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
