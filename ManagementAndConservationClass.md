@@ -13,7 +13,7 @@ Management: actions directed at conserving or restoring species / Conservation: 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> ManagementAndConservation in structured format. <b>Controlled vocanulary</b> is recommended.
+> ManagementAndConservation in structured format. <b>Controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [ManagementAndConservationClass] (https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass)
 
