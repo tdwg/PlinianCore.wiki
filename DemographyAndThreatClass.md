@@ -18,7 +18,7 @@ Information concerning the demographic aspects of the species, as well as the co
 > <b>Class:</b> [TerritoryClass](https://github.com/pliniancore/documentation/wiki/TerritoryClass)
 
 
-> # Population Biology #
+> # PopulationBiology #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
@@ -26,16 +26,16 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > <b>Class:</b> [PopulationBiologyClass](https://github.com/pliniancore/documentation/wiki/PopulationBiologyClass)
 
-> # Threat Status #
+> # ThreatStatus #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg) <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
 
 > Information about the status of the taxon.
 
 ><B>Class:</B> [ThreatStatusClass](https://github.com/PlinianCore/Documentation/wiki/ThreatStatusClass)
 
 
-> # Direct Threats #
+> # DirectThreats #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
@@ -66,7 +66,7 @@ Information concerning the demographic aspects of the species, as well as the co
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> # Ancillary Data #
+> # AncillaryData #
 
 > <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
