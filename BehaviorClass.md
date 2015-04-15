@@ -17,9 +17,9 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > <b>Class:</b> [Detail] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
-> # Ancillary Data #
+> # AncillaryData #
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Ancillary information of the BehaviorAtomized element.
 
@@ -33,7 +33,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > # Behavior Unstructured #
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Behavior in block text format.
 
@@ -41,7 +41,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > # Ancillary Data #
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Ancillary information of the element BehaviorUnstructured.
 
