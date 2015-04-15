@@ -11,7 +11,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > # AnnualCycleAtomized #
 
-> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > <b>Controlled vocabulary</b> is recommended
 
@@ -21,7 +21,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > # AncillaryData #
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Ancillary information of the AnnualCylesAtomized element.
 
@@ -35,7 +35,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > # AnnualCycleUnstructured #
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
 > AnnualCyles in block text format.
 
@@ -43,7 +43,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > # AncillaryData #
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Ancillary information of the unstructured element AnnualCycles.
 
