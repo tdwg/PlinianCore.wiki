@@ -18,7 +18,7 @@ This element includes the information about the Version, Revision,the language a
 
 > Users to which the information is addressed. The defined audiences are: Biodiversity researchers, teachers and students, decision makers, professionals from another areas and general public.
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p98.png)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p97.png)
 
 > **Class:** [TargetAudiencesClass](https://github.com/PlinianCore/Documentation/wiki/TargetAudiencesClass)
 
