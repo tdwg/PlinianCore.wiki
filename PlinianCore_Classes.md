@@ -37,7 +37,6 @@ List of the classes that makes up the standard of Plinian Core:
    - [EnvironmentalEnvelope Class] (EnviromentalEnvelopeClass)
    - [Feeding Class] (FeedingClass)
    - [FullDescription Class] (FullDescriptionClass)
-   - [HabitatsAndDistribution Class] (HabitatsAndDistributionClass)
    - [Habitats Class] (HabitatsClass)
    - [Hierarchy Class] (HierarchyClass)
    - [Interactions Class] (InteractionsClass)
