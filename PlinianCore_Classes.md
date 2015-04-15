@@ -47,7 +47,7 @@ List of the classes that makes up the standard of Plinian Core:
    - [MeasurementOrFact Class] (MeasurementOrFactClass)
    - [Migratory Class] (MigratoryClass)
    - [MiscDetail Class] (MiscDetailClass)
-   - [MolecularDataClass] (MolecularData Class)
+   - [MolecularData Class] (MolecularDataClass)
    - [NaturalHistory Class] (NaturalHistoryClass)
    - [NomenclatureAndClassification Class] (NomenclatureAndClassificationClass)
    - [PopulationBiology Class] (PopulationBiologyClass)
