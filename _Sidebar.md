@@ -18,6 +18,8 @@
           * [[AncillaryData|AncillaryData]]
        - [[AncillaryData|AncillaryData]]
 * [[Plinian Core Classes|PlinianCore_Classes]]
+   - [[Generic Classes|PlinianCore_Classes#generic-classes]]
+   - [[Atomized Classes|PlinianCore_Classes#atomized-classes]]
 * [[About|About]]
 * [[Examples|Examples]]
    - [[Plinian core & IPT| PlinianCore&IPT]]
