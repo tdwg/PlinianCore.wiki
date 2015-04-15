@@ -51,8 +51,6 @@ Standard information for every known taxon.
 
 > <b>Class:</b> [MiscDetailsClass](https://github.com/pliniancore/documentation/wiki/MiscDetailClass) <BR />
 
-***
-
 ##Unstructured branch##
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
