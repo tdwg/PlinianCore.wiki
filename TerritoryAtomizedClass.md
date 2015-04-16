@@ -1,51 +1,46 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
+Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.)
 
-![http://img802.imageshack.us/img802/9661/iphl.jpg](http://img802.imageshack.us/img802/9661/iphl.jpg)
-
-
-
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p46.png)
 
 
 
----
+> # ExtentOfOccurrence #
 
-> # Extent Of Occurence #
-
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > Area contained within the shortest continuous imaginary boundary which can be drawn to encompass all the known, inferred or projected sites of present occurrence of a taxon, excluding cases of  vagrancy.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> # Area Of Occupancy #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+> # AreaOfOccupancy #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
 > Area within its 'extent of occurrence' (see EOO) which is occupied by a taxon, excluding cases of vagrancy. The measure reflects the fact that a taxon will not usually occur throughout the area of its extent of occurrence, which may contain unsuitable or unoccupied habitats. Reference: http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailCLass.md
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
+> # AncillaryData #
 
-> # Ancillary Data #
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> Ancillary information for each TerritoryAtomized element.
 
-> Ancillary information.
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+<BR />
 
-
----
-
-<h2><b>Legend:</b></h2>
+<h3><b>Legend:</b></h3>
 
 |Image|Description|
 |:----|:----------|
-|<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />|Complex Type|
-|<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />|Sequence structure|
-|<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />|Choice structure|
-|<img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />|Obligatory element|
-|<img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />|Optional element|
-|<img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />|minOccurs=0 maxOccurs=unbounded|
-|<img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
