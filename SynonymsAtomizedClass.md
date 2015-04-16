@@ -25,7 +25,7 @@ Different names for this taxon. This concept is a placeholder field.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information for each UsesAtomized element.
+> Ancillary information for each SynonymsAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
