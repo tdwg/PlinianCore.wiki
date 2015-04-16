@@ -56,7 +56,7 @@ Primary diet source. A <b>controlled vocabulary</b> is recommended.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information for each <FeedingAtomized.
+> Ancillary information for each FeedingAtomized.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
