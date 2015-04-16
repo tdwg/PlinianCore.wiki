@@ -9,7 +9,9 @@ Management: actions directed at conserving or restoring species / Conservation: 
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-Controlled vocabulary is recommended. <b>e.g.</b> Conservation, management, restoration, eradication...
+Controlled vocabulary is recommended. 
+
+<b>e.g.</b> Conservation, management, restoration, eradication...
 
 
 > # Objectives #
@@ -34,7 +36,9 @@ Controlled vocabulary is recommended. <b>e.g.</b> Conservation, management, rest
 
 >>> # type Attribute #
 
->>> Controlled vocabulary is recommended. <b>e.g.</b> IUCN Conservation Actions Classification Scheme
+>>> Controlled vocabulary is recommended. 
+
+>>> <b>e.g.</b> IUCN Conservation Actions Classification Scheme
 
 > # HumanAndEnvironmentalrrelevance #
 
