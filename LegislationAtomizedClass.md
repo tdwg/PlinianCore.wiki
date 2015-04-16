@@ -67,7 +67,7 @@ A national proposed law or group of laws. A regional proposed law or group of la
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information for each <FeedingAtomized.
+> Ancillary information for each LegislationAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
