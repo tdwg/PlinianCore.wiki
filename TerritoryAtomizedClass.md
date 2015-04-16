@@ -2,7 +2,7 @@
 
 Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p46.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p246.png)
 
 
 
