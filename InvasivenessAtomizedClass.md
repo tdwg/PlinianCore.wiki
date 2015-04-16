@@ -9,7 +9,7 @@ Information about introduce exotic species that could threaten to ecosystem, hab
 
 > <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Model_info.php?ModelID=1&WebSiteID=4
 
-> <b>Class:</b> [SpeciesStatus](http://www.gisin.org/GISIN/SpeciesStatus_4_0_0.xsd)
+> <b>Class:</b> [ GISIN: SpeciesStatus](http://www.gisin.org/GISIN/SpeciesStatus_4_0_0.xsd)
 
 
 > # What Impact #
