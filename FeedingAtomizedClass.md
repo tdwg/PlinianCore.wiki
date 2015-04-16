@@ -1,68 +1,75 @@
-<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-![http://img46.imageshack.us/img46/9366/l526.jpg](http://img46.imageshack.us/img46/9366/l526.jpg)
+List of areas structured and categorized the degree of safety.
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p152.png)
 
 
 
-> # type (Attribute) #
+# type (Attribute) #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> <b>Attribute.</b>
+<b>Attribute.</b>
 
-> Primary diet source. A <b>controlled vocabulary</b> is recommended.
+Primary diet source. A <b>controlled vocabulary</b> is recommended.
 
-> <b>e.g.</b> Autotrophs, Heterotrophs-Herbivores, Heterotrophs-Carnivores, Heterotrophs-Omnivores, Heterotrophs-Saprophagous, Heterotrophs-Detitivores...
+<b>e.g.</b> Autotrophs, Heterotrophs-Herbivores, Heterotrophs-Carnivores, Heterotrophs-Omnivores, Heterotrophs-Saprophagous, Heterotrophs-Detitivores...
 
-> <b>References</b>
-> > - Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA.<br>
-<blockquote>- Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: <a href='http://dicciomed.eusal.es'>http://dicciomed.eusal.es</a>. Fecha de consulta 15/08/2012.<br>
+<b>References</b>
+> - Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA.<br>
+- Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: <a href='http://dicciomed.eusal.es'>http://dicciomed.eusal.es</a>. Fecha de consulta 15/08/2012.<br>
 - Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.<br>
 - Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión ¬¬Nacional para el Conocimiento y Uso de la Biodiversidad.<br>
-- Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.<br></blockquote></li></ul>
+- Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.<br></li></ul>
 
+> # Thropic #
 
-<blockquote><h1>Thropic Strategy</h1></blockquote>
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-<blockquote><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></blockquote>
+>> # Strategy #
 
-<blockquote>Tactic used to obtain energy or nutrients. A <b>controlled vocabulary</b> is recommended.</blockquote>
+>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-<blockquote><b>e.g.</b> Chemosynthetic organisms,Photosynthetic organisms,Parasites,Decomposers,Suspension feeders,Substrate feeders, Grazers,Fluid-feeders,Predators...</blockquote>
+>> Tactic used to obtain energy or nutrients. A <b>controlled vocabulary</b> is recommended.
 
-<blockquote><b>References:</b>:<br>
-<blockquote>- Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA. <br>
+>> <b>e.g.</b> Chemosynthetic organisms,Photosynthetic organisms,Parasites,Decomposers,Suspension feeders,Substrate feeders, Grazers,Fluid-feeders,Predators...
+
+>><b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+
+>> <b>References:</b>:<br>
+>>> - Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA. <br>
 - Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: <a href='http://dicciomed.eusal.es'>http://dicciomed.eusal.es</a>. Fecha de consulta 15/08/2012.<br>
 - Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.<br>
 - Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión Nacional para el Conocimiento y Uso de la Biodiversidad.<br>
-- Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.<br></blockquote></blockquote>
+- Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.<br>
 
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md'>https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md</a></blockquote>
+>> # StrategyRemarks #
 
+>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-<blockquote><h1>Thropic Strategy Remarks</h1></blockquote>
+>> Information notes about specific strategy of feeding.
 
-<blockquote><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></blockquote>
+>> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-<blockquote>Information notes about specific strategy of feeding.</blockquote>
+> # AncillaryData #
 
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md'>https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md</a></blockquote>
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-<blockquote><h1>Ancillary Data</h1></blockquote>
+> Ancillary information for each <FeedingAtomized.
 
-<blockquote><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></blockquote>
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-<blockquote>Ancillary information.</blockquote>
+<BR />
 
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md'>https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md</a></blockquote>
+<h3><b>Legend:</b></h3>
 
-<h2><b>Legend:</b></h2>
-
-<table><thead><th>Image</th><th>Description</th></thead><tbody>
-<tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
-<tr><td><img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /></td><td>Sequence structure</td></tr>
-<tr><td><img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' /></td><td>Choice structure</td></tr>
-<tr><td><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></td><td>Obligatory element</td></tr>
-<tr><td><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></td><td>Optional element</td></tr>
-<tr><td><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></td><td>minOccurs=0 maxOccurs=unbounded</td></tr>
-<tr><td><img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /></td><td>minOccurs=1 maxOccurs=unbounded</td></tr>
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
