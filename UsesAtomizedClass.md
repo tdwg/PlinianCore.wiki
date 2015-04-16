@@ -35,7 +35,7 @@ weed affecting f ood product ion, or as an accid ent al poison)?
 
 > Acc. TDWG Economic Botany. Whi ch plant parts are used, or have any negative va lues ? 
 
-<b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Users #
 
