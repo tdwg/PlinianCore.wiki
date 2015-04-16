@@ -1,193 +1,193 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+
+Study of the variations in time and space as well as size and density of populations, and the factors that cause such variations. 
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p214.png)
 
 
-![http://img191.imageshack.us/img191/3862/wdvw.jpg](http://img191.imageshack.us/img191/3862/wdvw.jpg)
+
+ # Region (Attribute) #
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
+Controlled vocabulary is recommended.
+
+<b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+
+> # AbundanceData #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
+
+> Total number of individuals of a population.
+
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
 
 
+> # DensityData #
 
-
----
-
-
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
-
-> # Abundance Data #
-
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
-
-> Total number of individuals of a population
-
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
-
-> # Density Data #
-
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
 > Size of a population in relation to a definite unit of space.
 
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> # PatternDistribution #
 
-> # Pattern Distribution #
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> Controlled vocabulary is recommended. e.g: Clumped, Uniform and  Random. 
 
-> <b>Controlled vocabulary</b> is recommended.
-
-> <b>e.g.</b>
-
-  1. Clumped: distribution in which individuals occur in groups (Smith & Smith, 2003).
-
-> 2. Uniform: distribution in which individuals are more or less evenly spaced (Smith & Smith, 2003).
-
-> 3. Random: distribution in which the position of each individual is independent of the others (Smith & Smith, 2003).
-
-
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+<b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Size #
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
-
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
 > Estimation of the size, usually expressed as a range, of the populations of a species. (E.g. “total population size is estimated between 200,000 to 400,000 ducks in its distribution area”).
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
+ 
+> # SexRatio #
 
-> # Sex Ratio #
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> The relative number of males to females in a population.
 
-> The relative number of males to females in a population
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
 
 > # Fecundity #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> Potential ability of an organism to produce eggs or young; rate of production of young by a female
+> Potential ability of an organism to produce eggs or young; rate of production of young by a female.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> # Mortality Rate #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> # MortalityRate #
 
-> The probability of dying; the ratio of number dying in a given time interval to the number alive at the beginning of the time interval
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> The probability of dying; the ratio of number dying in a given time interval to the number alive at the beginning of the time interval.
 
-> # Birth Rate #
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
 
-> Production of new individuals in a population
+> # BirthRate #
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> # Number Individuals Per Observation #
+> Production of new individuals in a population.
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> In case of having census data
+> # NumberIndividualsPerObservation #
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> # Average Density #
+> In case of having census data.
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> Average of the densities obtained for a population
+> # AverageDensity #
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> # Population Trend #
+> Average of the densities obtained for a population.
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> A controlled vocabulary is recommended in <b>Attribute</b> field of <b>DetailsClass</b>.
 
-> <b>e.g.</b> Stable, Increasing and Dreasing.
+> # PopulationTrend #
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> <b>References:</b>
+> Controlled vocabulary is recommended. e.g: Stable, Increasing and Dreasing.
 
-> - Begon, M., J. L. Harper, et al. 1996. Ecology. Individuals, populations and communities. Osney Mead, Oxford, UK, Blackwell Science Ltd.
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+
 
 > # Recruitment #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
-
-> Proportion of plants or animals that reach a size or age when they become less vulnerable to a change in their environment. Stage in which plants or animals can be consumed and can survive, as well as reproduce.
-
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
-
-> # Population Growth Rate #
-
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
 > Rate that estimates the annual growth rate of a population based on the births, rates, emigration and immigration.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+
+
+> # PopulationGrowthRate #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
+
+> Rate that estimates the annual growth rate of a population based on the births, rates, emigration and immigration.
+
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+
 
 > # Emigration #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
 > Movement of individuals outside a population, or from one area to another.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+
 
 > # Immigration #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
 > Individuals entering a population.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> # Description Life Stages #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+> # DescriptionLifeStages #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
 > Sex/age categories or life stages of a species; can be size in the case of plants.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> # Proportion Individuals Per Stage Life #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> # ProportionIndividualsPerStageLife #
 
-> Percentage of individuals that belong to each life stage
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> Percentage of individuals that belong to each life stage.
 
-> # Carrying Capacity #
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> # CarryingCapacity #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
 > Maximum population density defined by resources in the absence of predator and parasites.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
-> # Ancillary Data #
+> # AncillaryData #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+> Ancillary information for each PopulationBiologyAtomized element.
 
-<br>
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-<h2><b>Legend:</b></h2>
+<BR />
 
-<table><thead><th>Image</th><th>Description</th></thead><tbody>
-<tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
-<tr><td><img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /></td><td>Sequence structure</td></tr>
-<tr><td><img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' /></td><td>Choice structure</td></tr>
-<tr><td><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></td><td>Obligatory element</td></tr>
-<tr><td><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></td><td>Optional element</td></tr>
-<tr><td><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></td><td>minOccurs=0 maxOccurs=unbounded</td></tr>
-<tr><td><img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /></td><td>minOccurs=1 maxOccurs=unbounded</td></tr>
+<h3><b>Legend:</b></h3>
+
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
