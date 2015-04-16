@@ -7,7 +7,7 @@ Species geographical  distribution.
 
 ## Tow ways to represent the Distribution ##
 
-> Option 1:
+**Option 1:**
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
 
@@ -24,8 +24,9 @@ Species geographical  distribution.
 
 >> A <b>controlled vocabulary</b> is recommended.
 
+<BR />
 
-> Option 2:
+**Option 2:**
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
