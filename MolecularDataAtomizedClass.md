@@ -12,8 +12,6 @@ Information on the chemical structures and biological processes at the molecular
 
 > <b> Quick reference:</b> [dwc:MeassurementOrFact](http://rs.tdwg.org/dwc/terms/#MeasurementOrFact)
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
-
 > # RelatedTo #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
