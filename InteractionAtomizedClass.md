@@ -1,62 +1,45 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Interactions in structured format.
+Mutual or reciprocal actions or influences.  For example, predation, parasitism, mutualism, etc.  Relations with products grown and stored by man (plagues) are also included.
 
-
-![http://img541.imageshack.us/img541/2679/46p2.jpg](http://img541.imageshack.us/img541/2679/46p2.jpg)
-
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p165.png)
 
 
-> # Interaction Species #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> # InteractionSpecies #
 
-> <b>Quick Reference:</b> http://rs.tdwg.org/dwc/terms/ResourceRelationship
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> The category of information pertaining to relationships between resources (instances of data records, such as Occurrences, Taxa, Locations, Events).
+> The category of information pertaining to relationships between resources (instances of data records, such as Occurrences, Taxa, Locations, Events.
 
+> <b> Class:</b> [ResourceRelationShipClass](https://github.com/pliniancore/documentation/wiki/ResourceRelationShipClass)
 
-> # Interaction Species Comments #
+> # InteractionSpeciesType #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Notes about the interactions.
+> VC. String with the type of interaction. A <b>controlled vocabulary</b> is recommended.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> # Interaction Species Type #
+> # AncillaryData #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> String with the type of interaction. A <b>controlled vocabulary</b> is recommended.
+> Ancillary information for each <FeedingAtomized.
 
-> <b>e.g.</b> Mutualism, parasitism...
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-> <b>References:</b>
-> > - Futuyma, D.J. 1998. Evolutionary Biology, Third Edition. Sinauer Associates, Inc. EUA. <br></li></ul></li></ul>
+<BR />
 
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md'>https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md</a></blockquote>
+<h3><b>Legend:</b></h3>
 
-<blockquote><h1>Ancillary Data</h1></blockquote>
-
-<blockquote><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></blockquote>
-
-<blockquote>Ancillary information.</blockquote>
-
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md'>https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.mp</a></blockquote>
-
-
----
-
-
-<br>
-<h2><b>Legend:</b></h2>
-
-<table><thead><th>Image</th><th>Description</th></thead><tbody>
-<tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
-<tr><td><img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /></td><td>Sequence structure</td></tr>
-<tr><td><img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' /></td><td>Choice structure</td></tr>
-<tr><td><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></td><td>Obligatory element</td></tr>
-<tr><td><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></td><td>Optional element</td></tr>
-<tr><td><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></td><td>minOccurs=0 maxOccurs=unbounded</td></tr>
-<tr><td><img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /></td><td>minOccurs=1 maxOccurs=unbounded</td></tr>
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
