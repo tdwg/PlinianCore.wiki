@@ -1,83 +1,67 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
+Management: actions directed at conserving or restoring species / Conservation: interventions undertaken designed to preserve species 
 
-![http://imageshack.us/a/img845/5443/bvkz.jpg](http://imageshack.us/a/img845/5443/bvkz.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p187.png)
 
-
-
-
-
----
 
 # type (Attribute) #
 
-<img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-<b>Controlled vocabulary</b> is recommended.
+Controlled vocabulary is recommended. <b>e.g.</b> Conservation, management, restoration, eradication...
 
-<b>e.g.</b> Conservation, management, restoration, eradication...
-
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
-
----
 
 > # Objectives #
 
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+>> # ManagementPlan #
 
+>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> # Management Plan #
+>> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+>> # Actions #
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)
 
+>> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
-> # Actions #
+>>> # type Attribute #
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+>>> Controlled vocabulary is recommended. <b>e.g.</b> IUCN Conservation Actions Classification Scheme
 
-> > ## type (Attribute) ##
+> # HumanAndEnvironmentalrrelevance #
 
-> > <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
-
-> > <b>Controlled vocabulary</b> is recommended.
-
-> > <b>e.g.</b> IUCN Conservation Actions Classification Scheme
-
-> > <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
-
-> # Environmental Impact #
-
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
-
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
-
-> # Ancillary Data #
-
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
-
-> Ancillary information.
-
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncilliaryDataClass.md
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
 
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
----
 
-<br>
-<h2><b>Legend:</b></h2>
+> # AncillaryData #
 
-<table><thead><th>Image</th><th>Description</th></thead><tbody>
-<tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
-<tr><td><img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /></td><td>Sequence structure</td></tr>
-<tr><td><img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' /></td><td>Choice structure</td></tr>
-<tr><td><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></td><td>Obligatory element</td></tr>
-<tr><td><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></td><td>Optional element</td></tr>
-<tr><td><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></td><td>minOccurs=0 maxOccurs=unbounded</td></tr>
-<tr><td><img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /></td><td>minOccurs=1 maxOccurs=unbounded</td></tr>
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+
+> Ancillary information for each ManagementAndConservationAtomized element.
+
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+
+<BR />
+
+<h3><b>Legend:</b></h3>
+
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
