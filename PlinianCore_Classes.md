@@ -56,7 +56,7 @@ List of the classes that makes up the standard of Plinian Core:
    - [Uses Class] (UsesClass)
    - [Version Class] (VersionClass)
 
-##Simplex classes:##
+##Simple classes:##
    - [AnnualCyclesAtomized Class] (AnnualCyclesAtomizedClass)
    - [CommonNamesAtomized Class] (CommonNamesAtomizedClass)
    - [Detail Class] (DetailClass)
