@@ -1,73 +1,65 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
+The regular, usually seasonal, movement of all or part of an animal population to and from a given area, which can occur in variable periods of time and even involve more than one generation. 
 
-![http://img194.imageshack.us/img194/9321/b54k.jpg](http://img194.imageshack.us/img194/9321/b54k.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p200.png)
 
 
 
 > # Causes #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> A <b>controlled vocabulary</b> is recommended.
+> Controlled vocabulary is recommended. Seasonal climatic variation, Resource availability and Reproduction
 
-> <b>e.g.</b> Seasonal climatic variation, Resource availability and Reproduction
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # Patterns #
+> # Patters #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> A <b>controlled vocabulary</b> is recommended.
+> Controlled vocabulary is recommended. e.g: Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant
 
-> <b>e.g.</b> Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant
-
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
 > # Routes #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Trajectory followed by the species
+> Trajectory followed by the species.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
 
 > # Season #
 
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Time of year in which a species migrates. A <b>controlled vocabulary</b> is recommended.
+> Time of year in which a species migrates.
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
-
-> # Ancillary Data #
-
-> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
-
-> Ancillary information.
-
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
-
-> <b>References:</b>
-> > - Cook W. C. 1967. Life history, host plants and migrations of the beet leafhopper in the Western United States. Agricultural Research Service, U.S. Dept. of Agriculture. <br>
-<blockquote>- Dole, J. W. and P. Durant. 1974. Movements and seasonal activity of Atelopus oxyrhynchus (Anura: Atelopodidae) in a Venezuelan cloud forest. Copeia 1974 (1):230-235. <br>
-- Instituto Alexander von Humboldt. Catálogo de métodos y atributos de conjuntos de datos relacionados con biodiversidad. Contacto responsable: Claudia Múnera Roldán, programa Conservación y Uso de la Biodiversidad, Colombia. <br>
-- Peters, J. A. 1973. The frog genus Atelopus in Ecuador (Anura, Bufonidae).Smithsonian Contributions to Zoology,145.<br>
-- Encyclopædia Britannica Online Academic Edition. 2012. "Migration." <a href='http://www.britannica.com/EBchecked/topic/381854/migration'>http://www.britannica.com/EBchecked/topic/381854/migration</a>. Accessed on: 03/08/2012. <br>
-- Mazeroll. A.I. and W. L. Montgomery. 1995. Structure and organization of local migrations in brown surgeon-fish (Acanthurus nigrofuscus). Ethology 99 (1):89-106. <br>
-- SEMARNAT. 2000. Ley General de Vida Silvestre. Diario Oficial de la Federación, 3 de Julio de 2000. <br></blockquote></li></ul>
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
-<br>
-<h2><b>Legend:</b></h2>
+> # AncillaryData #
 
-<table><thead><th>Image</th><th>Description</th></thead><tbody>
-<tr><td><img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /></td><td>Complex Type</td></tr>
-<tr><td><img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /></td><td>Sequence structure</td></tr>
-<tr><td><img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' /></td><td>Choice structure</td></tr>
-<tr><td><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></td><td>Obligatory element</td></tr>
-<tr><td><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></td><td>Optional element</td></tr>
-<tr><td><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></td><td>minOccurs=0 maxOccurs=unbounded</td></tr>
-<tr><td><img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' /></td><td>minOccurs=1 maxOccurs=unbounded</td></tr>
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+
+> Ancillary information for each MigratoryAtomized element.
+
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+
+<BR />
+
+<h3><b>Legend:</b></h3>
+
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
