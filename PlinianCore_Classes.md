@@ -50,11 +50,10 @@ List of the classes that makes up the standard of Plinian Core:
    - [MolecularData Class] (MolecularDataClass)
    - [PopulationBiology Class] (PopulationBiologyClass)
    - [ResourceRelationship Class] (ResourceRelationshipClass)
-   - [Revision Class] (RevisionClass)
    - [Synonyms Class] (SynonymsClass)
    - [Territory Class] (TerritoryClass)
    - [Uses Class] (UsesClass)
-   - [Version Class] (VersionClass)
+
 
 ##Simple classes:##
    - [AnnualCyclesAtomized Class] (AnnualCyclesAtomizedClass)
@@ -73,6 +72,8 @@ List of the classes that makes up the standard of Plinian Core:
    - [NormalString] (NormalString)
    - [NormalDate] (NormalDate)
    - [PopulationBiologyAtomized Class] (PopulationBiologyAtomizedClass)
+   - [Revision Class] (RevisionClass)
    - [SynonymsAtomized Class] (SynonymsAtomizedClass)
    - [TerritoryAtomized Class] (TerritoryAtomizedClass)
    - [UsesAtomized Class] (UsesAtomizedClass)
+   - [Version Class] (VersionClass)
