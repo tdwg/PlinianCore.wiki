@@ -28,7 +28,7 @@
   > <a href="#BriefDescription">BriefDescription</a><br>
   > (<a href="#FullDescription">FullDescription</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#FullDescriptionUnstructured">FullDescriptionUnstructured</a><br>
   > (<a href="#IdentificationKeys">IdentificationKeys</a>) > <a href="#Keys">Keys</a><br>
-  > <a href="#TaxonomicalDescriptionUnstructured">TaxonomicalDescriptionUnstructured</a><br>
+  > <a href="#TaxonomicDescriptionUnstructured">TaxonomicDescriptionUnstructured</a><br>
 
 
   <h3><a href="#NaturalHistory">Natural History</a></h3>
@@ -232,10 +232,10 @@
 <tbody>
 <TR><TH colspan="2"><A name="TaxonomicDescription">Element Name: TaxonomicDescription</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/TaxonomicalDescription</TD>
+    <TD>purl.org/pliniancore/elements/TaxonomicDescription</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> TaxonomicalDescription</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> TaxonomicDescription</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -246,7 +246,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/TaxonomicalDescriptionClass">purl.org/pliniancore/classes/TaxonomicalDescriptionClass</a>
+    <a href="https://purl.org/pliniancore/classes/TaxonomicDescriptionClass">purl.org/pliniancore/classes/TaxonomicDescriptionClass</a>
     </TD>
 </TR>
 <TR>
@@ -259,7 +259,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonomicalDescription">TaxonomicalDescription</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonomicDescription">TaxonomicDescription</a></TD>
 </TR>
 </tbody>
 </table>
