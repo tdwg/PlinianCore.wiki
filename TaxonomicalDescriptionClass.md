@@ -37,11 +37,11 @@
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # TaxonomicalDescriptionUnstructured #
+> # TaxonomicDescriptionUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> TaxonomicalDescription in block text format.
+> TaxonomicDescription in block text format.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -51,7 +51,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the unstructured element TaxonomicalDescription.
+> Ancillary information of the unstructured element TaxonomicDescription.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
