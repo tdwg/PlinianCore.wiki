@@ -13,7 +13,7 @@ List of the classes that makes up the standard of Plinian Core:
    - [BaseElements] (BaseElementsClass)
    - [RecordMetadata] (RecordMetadataClass)
    - [NomenclatureAndClassification] (NomenclatureAndClassificationClass)
-   - [TaxonomicalDescription] (TaxonomicalDescriptionClass)
+   - [TaxonomicDescription] (TaxonomicDescriptionClass)
    - [NaturalHistory] (NaturalHistoryClass)
    - [Invasiveness] (InvasivenessClass)
    - [HabitatAndDistribution] (HabitatAndDistributionClass)
