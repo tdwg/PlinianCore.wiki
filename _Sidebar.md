@@ -9,7 +9,7 @@
           * [[BaseElements|BaseElements]]
           * [[RecordMetadata|RecordMetadata]]
           * [[NomenclatureAndClassification|NomenclatureAndClassification]]
-          * [[TaxonomicalDescription|TaxonomicalDescription]]
+          * [[TaxonomicDescription|TaxonomicDescription]]
           * [[NaturalHistory|NaturalHistory]]
           * [[Invasiveness|Invasiveness]]
           * [[HabitatAndDistribution|HabitatAndDistribution]]
