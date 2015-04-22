@@ -24,7 +24,7 @@
   > (<a href="#MiscDetails">MiscDetails</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#DetailUnstructured">DetailUnstructured</a><br>
   > <a href="#NomenclatureAndClassificationUnstructured">NomenclatureAndClassificationUnstructured</a>
 
-  <h3><a href="#TaxonomicalDescription">Taxonomical Description</a></h3>
+  <h3><a href="#TaxonomicDescription">Taxonomic Description</a></h3>
   > <a href="#BriefDescription">BriefDescription</a><br>
   > (<a href="#FullDescription">FullDescription</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#FullDescriptionUnstructured">FullDescriptionUnstructured</a><br>
   > (<a href="#IdentificationKeys">IdentificationKeys</a>) > <a href="#Keys">Keys</a><br>
@@ -230,7 +230,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="TaxonomicalDescription">Element Name: TaxonomicalDescription</A></TH></TR>
+<TR><TH colspan="2"><A name="TaxonomicDescription">Element Name: TaxonomicDescription</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/elements/TaxonomicalDescription</TD>
 </TR>
@@ -268,7 +268,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="NaturalHistory">Element Name: TaxonomicalDescription</A></TH></TR>
+<TR><TH colspan="2"><A name="NaturalHistory">Element Name: NaturalHistory</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/elements/NaturalHistory</TD>
 </TR>
