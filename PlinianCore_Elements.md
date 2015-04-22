@@ -246,7 +246,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/TaxonomicDescription">purl.org/pliniancore/classes/TaxonomicDescriptionClass</a>
+    <a href="https://purl.org/pliniancore/classes/TaxonomicDescriptionClass">purl.org/pliniancore/classes/TaxonomicDescriptionClass</a>
     </TD>
 </TR>
 <TR>
