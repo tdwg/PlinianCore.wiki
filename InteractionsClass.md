@@ -13,9 +13,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> A controlled vocabulary is recommended to use by user in <b>Attribute</b> field of <b>DetailClass</b>.
-
-> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
+> <b>Class:</b> [InteractionAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/InteractionAtomizedClass)
 
 > # AncillaryData #
 
