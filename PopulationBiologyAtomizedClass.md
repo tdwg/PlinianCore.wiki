@@ -36,7 +36,7 @@ Controlled vocabulary is recommended.
 
 > Controlled vocabulary is recommended. e.g: Clumped, Uniform and  Random. 
 
-<b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
 
 > # Size #
 
