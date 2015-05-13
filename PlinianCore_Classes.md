@@ -24,7 +24,7 @@ List of the classes that makes up the standard of Plinian Core:
    - [AncillaryData] (AncillaryDataClass)
 
 
-##Specific classes:##
+##Complex classes:##
    - [AnnualCycles Class] (AnnualCyclesClass)
    - [Behavior Class] (BehaviorClass)
    - [CommonNames Class] (CommonNamesClass)
