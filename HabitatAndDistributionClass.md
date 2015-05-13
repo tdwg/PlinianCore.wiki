@@ -15,7 +15,7 @@ Distribution of the species
 
 > General description of the sites where the species is found (ecosystem, forest, environment or microhabitat). (Placeholder).
 
-> <b>Class:</b> [HabitatClass](https://github.com/pliniancore/documentation/wiki/HabitatClass)
+> <b>Class:</b> [HabitatClass](https://github.com/pliniancore/documentation/wiki/HabitatsClass)
 
 > # Distribution #
 
