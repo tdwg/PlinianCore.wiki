@@ -1,23 +1,20 @@
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 Set of environmental conditions within which it is believed that the species can persist; that is where its environmental requirements can be satisfied.”
 
 <b>Reference:</b> Walker, P.A. and Cocks, K.D. 1991. HABITAT. a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology and Biogeography  Letter 1. 108-118.
 
 
-![http://img824.imageshack.us/img824/3929/ynmh.jpg](http://img824.imageshack.us/img824/3929/ynmh.jpg)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p151.png)
 
 
+##Atomized branch##
 
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
----
+> # EnvironmentalEnvelopeAtomized #
 
-
-> <img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />
-
-> # Measurment Or Fact #
-
-> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > The category of information pertaining to measurements, facts, characteristics, or assertions about a resource (instance of data record, such as Occurrence, Taxon, Location, Event).
 
@@ -25,37 +22,49 @@ Set of environmental conditions within which it is believed that the species can
 
 > e.g.Environmental ranges in which organisms live (e.g. annual precipitation/average/450/mm)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/MeasurementOrFactClass.md
+> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
 > <b>References:</b>
 
 > - IUCN. 2007. Workshop: Species Vulnerability Traits. Silwood Park, Berkshire, UK.
 
-> # Environmental Unstructured #
 
+> # AncillaryData #
 
-> Unstructured information.
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+> Ancillary information of the LifeFormAtomized element.
 
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
----
+<BR />
 
+> # EnvironmentalUnstructured #
 
-# Ancillary Data #
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> Environmetal Envelope in block text format.
 
-<b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
-<h2><b>Legend:</b></h2>
+> # AncillaryData #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+
+> Ancillary information of the element LifeFormUnstructured.
+
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+
+<BR />
+
+<h3><b>Legend:</b></h3>
 
 |Image|Description|
 |:----|:----------|
-|<img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' />|Complex Type|
-|<img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />|Sequence structure|
-|<img src='http://img266.imageshack.us/img266/2791/choice.jpg' width='26' height='24' />|Choice structure|
-|<img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />|Obligatory element|
-|<img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' />|Optional element|
-|<img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />|minOccurs=0 maxOccurs=unbounded|
-|<img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
