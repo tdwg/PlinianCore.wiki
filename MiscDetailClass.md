@@ -31,7 +31,7 @@ Miscellaneous: notes attached to the taxon information. E.g. Pronunciation, etym
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # MiscDetailUnstructured #
+> # DetailUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
