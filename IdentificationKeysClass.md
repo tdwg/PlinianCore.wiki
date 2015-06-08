@@ -5,7 +5,7 @@ Tool for the identification of organisms, comprising a series of steps, each of 
 For example:
  If we are in a register of a genre, this register would include the keys of the species that this register includes, and if it´s one specie, then it would include the key of the infraspecific rank (For plants: subspecies, variety forms)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p165.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p52.png)
 ><h2>Keys</h2>
 
 >![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
