@@ -6,8 +6,6 @@
 ![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p235.png)
 
 
-
-
 ##Atomized branch##
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
@@ -25,27 +23,38 @@
 > A <b>controlled vocabulary</b>  is recommended to use by user in <b>Value</b> field of <b>DetailClass</b>.
 > <b>e.g.</b> For reproductive strategy: polycyclic, semelparous, iteroparous...
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/DetailClass.md
+> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
 
----
+> # AncillaryData #
 
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> # Reproduction Unstructured #
+> Ancillary information of the LifeFormAtomized element.
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
-> Unstructured information.
+<BR />
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md
+##Unstructured branch##
 
-> # Ancillary Data #
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+> # ReproductionUnstructured #
 
-> Ancillary information.
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> <b>Class:</b> https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md
+> Reproduction in block text format.
+
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+
+> # AncillaryData #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+
+> Ancillary information of the element LifeFormUnstructured.
+
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
 
 ---
