@@ -31,7 +31,7 @@
 > For example:
 > If we are in a register of a genre, this register would include the keys of the species that this register includes, and if it´s one specie, then it would include the key of the infraspecific rank (For plants: subspecies, variety forms)
 
-> <b>Class:</b> [IdentificationKeysClass](https://github.com/pliniancore/documentation/wiki/IdentificationKeyClass)
+> <b>Class:</b> [IdentificationKeysClass](https://github.com/pliniancore/documentation/wiki/IdentificationKeysClass)
 
 ##Unstructured branch##
 
