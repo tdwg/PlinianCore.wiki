@@ -7,37 +7,31 @@
 
 > <h2>Threat Category</h2>
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
 > Description of the threat status. A <b>controlled vocabulary</b> is recommended.
 
 > <b>e.g.</b> IUCN Red List Categories.
 
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+
 > <h2>Authority</h2>
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)
 
 > Organism or institution that assess the status.
 
-> <b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md'>https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md</a>
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 
 > <h2>Applies To</h2>
 
-<blockquote><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></blockquote>
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-<blockquote>Location where the status is used.</blockquote>
+> Location where the status is used.
 
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/DistributionClass.md'>https://github.com/mcubillos/pliniancore/blob/wiki/DistributionClass.md</a></blockquote>
+> <b>Class:</b> [DistributionClass] (https://github.com/PlinianCore/Documentation/wiki/DistributionClass) 
 
-<blockquote><h2>Ancillary Data</h2></blockquote>
-
-<blockquote><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></blockquote>
-
-<blockquote>Ancillary information.</blockquote>
-
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md'>https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md</a>
-</blockquote></blockquote>
 
 
 <br>
