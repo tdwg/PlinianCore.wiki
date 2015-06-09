@@ -5,7 +5,7 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p251.png)
 
 
-> <h2>Threat Category</h2>
+> <h2>ThreatCategory</h2>
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
@@ -24,7 +24,7 @@
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 
-> <h2>Applies To</h2>
+> <h2>AppliesTo</h2>
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
