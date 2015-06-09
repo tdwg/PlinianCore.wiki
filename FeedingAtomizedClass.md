@@ -6,7 +6,7 @@ List of areas structured and categorized the degree of safety.
 
 
 
-# type (Attribute) #
+# type #
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
