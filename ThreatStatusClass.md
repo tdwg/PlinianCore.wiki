@@ -13,6 +13,8 @@
 
 > Information about the status of the taxon. In structured format.
 
+> <b>Class:</b> [ThreatStatusAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/ThreatStatusAtomizedClass)
+
 > # AncillaryData #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
