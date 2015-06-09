@@ -1,44 +1,46 @@
-> # Threat Status #
-
-> <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
 > Information about the status of the taxon.
 
-
-<blockquote><blockquote>
-<blockquote><h2>Threat Category</h2></blockquote>
-
-<blockquote><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></blockquote>
-
-<blockquote>Description of the threat status. A <b>controlled vocabulary</b> is recommended.</blockquote>
-
-<blockquote><b>e.g.</b> IUCN Red List Categories.</blockquote>
-
-<blockquote><h2>Authority</h2></blockquote>
-
-<blockquote><img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /></blockquote>
-
-<blockquote>Organism or institution that assess the status.</blockquote>
-
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md'>https://github.com/mcubillos/pliniancore/blob/wiki/NormalString.md</a></blockquote>
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p255.png)
 
 
-<blockquote><h2>Applies To</h2></blockquote>
+##Atomized branch##
 
-<blockquote><img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /></blockquote>
+> # ThreatStatusAtomized #
 
-<blockquote>Location where the status is used.</blockquote>
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/DistributionClass.md'>https://github.com/mcubillos/pliniancore/blob/wiki/DistributionClass.md</a></blockquote>
+> Information about the status of the taxon. In structured format.
 
-<blockquote><h2>Ancillary Data</h2></blockquote>
+> # AncillaryData #
 
-<blockquote><img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /></blockquote>
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-<blockquote>Ancillary information.</blockquote>
+> Ancillary information of the element InteractionUnstructured.
 
-<blockquote><b>Class:</b> <a href='https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md'>https://github.com/mcubillos/pliniancore/blob/wiki/AncillaryDataClass.md</a>
-</blockquote></blockquote>
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+
+
+##Unstructured branch##
+
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+
+> # ThreatStatusUnstructured #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
+
+> ThreatStatus in block text format.
+
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+
+> # AncillaryData #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+
+> Ancillary information of the element InteractionUnstructured.
+
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
 
 <br>
