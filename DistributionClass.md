@@ -6,7 +6,7 @@ Comment about the distribution of the species based on information from the coll
 
 
 
-> # Distribution Scope #
+> # DistributionScope #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
@@ -33,7 +33,7 @@ Comment about the distribution of the species based on information from the coll
 
 
 
-> # Temporal Coverage #
+> # TemporalCoverage #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
