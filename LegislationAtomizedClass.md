@@ -14,7 +14,7 @@ A national proposed law or group of laws. A regional proposed law or group of la
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> # LegislationLegalStatus #
+> # ProtectionLegalStatus #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
