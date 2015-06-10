@@ -5,7 +5,7 @@ Management: actions directed at conserving or restoring species / Conservation: 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p187.png)
 
 
-# type (Attribute) #
+# type #
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
