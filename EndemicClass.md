@@ -15,7 +15,7 @@ Organism that lives exclusively in a particular territory and not found anywhere
 
 > Endemic in structured format. List of areas structured and categorized the degree of safety.
 
-> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
+> <b>Class:</b> [EndemicAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/EndemicAtomizedClass)
 
 > # AncillaryData #
 
