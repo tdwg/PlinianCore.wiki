@@ -11,7 +11,7 @@ Ways in which species are utilized by people. Including Folklore. Are also appli
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > Acc. TDWG Economic Botany. Is the source personal observation, or from else where? If the latter, reference citations sho uld be given. Where appropriate, voucher specimen details should be provided (collector, number, date, herbari um) and detai ls of the inform ant recorded (name, gender, approximate age, occupation, ethnic identi t y, locality
-and language spo ken).
+and language spoken).
 
 >> # References #
 
