@@ -7,7 +7,7 @@ List of areas structured and categorized the degree of safety.
 
 
 
-> # EdemicTo #
+> # EndemicTo #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
