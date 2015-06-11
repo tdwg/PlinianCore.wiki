@@ -42,7 +42,7 @@ Plinian core is made up for a group of elements that you can see below:
          * [NaturalHistory](NaturalHistory)
          * [Invasiveness](Invasiveness)
          * [HabitatAndDistribution](HabitatAndDistribution)
-         * [DemographyAndConservation](DemographyAndConservationClass)
+         * [DemographyAndThreat](DemographyAndThreat)
          * [UsesManagementAndConservation](UsesManagementAndConservation)
          * [associatedParty](associatedParty)
          * [References](References)
