@@ -11,7 +11,7 @@ Comment about the distribution of the species based on information from the coll
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
->> <h2>Type (Attribute)</h2>
+>> <h2>Type</h2>
 
 >> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
