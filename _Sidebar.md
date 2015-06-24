@@ -24,6 +24,6 @@
    - [[Complex|PlinianCore_Classes#complex-classes]]
    - [[Simple|PlinianCore_Classes#simple-classes]]
 * [[About|About]]
-* [[Examples|Examples]]
-   - [[Plinian core & IPT| PlinianCore&IPT]]
+* [[Plinian core & IPT| PlinianCore&IPT]]
+   - [[Examples|Examples]]
 * [[Resources|Resources]]
