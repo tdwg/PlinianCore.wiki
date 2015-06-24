@@ -1,0 +1,1 @@
+This is the first example of Plinian Core published through the IPT with DarwinCore-Archive. This catalogue includes only one species of Boa constrictor:  http://www.gbif.es:8080/TallerIPT/resource.do?r=prueba_pliniancore321_final
