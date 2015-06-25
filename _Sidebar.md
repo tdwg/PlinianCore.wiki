@@ -2,7 +2,7 @@
 * [[Home|Home]]
     * [[List of Elements|https://github.com/PlinianCore/Documentation/wiki#--list-of-elements]]
     * [[List of Classes|https://github.com/PlinianCore/Documentation/wiki#--list-of-classes]]
-* [[Plinian Core Elements|PlinianCore_Elements]]
+* [[Plinian Core Terms|PlinianCore_Terms]]
     * [[Dataset|Dataset]]
        - [[Metadata|Metadata]]
        - [[TaxonRecord|TaxonRecordClass]]
