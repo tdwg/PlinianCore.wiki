@@ -542,3 +542,41 @@
 </TR>
 </tbody>
 </table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="Dataset_ID">Term name: Dataset_ID</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/Dataset_ID</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[BaseElements|BaseElements]] <B>></B> Dataset_ID</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/AncillaryDataClass">purl.org/pliniancore/classes/AncillaryDataClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>The internal data base identifier. e.g: 1</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id">Dataset_ID</a></TD>
+</TR>
+</tbody>
+</table>
