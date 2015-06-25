@@ -471,7 +471,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="References">References</A></TH></TR>
+<TR><TH colspan="2"><A name="References">Term name: References</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/References</TD>
 </TR>
@@ -509,7 +509,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="AncillaryData">AncillaryData</A></TH></TR>
+<TR><TH colspan="2"><A name="AncillaryData">Term name: AncillaryData</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/AncillaryData</TD>
 </TR>
