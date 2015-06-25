@@ -15,7 +15,7 @@
   > (<a href="#Revision">Revision</a>) > <a href="#associatedParty">associatedParty</a> | <a href="#pubDate">pubDate</a> | <a href="#created">created</a> <br>
 
 
-  <h3><a href="#NomenclarureAndClassification">Nomenclature and Classification</a></h3>
+  <h3><a href="#NomenclatureAndClassification">Nomenclature and Classification</a></h3>
   > (<a href="#TaxonRecordName">TaxonRecordName</a>) > <a href="#ScientificName">ScientificName</a><br>
   > (<a href="#Synonyms">Synonyms</a>) > <a href="#SynonymName">SynonymName</a> | <a href="#SynonymStatus">SynonymStatus</a> | <a href="#SynonymsUnstructured">SynonymsUnstructured</a> <br>
   > (<a href="#CommonNames">CommonNames</a>) > <a href="#Name">Name</a> | <a href="#Language">Language</a> | <a href="#UsedIn">UsedIn</a> | <a href="#UsedBy">UsedBy</a> | <a href="#CommonNamesUnstructured">CommonNamesUnstructured</a><br>
