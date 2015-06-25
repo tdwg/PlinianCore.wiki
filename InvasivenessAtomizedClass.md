@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Information about introduce exotic species that could threaten to ecosystem, habitats and species. Ref: www.cbd.int/doc/legal/cbd-es.pdf
+Information about introduce exotic species that could threaten ecosystem, habitats and species. Ref: www.cbd.int/doc/legal/cbd-es.pdf
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p169.png)
 
