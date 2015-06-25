@@ -39,7 +39,7 @@ Information about introduce exotic species that could threaten to ecosystem, hab
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Who/what is impacting.
+> Who/what is impacting. e.g: 
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
