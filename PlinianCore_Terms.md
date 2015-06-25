@@ -67,8 +67,6 @@
 
 <BR />
 
-***
-
 <BR />
 
 ###  Term definitions:
