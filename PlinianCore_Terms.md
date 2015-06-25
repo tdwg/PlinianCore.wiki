@@ -509,7 +509,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="References">AncillaryData</A></TH></TR>
+<TR><TH colspan="2"><A name="AncillaryData">AncillaryData</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/AncillaryData</TD>
 </TR>
