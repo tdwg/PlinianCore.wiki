@@ -84,6 +84,9 @@
   * Comment: 	Further commentary about the usage of the term, with examples and a reference to further information.
   * Details: 	A link to the complete information about the term, including access to its history
 
+<BR>
+<BR>
+
 <table cellspacing="0" class="border">
     <tbody>
 <!-- Begin Terms Table -->
