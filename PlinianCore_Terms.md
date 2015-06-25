@@ -563,12 +563,50 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href=""></a>
+    <a href="http://www.w3.org/TR/xmlschema-2/#string">xs:string</a>
     </TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The internal data base identifier. e.g: 1</TD>
+    <TD>An identifier for the set of data.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id">Dataset_ID</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR />
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="dateStamp">Term name: dateStamp</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/dateStamp</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[BaseElements|BaseElements]] <B>></B> dateStamp</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="http://www.w3.org/TR/xmlschema-2/#date">xs:date</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>The date the metadata document was created or modified. e.g: 2002-10-10+13:00</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
