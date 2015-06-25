@@ -563,7 +563,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/AncillaryDataClass">purl.org/pliniancore/classes/AncillaryDataClass</a>
+    <a href=""></a>
     </TD>
 </TR>
 <TR>
