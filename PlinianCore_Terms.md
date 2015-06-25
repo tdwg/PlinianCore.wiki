@@ -91,7 +91,7 @@
     <tbody>
 <!-- Begin Terms Table -->
 
-<TR><TH colspan="2"><A name="Metadata">Element Name: Metadata</A></TH></TR>
+<TR><TH colspan="2"><A name="Metadata">Term name: Metadata</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Metadata</TD>
 </TR>
@@ -129,7 +129,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>
+<TR><TH colspan="2"><A name="BaseElements">Term name: BaseElements</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/BaseElements</TD>
 </TR>
@@ -167,7 +167,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="RecordMetadata">Element Name: RecordMetadata</A></TH></TR>
+<TR><TH colspan="2"><A name="RecordMetadata">Term name: RecordMetadata</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/RecordMetadata</TD>
 </TR>
@@ -205,7 +205,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="NomenclatureAndClassification">Element Name: NomenclatureAndClassification</A></TH></TR>
+<TR><TH colspan="2"><A name="NomenclatureAndClassification">Term name: NomenclatureAndClassification</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/NomenclatureAndClassification</TD>
 </TR>
@@ -243,7 +243,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="TaxonomicDescription">Element Name: TaxonomicDescription</A></TH></TR>
+<TR><TH colspan="2"><A name="TaxonomicDescription">Term name: TaxonomicDescription</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/TaxonomicDescription</TD>
 </TR>
@@ -281,7 +281,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="NaturalHistory">Element Name: NaturalHistory</A></TH></TR>
+<TR><TH colspan="2"><A name="NaturalHistory">Term name: NaturalHistory</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/NaturalHistory</TD>
 </TR>
@@ -319,7 +319,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Invasiveness">Element Name: Invasiveness</A></TH></TR>
+<TR><TH colspan="2"><A name="Invasiveness">Term name: Invasiveness</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Invasiveness</TD>
 </TR>
@@ -357,7 +357,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="HabitatAndDistribution">Element Name: HabitatAndDistribution</A></TH></TR>
+<TR><TH colspan="2"><A name="HabitatAndDistribution">Term name: HabitatAndDistribution</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/HabitatAndDistribution</TD>
 </TR>
@@ -395,7 +395,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="DemographyAndThreat">Element Name: DemographyAndThreat</A></TH></TR>
+<TR><TH colspan="2"><A name="DemographyAndThreat">Term name: DemographyAndThreat</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/DemographyAndThreat</TD>
 </TR>
@@ -433,7 +433,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="UsesManagementAndConservation">Element Name: UsesManagementAndConservation</A></TH></TR>
+<TR><TH colspan="2"><A name="UsesManagementAndConservation">Term name: UsesManagementAndConservation</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/UsesManagementAndConservation</TD>
 </TR>
