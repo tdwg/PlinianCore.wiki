@@ -47,7 +47,7 @@
 
   <h3><a href="#HabitatAndDistribution">Habitat and Distribution</a></h3>
   > (<a href="#Habitats">Habitats</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#HabitatUnstructured">habitatUnstructured</a><br>
-  > (<a href="#Distribution">Distribution</a>) > <a href="#DistributionScope">DistributionScope</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateprovince">stateprovince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
+  > (<a href="#Distribution">Distribution</a>) > <a href="#Distribution&eacute;">Distribution&eacute;</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateprovince">stateprovince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
   > (<a href="#Endemic">Endemic</a>) > <a href="#EndemicTo">EndemicTo</a> | <a href="#EndemicIn">EndemicIn</a> | <a href="#EndemicUnstructured">EndemicUnstructured</a></br>
   > <a href="#HabitatAndDistributionUnstructured">HabitatAndDistributionUnstructured</a></br>
 
@@ -80,7 +80,7 @@
 
 <TR><TH colspan="2"><A name="Metadata">Element Name: Metadata</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/Metadata</TD>
+    <TD>purl.org/pliniancore/terms/Metadata</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> Metadata</TD>
@@ -118,7 +118,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="BaseElements">Element Name: BaseElements</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/BaseElements</TD>
+    <TD>purl.org/pliniancore/terms/BaseElements</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> BaseElements</TD>
@@ -156,7 +156,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="RecordMetadata">Element Name: RecordMetadata</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/RecordMetadata</TD>
+    <TD>purl.org/pliniancore/terms/RecordMetadata</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> RecordMetadata</TD>
@@ -194,7 +194,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="NomenclatureAndClassification">Element Name: NomenclatureAndClassification</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/NomenclatureAndClassification</TD>
+    <TD>purl.org/pliniancore/terms/NomenclatureAndClassification</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> NomenclaturaAndClassification</TD>
@@ -232,7 +232,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="TaxonomicDescription">Element Name: TaxonomicDescription</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/TaxonomicDescription</TD>
+    <TD>purl.org/pliniancore/terms/TaxonomicDescription</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> TaxonomicDescription</TD>
@@ -270,7 +270,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="NaturalHistory">Element Name: NaturalHistory</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/NaturalHistory</TD>
+    <TD>purl.org/pliniancore/terms/NaturalHistory</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> NaturalHistory</TD>
@@ -308,7 +308,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="Invasiveness">Element Name: Invasiveness</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/Invasiveness</TD>
+    <TD>purl.org/pliniancore/terms/Invasiveness</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> Invasiveness</TD>
@@ -346,7 +346,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="HabitatAndDistribution">Element Name: HabitatAndDistribution</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/HabitatAndDistribution</TD>
+    <TD>purl.org/pliniancore/terms/HabitatAndDistribution</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> HabitatAndDistribution</TD>
@@ -384,7 +384,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="DemographyAndThreat">Element Name: DemographyAndThreat</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/DemographyAndThreat</TD>
+    <TD>purl.org/pliniancore/terms/DemographyAndThreat</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> DemographyAndThreat</TD>
@@ -422,7 +422,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="UsesManagementAndConservation">Element Name: UsesManagementAndConservation</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/UsesManagementAndConservation</TD>
+    <TD>purl.org/pliniancore/terms/UsesManagementAndConservation</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> UsesManagementAndConservation</TD>
@@ -460,7 +460,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="References">References</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/References</TD>
+    <TD>purl.org/pliniancore/terms/References</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> References</TD>
@@ -498,7 +498,7 @@
 <tbody>
 <TR><TH colspan="2"><A name="References">AncillaryData</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/elements/AncillaryData</TD>
+    <TD>purl.org/pliniancore/terms/AncillaryData</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> AncillaryData</TD>
