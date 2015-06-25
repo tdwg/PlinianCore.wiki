@@ -1,17 +1,16 @@
-# Term Definitions #
+# Term index #
 
-The table below contains the term information essential for most users. The complete documentation for each term can be found by following the link in the Details section of the description. The link takes you to the appropriate entry in the Complete History [HISTORY](HISTORY.md) document. The definitions for the fields describing each term are:
+>This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core elements that are classes (elements that have other elements to describe them). The elements that describe a given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index.
+
+> ## Definitions
+
+> The table below contains the term information essential for most users. The complete documentation for each term can be found by following the link in the Details section of the description. The definitions for the fields describing each term are:
   * Term Name: 	The name by which the latest version of the term is commonly known.
   * Identifier: 	The unique identifier for the latest version of the term.
   * Class: 	The primary category of terms (Class) that this term describes.
   * Definition: 	A description of the nature of the content of the term.
   * Comment: 	Further commentary about the usage of the term, with examples and a reference to further information.
   * Details: 	A link to the complete information about the term, including access to its history
-
-###  Element index:
-
->This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core elements that are classes (elements that have other elements to describe them). The elements that describe a given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index.
-
 
   <h3><a href="#Metadata">Metadata</a></h3>
   > <a href="#Dataset_ID">Dataset_ID</a> | <a href="#dateStamp">dateStamp</a> | <a href="#citation">citation</a> | <a href="#dataset">dataset</a> | <a href="#resourceLogoUrl">resourceLogoUrl</a> | <a href="#References">References</a><br>
