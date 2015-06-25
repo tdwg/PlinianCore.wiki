@@ -41,7 +41,7 @@ Based on the poster presented at TDWG 2013. Fiorenze http://purl.org/pliniancore
 
 
 <table><thead><th>Standard</th><th>List of elements</th><th>url</th></thead><tbody>
-<tr><td>EML</td><td>associatedParty, keywordSet, coverage.</td><td><a href='http://knb.ecoinformatics.org/software/eml/'>http://knb.ecoinformatics.org/software/eml/</a></td></tr>
+<tr><td>EML</td><td>associatedParty, keywordSet, coverage, dataset</td><td><a href='http://knb.ecoinformatics.org/software/eml/'>http://knb.ecoinformatics.org/software/eml/</a></td></tr>
 <tr><td>DWC</td><td>taxonConceptID, Hierarchy, MeasurementOrFact, ResourceRelationShip.</td><td><a href='http://rs.tdwg.org/dwc/terms/'>http://rs.tdwg.org/dwc/terms/</a></td></tr>
 <tr><td>GISIN</td><td>origin, presence, persistence, distribution, harmful, modified, startValidDate, endValidDate, countryCode, stateProvince, county, localityName, county, language, citation, abundance...</td><td><a href='http://www.gisin.org/GISIN/SpeciesStatus_4_0_0.xsd'>http://www.gisin.org/GISIN/SpeciesStatus_4_0_0.xsd</a></td></tr>
 <tr><td>TCS</td><td>scientificName</td><td><a href='http://www.tdwg.org/schemas/tcs/1.01'>http://www.tdwg.org/schemas/tcs/1.01</a></td></tr>
