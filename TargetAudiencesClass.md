@@ -4,7 +4,7 @@
 Users to which the information is addressed. The defined audiences are: Biodiversity researchers, teachers and students, decision makers, professionals from another areas and general public.
 
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p243.png)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p97.png)
 
 ## Audience ##
 
@@ -13,9 +13,9 @@ Users to which the information is addressed. The defined audiences are: Biodiver
 Repetitive concept where the target audiences are written one by one.
 
 The recommended controlled vocabulary list includes:
-|01. Expert (High).|
-|02. Knowledgeable (Medium).|
-|03. General (Low).|
+|01. Expert.|
+|02. Knowledgeable.|
+|03. General.|
 
 <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
