@@ -13,6 +13,7 @@ Users to which the information is addressed. The defined audiences are: Biodiver
 Repetitive concept where the target audiences are written one by one.
 
 The recommended controlled vocabulary list includes:
+
 |01. Expert.|
 |02. Knowledgeable.|
 |03. General.|
