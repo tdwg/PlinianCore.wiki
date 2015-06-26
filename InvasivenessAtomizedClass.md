@@ -16,13 +16,23 @@ Information about introduce exotic species that could threaten ecosystem, habita
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> What the actual impact is, for instance: Is it eating all the riparian vegetation? Are their burrows destroying irrigation systems? Is it displacing  Arvicola sapidus?
+> An indication of the actual impact as a free text string.
+
+> e.g.
+* destroys riparian vegetation
+* destroys irrigation systems
+*  displaces Arvicola sapidus
+
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Vector #
+> By which means a species occupies a new territoriy
+> e.g.: 
+> fishing boats; dirty boots, cars (Aedes albopictus)
+
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
