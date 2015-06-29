@@ -16,6 +16,7 @@ Ecological importance of the taxon. (Placeholder)
 > EcologicalSignificance in structured format.
 
 > A <b>controlled vocabulary</b>  is recommended to use by user in <b>Attribute</b> field of <b>DetailClass</b>:
+
 > <b>e.g.</b> Predator, Top predator, Decomposer, Disperser, Pollinator, Primary producer
 
 > <b>References:</b>
