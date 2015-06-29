@@ -8,6 +8,10 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
+> The name of the common name.
+
+> e.g: Polar Bear
+
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 
@@ -16,6 +20,8 @@
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
 > Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile, Reference Guide http://links.gbif.org/gbif_metadata_profile_guide_en_v1.
+
+> <b>e.g:</b> spa, eng,...
 
 > # Used In #
 
