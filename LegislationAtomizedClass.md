@@ -39,19 +39,19 @@ A national proposed law or group of laws. A regional proposed law or group of la
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> # Norm #
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-> Controlled vocabulary is recommended.
-
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
-
 > # Type #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
 > Controlled vocabulary is recommended. e.g: Included, not included.
+
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+
+> # Norm #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
+> Controlled vocabulary is recommended.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
