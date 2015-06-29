@@ -43,7 +43,7 @@ Standard information for every known taxon.
 > <b>Class:</b> [HierarchyClass](https://github.com/pliniancore/documentation/wiki/HierarchyClass)
 
 
-> # Misc Details #
+> # MiscDetails #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
