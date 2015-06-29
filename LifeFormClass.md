@@ -16,7 +16,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 > LifeForm in structured format.
 > In the <b>field Value</b> from DetailClass is <b>recommended</b> to use a <b>controlled vocabulary</b>.
 
-> e.g. Tree, shrubs, herbs (Raunkiær plant life-form system.
+> <B>e.g:</B> Tree, shrubs, herbs (Raunkiær plant life-form system.
 >> <b>Reference:</b> http://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form.
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
