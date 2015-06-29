@@ -11,6 +11,8 @@ Information about the collections of records.
 
 > An identifier for the set of data.
 
+> e.g: 1, 8fa58e08-08de-4ac1-b69c-1235340b7001
+
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # dateStamp #
