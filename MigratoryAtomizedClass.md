@@ -10,7 +10,9 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Controlled vocabulary is recommended. Seasonal climatic variation, Resource availability and Reproduction
+> Controlled vocabulary is recommended. 
+
+> <b>e.g:</b> Seasonal climatic variation, Resource availability and Reproduction
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
