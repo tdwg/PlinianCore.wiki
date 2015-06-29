@@ -15,6 +15,8 @@ VC. Life history of a living organism: The course of developmental changes in an
 
 > LifeCycle in structured format. Controlled vocabulary is recommended.
 
+> <b>e.g:</b>
+
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
 > # AncillaryData #
