@@ -33,6 +33,8 @@ Information about the collections of records.
 
 > A single citation for use when citing the dataset.
 
+> e.g: 
+
 > <b>Class:</b> xs:anyURY. A URI, DOI or other persistent identifier for the  citation.
 
 
