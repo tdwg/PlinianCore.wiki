@@ -129,7 +129,7 @@ Most relevant description about the species.
 
 > <b>Quick Reference:</b> Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.
 
-##unstructured branch##
+##Unstructured branch##
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
