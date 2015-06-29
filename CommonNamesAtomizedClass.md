@@ -35,6 +35,8 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
+> Sometimes names used by one group of people are adopted by another.
+
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # AncillaryData #
