@@ -28,7 +28,9 @@ Number and date of the current version.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Unconstrained text specifying status + optional number, e. g., 'beta', 'alpha', 'rc/release candidate', 'internal'. If missing, release status is assumed.
+> Unconstrained text specifying status + optional number.
+
+> <b>e. g:</b> 'beta', 'alpha', 'rc/release candidate', 'internal'. If missing, release status is assumed.
 
 
 > # Date Issued #
@@ -44,7 +46,7 @@ Number and date of the current version.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> TRUE to indicate currente version when providers serve more than one record per taxon.
+> TRUE to indicate current version when providers serve more than one record per taxon.
 
 > # dc:created #
 
