@@ -38,7 +38,9 @@ The permanent spreading of individuals away from each other not including return
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> <b>e.g.</b> Dispersal distance 450 m
+> Dispersal distance.
+
+> <b>e.g.</b> 450 m
 
 > <b>Class:</b> [MeasurementOrFactClass](https://github.com/pliniancore/documentation/wiki/MeasurementOrFactClass)
 
