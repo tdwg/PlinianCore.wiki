@@ -12,6 +12,8 @@ For example:
 
 >Dichotomic or multientrance keys.
 
+> <b>e.g: </b>
+
 ><b>Class:</b> [NormalString](hhttps://github.com/pliniancore/documentation/wiki/NormalString)
 
 ><h2>Ancillary Data</h2>
