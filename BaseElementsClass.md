@@ -12,6 +12,8 @@ Basic information to identify the record.
 
 > A unique identifier inside the database, for the species record.
 
+> e.g:
+
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # taxonConceptID #
@@ -31,7 +33,7 @@ Basic information to identify the record.
 
 > According to Darwin Core: An Uniform Resource Name (URN) used as an unique identifier of the taxon record.
 
-> <b>e.g:</b> urn:lsid:ubio.org:namebank:11815
+> e.g: urn:lsid:ubio.org:namebank:11815
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -40,6 +42,8 @@ Basic information to identify the record.
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
 > General description of the taxon. This concept could point out any information about the taxon.  Its main goal is summarize the most relevant  or attractive characteristics of this taxon to the general public.
+
+> e.g:
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
