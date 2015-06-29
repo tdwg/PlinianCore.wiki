@@ -47,7 +47,9 @@ Standard information for every known taxon.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Miscellaneus: notes attached to the taxon information. E.g. Pronunciation, etymology, ...
+> Miscellaneus: notes attached to the taxon information. 
+
+> <b>e.g:</b> Pronunciation, etymology, ...
 
 > <b>Class:</b> [MiscDetailsClass](https://github.com/pliniancore/documentation/wiki/MiscDetailClass) <BR />
 
