@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Hierarchical categories. Modified from Linnean Core. Option: fill all or principal ranks and optionally provide keys.
+Hierarchical categories. Modified from Plinean Core. Option: fill all or principal ranks and optionally provide keys.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p160.png)
 
