@@ -11,7 +11,7 @@ Information about the collections of records.
 
 > An identifier for the set of data.
 
-> e.g: 1, 8fa58e08-08de-4ac1-b69c-1235340b7001
+> <b>e.g:</b> 1, 8fa58e08-08de-4ac1-b69c-1235340b7001
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -33,7 +33,7 @@ Information about the collections of records.
 
 > A single citation for use when citing the dataset.
 
-> e.g: 
+> <b>e.g:</b> 
 
 > <b>Class:</b> xs:anyURY. A URI, DOI or other persistent identifier for the  citation.
 
