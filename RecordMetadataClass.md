@@ -11,6 +11,7 @@ This element includes the information about the Version, Revision,the language a
 
 > Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile, Reference Guide http://links.gbif.org/gbif_metadata_profile_guide_en_v1.
 
+> <b>e.g:</b> spa, eng,...
 
 > # Target Audiences #
 
