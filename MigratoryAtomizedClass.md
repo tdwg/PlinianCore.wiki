@@ -20,7 +20,9 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Controlled vocabulary is recommended. e.g: Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant
+> Controlled vocabulary is recommended. 
+
+> <b>e.g:</b> Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
