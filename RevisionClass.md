@@ -22,6 +22,7 @@ Creators, revision status and dates of the entire data collection.
 > <b>Class:</b> EML Gbif Profile: yearDate.
 
 > This type is the union of the built-in types for year and date.
+
 > <b>e.g:</b> 1999, or 2001-03-15
 
 > # created #
