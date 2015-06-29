@@ -59,12 +59,6 @@ A national proposed law or group of laws. A regional proposed law or group of la
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
-
-> # Type #
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
 > Location where the legislation is used.
 
 > <b> Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
