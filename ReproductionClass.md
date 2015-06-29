@@ -21,6 +21,7 @@
 > <b>Attribute:</b> e.g.Reproductive strategy.
 
 > A <b>controlled vocabulary</b>  is recommended to use by user in <b>Value</b> field of <b>DetailClass</b>.
+
 > <b>e.g.</b> For reproductive strategy: polycyclic, semelparous, iteroparous...
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
@@ -30,7 +31,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the LifeFormAtomized element.
+> Ancillary information of the ReproductionAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
