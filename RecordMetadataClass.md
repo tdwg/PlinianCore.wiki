@@ -9,7 +9,7 @@ This element includes the information about the Version, Revision,the language a
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Language used to write the species information, ![https://www.loc.gov/standards/iso639-2/php/code_list.php] (ISO 639-2) according to GBIF Metadata Profile, Reference Guide http://links.gbif.org/gbif_metadata_profile_guide_en_v1.
+> Language used to write the species information, [ISO 639-2] (https://www.loc.gov/standards/iso639-2/php/code_list.php) according to GBIF Metadata Profile, Reference Guide http://links.gbif.org/gbif_metadata_profile_guide_en_v1.
 
 > <b>e.g:</b> spa, eng,.
 
