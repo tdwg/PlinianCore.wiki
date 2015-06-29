@@ -12,7 +12,7 @@ For example:
 
 >Dichotomic or multientrance keys.
 
-> <b>e.g: </b>
+> <b>e.g:</b> For plants: subspecies, variety forms
 
 ><b>Class:</b> [NormalString](hhttps://github.com/pliniancore/documentation/wiki/NormalString)
 
