@@ -30,7 +30,7 @@ Number and date of the current version.
 
 > Unconstrained text specifying status + optional number.
 
-<b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > <b>e. g:</b> 'beta', 'alpha', 'rc/release candidate', 'internal'. If missing, release status is assumed.
 
