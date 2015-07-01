@@ -657,7 +657,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name=“dataset”>Term name: Abstract</A></TH></TR>
+<TR><TH colspan="2"><A name=“Abstract”>Term name: Abstract</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Abstract</TD>
 </TR>
@@ -686,7 +686,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#Abstract”>Abstract</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#abstract”>Abstract</a></TD>
 </TR>
 </tbody>
 </table>
