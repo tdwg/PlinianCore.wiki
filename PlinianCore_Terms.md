@@ -659,7 +659,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name=“eml-dataset”>Term name: eml-dataset</A></TH></TR>
+<TR><TH colspan="2"><A name="eml-dataset">Term name: eml-dataset</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/eml-dataset</TD>
 </TR>
@@ -697,7 +697,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name=“resourceLogoUrl”>Term name: resourceLogoUrl </A></TH></TR>
+<TR><TH colspan="2"><A name="resourceLogoUrl">Term name: resourceLogoUrl</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/resourceLogoUrl </TD>
 </TR>
@@ -736,7 +736,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name=“TaxonRecordID”>Term name: TaxonRecordID</A></TH></TR>
+<TR><TH colspan="2"><A name="TaxonRecordID">Term name: TaxonRecordID</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/TaxonRecordID</TD>
 </TR>
