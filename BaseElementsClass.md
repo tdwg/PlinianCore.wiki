@@ -26,7 +26,7 @@ Basic information to identify the record.
 
 > <b>Class:</b> http://rs.tdwg.org/dwc/terms/Taxon
 
-> # Global Unique Identifier #
+> # GlobalUniqueIdentifier #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
