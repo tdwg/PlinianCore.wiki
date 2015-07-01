@@ -3,7 +3,7 @@
 >This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core elements that are classes (elements that have other elements to describe them). The elements that describe a given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index.
 
   <h3><a href="#Metadata">Metadata</a></h3>
-  > <a href="#Dataset_ID">Dataset_ID</a> | <a href="#dateStamp">dateStamp</a> | <a href="#citation">citation</a> | <a href="#dataset">dataset</a> | <a href="#resourceLogoUrl">resourceLogoUrl</a> | <a href="#References">References</a><br>
+  > <a href="#Dataset_ID">Dataset_ID</a> | <a href="#dateStamp">dateStamp</a> | <a href="#citation">citation</a> | <a href="#eml-dataset">eml-dataset</a> | <a href="#resourceLogoUrl">resourceLogoUrl</a> | <a href="#References">References</a><br>
 
   <h3><a href="#BaseElements">Base Elements</a></h3>
   > <a href="#TaxonRecordID">TaxonRecordID</a> | <a href="#taxonConceptID">taxonConceptID</a> | <a href="#GlobalUniqueIdentifier">GlobalUniqueIdentifier</a> | <a href="#Abstract">Abstract</a><br>
