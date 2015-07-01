@@ -626,7 +626,7 @@
     <TD>purl.org/pliniancore/terms/dateStamp</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[BaseElements|BaseElements]] <B>></B> citation</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[Metadata|Metadata]] <B>></B> citation</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -655,9 +655,202 @@
 </tbody>
 </table>
 
+<BR>
+
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name=“Abstract”>Term name: Abstract</A></TH></TR>
+<TR><TH colspan="2"><A name=“eml-dataset”>Term name: eml-dataset</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/eml-dataset</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[Metadata|Metadata]] <B>></B> eml-dataset</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./././eml-dataset.html#DatasetType">DatasetType EML</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>The dataset element is a wrapper for all other elements relating to a single dataset.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#eml-dataset"> eml-dataset</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name=“resourceLogoUrl”>Term name: resourceLogoUrl </A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/resourceLogoUrl </TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[Metadata|Metadata]] <B>></B> resourceLogoUrl </TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="http://www.w3.org/TR/xmlschema-2/#anyURI">xs:anyURI</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>The URI of an icon/logo symbolizing the project.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#resourceLogoUrl"> resourceLogoUrl</a></TD>
+</TR>
+</tbody>
+</table>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name=“TaxonRecordID”>Term name: TaxonRecordID</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/TaxonRecordID</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[BaseElements|BaseElements]] <B>></B>  TaxonRecordID </TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="http://www.w3.org/TR/xmlschema-2/#string">xs:string</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>A unique identifier inside the database, for the species record. e.g: 1254</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#taxonrecordid">TaxonRecordID</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name=“taxonConceptID”>Term name: taxonConceptID</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/taxonConceptID </TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[BaseElements|BaseElements]] <B>></B>  taxonConceptID </TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="http://rs.tdwg.org/dwc/terms/Taxon">dwc:Taxon</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>An identifier for the taxonomic concept to which the record refers - not for the nomenclatural details of a taxon.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#taxonconceptid">taxonConceptID</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name=“GlobalUniqueIdentifier”>Term name: GlobalUniqueIdentifier</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/GlobalUniqueIdentifier</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[BaseElements|BaseElements]] <B>></B>  GlobalUniqueIdentifier </TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="http://www.w3.org/TR/xmlschema-2/#string">xs:string</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>According to Darwin Core: An Uniform Resource Name (URN) used as an unique identifier of the taxon record. e.g: urn:lsid:ubio.org:namebank:11815</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#globaluniqueidentifier">GlobalUniqueIdentifier</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name=“dataset”>Term name: Abstract</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Abstract</TD>
 </TR>
