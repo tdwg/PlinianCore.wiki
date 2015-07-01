@@ -13,7 +13,7 @@ This element includes the information about the Version, Revision,the language a
 
 > <b>e.g:</b> spa, eng,.
 
-> # Target Audiences #
+> # TargetAudiences #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
 
