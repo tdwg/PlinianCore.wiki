@@ -38,7 +38,7 @@ Information about the collections of records.
 > <b>Class:</b> xs:anyURY. A URI, DOI or other persistent identifier for the  citation.
 
 
-> # dataset #
+> # eml-dataset #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
