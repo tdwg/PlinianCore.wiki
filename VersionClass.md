@@ -30,6 +30,8 @@ Number and date of the current version.
 
 > Unconstrained text specifying status + optional number.
 
+> <b>Class:</b> xs:string.
+
 > <b>e. g:</b> 'beta', 'alpha', 'rc/release candidate', 'internal'. If missing, release status is assumed.
 
 
