@@ -774,7 +774,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name=“taxonConceptID”>Term name: taxonConceptID</A></TH></TR>
+<TR><TH colspan="2"><A name="taxonConceptID">Term name: taxonConceptID</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/taxonConceptID </TD>
 </TR>
