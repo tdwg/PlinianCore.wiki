@@ -686,7 +686,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#abstract”>Abstract</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#Abstract”>Abstract</a></TD>
 </TR>
 </tbody>
 </table>
