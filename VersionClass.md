@@ -50,12 +50,6 @@ Number and date of the current version.
 
 > TRUE to indicate current version when providers serve more than one record per taxon.
 
-> # dc:created #
-
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-> <b>Quick Reference:</b> http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-created
-
 
 ---
 
