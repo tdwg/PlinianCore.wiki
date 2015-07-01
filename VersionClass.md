@@ -35,7 +35,7 @@ Number and date of the current version.
 > <b>e. g:</b> 'beta', 'alpha', 'rc/release candidate', 'internal'. If missing, release status is assumed.
 
 
-> # Date Issued #
+> # DateIssued #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
@@ -44,7 +44,7 @@ Number and date of the current version.
 > <b>Quick Reference:</b> http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-issued.
 
 
-> # Preferred Flag #
+> # PreferredFlag #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
