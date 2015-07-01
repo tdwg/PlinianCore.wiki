@@ -812,7 +812,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name=“GlobalUniqueIdentifier”>Term name: GlobalUniqueIdentifier</A></TH></TR>
+<TR><TH colspan="2"><A name="GlobalUniqueIdentifier">Term name: GlobalUniqueIdentifier</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/GlobalUniqueIdentifier</TD>
 </TR>
@@ -850,7 +850,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Abstract">Term name: citation</A></TH></TR>
+<TR><TH colspan="2"><A name="Abstract">Term name: Abstract</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Abstract</TD>
 </TR>
