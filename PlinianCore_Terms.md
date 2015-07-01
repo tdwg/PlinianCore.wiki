@@ -656,3 +656,39 @@
 </table>
 
 <BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="Language">Term name: Language</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/Language</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B> Language </TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://www.loc.gov/standards/iso639-2/php/code_list.php">ISO 639-2</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile, Reference Guide http://links.gbif.org/gbif_metadata_profile_guide_en_v1.e.g: spa, eng..</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/RecordMetadata#language”>Language</a></TD>
+</TR>
+</tbody>
+</table>
