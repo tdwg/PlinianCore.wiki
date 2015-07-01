@@ -15,7 +15,7 @@
           * [[HabitatAndDistribution|HabitatAndDistribution]]
           * [[DemographyAndThreat|DemographyAndThreat]]
           * [[UsesManagementAndConservation|UsesManagementAndConservation]]
-          * [[associated_Party|associatedParty]]
+          * [[associatedParty|associatedParty]]
           * [[References|References]]
           * [[AncillaryData|AncillaryData]]
        - [[AncillaryData|AncillaryData]]
