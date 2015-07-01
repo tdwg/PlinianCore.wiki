@@ -889,7 +889,7 @@
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="citation">Term name: citation</A></TH></TR>
+<TR><TH colspan="2"><A name="Abstract">Term name: citation</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/citation</TD>
 </TR>
