@@ -65,7 +65,7 @@ Information about the collections of records.
 
 > This element is from the EOL standard.
 
-> <b>Class Reference:</b> [ReferencesClass](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass) EOL.
+> <b>Class:</b> [ReferencesClass](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass) EOL.
 
 
 <h3><b>Legend:</b></h3>
