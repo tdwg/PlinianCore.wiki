@@ -42,7 +42,7 @@ Information about introduce exotic species that could threaten ecosystem, habita
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> This is equivalent and probably replacable by gisin:route
+> This is equivalent and probably replaceable by gisin:route
 
 >  <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7
 
@@ -53,7 +53,7 @@ Information about introduce exotic species that could threaten ecosystem, habita
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> This is equivalent and probably replacable by gisin:target
+> This is equivalent and probably replaceable by gisin:target
 
 > <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5
 
