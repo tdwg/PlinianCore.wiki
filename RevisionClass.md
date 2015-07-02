@@ -13,8 +13,6 @@ Creators, revision status and dates of the entire data collection.
 
 > **Quick reference:** [agentWithRoleType] (https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-resource.html#associatedParty)
 
-> <b>e.g:</b> The technician who collected the data.
-
 > **Class:** [associatedPartyClass](https://github.com/Pliniancore/documentation/wiki/associatedPartyClass)
 
 > # pubDate #
