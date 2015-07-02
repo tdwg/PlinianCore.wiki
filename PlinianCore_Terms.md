@@ -338,7 +338,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Information about introduce exotic species that could threaten to ecosystem, habitats and species. Ref: <a href="www.cbd.int/doc/legal/cbd-es.pdf" target="_blank">www.cbd.int/doc/legal/cbd-es.pdf</a>.</TD>
+    <TD>Information about introduced exotic species that could threaten ecosystem, habitats and species. Ref: <a href="www.cbd.int/doc/legal/cbd-es.pdf" target="_blank">www.cbd.int/doc/legal/cbd-es.pdf</a>.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
