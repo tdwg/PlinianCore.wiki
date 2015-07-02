@@ -5,7 +5,7 @@ Information about introduce exotic species that could threaten ecosystem, habita
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p169.png)
 
 
-> # GSIN elements #
+> # GISIN elements #
 
 > <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Model_info.php?ModelID=1&WebSiteID=4
 
