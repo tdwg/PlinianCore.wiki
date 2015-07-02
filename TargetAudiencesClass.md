@@ -18,7 +18,7 @@ The recommended controlled vocabulary list includes: Expert, Knowledgeable and G
 
 ## AudiencesUnstructured ##
 
-List audience codes separated by means of comma or /.
+Audience codes list separated by means of comma or /.
 
 <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
