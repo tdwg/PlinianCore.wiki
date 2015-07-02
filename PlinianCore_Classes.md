@@ -4,7 +4,7 @@ Most of the time each element is defined as a complex type, in which case we tal
 
 For both branches, we can fill the Ancillary information, which relates to each branch: images, references, rights, ... Now we have to select which branch is the most suitable for our case, taking into account the information we have about the distribution of our species. If we have a text block that explains the distribution of our species, then we have to use the unstructured branch, but if we have the distribution information in a structured way or we can build the information in this manner, (by recognizing the catalogue of geographicEntity elements, and the country or the stateProvince or county or municipality or the locality) then we can use this branch.
 
-Plinian Core scheme allows us use both branches and this feature is very important since it allows supporting the interoperability between the different applications profiles.
+Plinian Core scheme allows us use both branches. This feature is very important as it allows supporting the interoperability between the different applications profiles.
 
 List of the classes that makes up the standard of Plinian Core:
 
