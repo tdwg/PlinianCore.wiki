@@ -26,7 +26,7 @@ Information about introduce exotic species that could threaten ecosystem, habita
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+
 
 > # Vector #
 
