@@ -186,7 +186,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD></TD>
+    <TD>This element includes the information about the Version, Revision,the language and target audiences of the Taxon Record.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -490,7 +490,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD.</TD>
+    <TD>It represents the references that an element could have, in different formats.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -528,7 +528,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD.</TD>
+    <TD>The AncillaryData element contains information that could be an image, an audio, a list of references, a list of agents, rights, licenses...related with the element that belongs. It`s a redefinition of DataObject element from EOL scheme.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
