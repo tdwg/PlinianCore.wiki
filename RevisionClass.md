@@ -19,11 +19,11 @@ Creators, revision status and dates of the entire data collection.
 
 > The date on which the resource was published
 
-> <b>Class:</b> EML Gbif Profile: yearDate.
-
 > This type is the union of the built-in types for year and date.
 
 > <b>e.g:</b> 1999, or 2001-03-15
+
+> <b>Class:</b> EML Gbif Profile: yearDate.
 
 > # created #
 
