@@ -1,4 +1,4 @@
-To understand how the Plinian Core standard is built, we have to know how the elements of the standard are structured.
+To understand how the Plinian Core standard is built, we need to know how the elements of the standard are structured.
 
 In most cases, each element is defined as a complex type, in this context we are talking about classes. These classes have two branches: the first branch is used to represent the information in the Atomized or Structured way and the second branch is used to represent the information in the Unstructured way. We are going to see this easier way with one example: e.g., in the [Distribution element] (DistributionClass) of Plinian Core we have these two branches.
 
