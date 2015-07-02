@@ -39,6 +39,8 @@ Information about introduce exotic species that could threaten ecosystem, habita
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
 > # Route #
+> This is equivalent and probably replacable by gisin:route
+>  http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
