@@ -9,7 +9,7 @@ Information about the collections of records.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> An identifier for the set of data.
+> An identifier for the dataset.
 
 > <b>e.g:</b> 1, 8fa58e08-08de-4ac1-b69c-1235340b7001
 
