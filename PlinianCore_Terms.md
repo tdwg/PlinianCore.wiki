@@ -612,7 +612,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#datestamp">DateStamp</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#datestamp">dateStamp</a></TD>
 </TR>
 </tbody>
 </table>
