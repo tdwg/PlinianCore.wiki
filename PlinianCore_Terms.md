@@ -71,7 +71,7 @@
 
 ###  Term definitions:
 
-> The table below contains the term information essential for most users. The complete documentation for each term can be found by following the link in the Details section of the description. The definitions for the fields describing each term are:
+> The table below contains the essential terms information for most users. The complete documentation for each term can be found by following the link in the Details section of the description. The definitions for the fields describing each term are:
   * Term Name: 	The name by which the latest version of the term is commonly known.
   * Identifier: 	The unique identifier for the latest version of the term.
   * Source:
