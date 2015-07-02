@@ -10,7 +10,7 @@ Root element from which all other elements will branch.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
-> Information about the collections of records
+> Information about the collections of records.
 
 > <b>Class:</b>  [MetadataClass] (https://github.com/PlinianCore/Documentation/wiki/MetadataClass)
 
