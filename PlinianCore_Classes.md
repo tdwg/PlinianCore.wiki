@@ -6,7 +6,7 @@ For both branches, we can fill the Ancillary information, which relates to each 
 
 Plinian Core scheme allows us use both branches. This feature is very important as it allows supporting the interoperability between the different applications profiles.
 
-List of the classes that makes up the standard of Plinian Core:
+List of the classes that make up the standard of Plinian Core:
 
 ##Generic classes:##
    - [Metadata] (MetadataClass)
