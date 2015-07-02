@@ -9,7 +9,11 @@ Creators, revision status and dates of the entire data collection.
 
 > <img src='http://img585.imageshack.us/img585/4808/optional.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
+> It provides the full name of other people, organizations, or positions who should be associated with the resource
+
 > **Quick reference:** [agentWithRoleType] (https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-resource.html#associatedParty)
+
+> <b>e.g:</b> The technician who collected the data.
 
 > **Class:** [associatedPartyClass](https://github.com/Pliniancore/documentation/wiki/associatedPartyClass)
 
