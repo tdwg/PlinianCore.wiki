@@ -262,7 +262,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Description of Taxon: Brief description, Full description, Identification keys and Ancillary Data.</TD>
+    <TD>Description of the Taxon: Brief description, Full description, Identification keys and Ancillary Data.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -338,7 +338,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Information about introduced exotic species that could threaten ecosystem, habitats and species. Ref: <a href="www.cbd.int/doc/legal/cbd-es.pdf" target="_blank">www.cbd.int/doc/legal/cbd-es.pdf</a>.</TD>
+    <TD>Information about introduced exotic species that could threaten ecosystems, habitats and species. Ref: <a href="www.cbd.int/doc/legal/cbd-es.pdf" target="_blank">www.cbd.int/doc/legal/cbd-es.pdf</a>.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -452,7 +452,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Information concerning the demographic aspects of the species, as well as the conservation status.</TD>
+    <TD>Information concerning the ways in which species are used by people, including Folklore, Mangement and Conservation </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -528,11 +528,11 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The AncillaryData element contains information that could be an image, an audio, a list of references, a list of agents, rights, licenses...related with the element that belongs. It`s a redefinition of DataObject element from EOL scheme.</TD>
+    <TD>It contains information that could be an image, an audio, a list of references, a list of agents, rights, licenses...related with the element that belongs. It`s a redefinition of DataObject element from EOL scheme.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD> This elements is a redefinition of the DataObject element that belongs to EOL. This element is used, in the context of Plinian core, to store the ancillary information of the TaxonRecord or any element that we can use to define. e.g: Habitats, Distributions, Reproductions, LifeForm,.. In this way, we can use this element to store the images of the Distribution, the references of the Habitats or the rights of LifeForm. <BR /> Also this element will be used to facilitate the transformation process between Plinian core and EOL schemes.</TD>
+    <TD> This elements is a redefinition of the DataObject element that belongs to EOL. This element is used, in the context of Plinian Core, to store the ancillary information of the TaxonRecord or any element that we can use to define. e.g: Habitats, Distributions, Reproductions, LifeForm,.. In this way, we can use this element to store the images of the Distribution, the references of the Habitats or the rights of LifeForm. <BR /> Also this element will be used to facilitate the transformation process between Plinian core and EOL schemes.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -612,7 +612,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id">Dataset_ID</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#datestamp">DateStamp</a></TD>
 </TR>
 </tbody>
 </table>
