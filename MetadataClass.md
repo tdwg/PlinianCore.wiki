@@ -63,7 +63,7 @@ Information about the collections of records.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> This element is from EOL standard.
+> This element is from the EOL standard.
 
 > <b>Class Reference:</b> [ReferencesClass](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass) EOL.
 
