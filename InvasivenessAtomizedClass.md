@@ -29,20 +29,22 @@ Information about introduce exotic species that could threaten ecosystem, habita
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
 > # Vector #
-> By which means a species occupies a new territoriy
-> e.g.: 
-> fishing boats; dirty boots, cars (Aedes albopictus)
-
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
+> By which means a species occupies a new territoriy
+
+> e.g.: fishing boats; dirty boots, cars (Aedes albopictus)
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
 > # Route #
-> This is equivalent and probably replacable by gisin:route
->  http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
+> This is equivalent and probably replacable by gisin:route
+
+>  <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
@@ -51,7 +53,9 @@ Information about introduce exotic species that could threaten ecosystem, habita
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Who/what is impacting. e.g: 
+> This is equivalent and probably replacable by gisin:target
+
+> <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
