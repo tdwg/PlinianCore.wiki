@@ -21,7 +21,7 @@
 
 > <b>Poster:</b> [posterTDWG2013] (http://purl.org/pliniancore/posterTDWG2013)
 
-Below, you can see a structure that can  be used it to look at the elements that make up Plinian Core 3.
+Below, you can see a structure that can be used to look at the elements that make up Plinian Core 3.
 Plinian core is made up for a group of elements that you can see below:
 
 <h2><b>- List of elements:</b></h2>
