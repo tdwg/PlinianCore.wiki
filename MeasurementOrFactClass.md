@@ -12,7 +12,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 ><b>Class:</b>[dwc:MeassurementOrFactClass](http://rs.tdwg.org/dwc/terms/MeasurementOrFact)
 
 
->The category of information pertaining to measurements, facts,  characteristics, or assertions about a resource (instance of data record, such as Occurrence, Taxon, Location, Event).
+>Information category pertaining to measurements, facts,  characteristics, or assertions about a resource (instance of data record, such as Occurrence, Taxon, Location, Event).
 
 >#relatedTo#
 
