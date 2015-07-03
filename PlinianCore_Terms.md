@@ -72,14 +72,14 @@
 ###  Term definitions:
 
 > The table below contains the essential terms information for most users. The complete documentation for each term can be found by following the link in the Details section of the description. The definitions for the fields describing each term are:
-  * Term Name: 	The name by which the latest version of the term is commonly known.
-  * Identifier: 	The unique identifier for the latest version of the term.
-  * Source:
-  * MinOccurs:
-  * MaxOccurs:
-  * Class: 	The primary category of terms (Class) that this term describes.
-  * Definition: 	A description of the nature of the content of the term.
-  * Comment: 	Further commentary about the usage of the term, with examples and a reference to further information.
+  * Term Name: The name by which the latest version of the term is commonly known.
+  * Identifier: The unique identifier for the latest version of the term.
+  * Source: The site from which the element comes.
+  * MinOccurs: Minimum cardinality (minimum number of times the element can be used).
+  * MaxOccurs: Maximum cardinality (maximum number of times the element can be used).
+  * Class: The primary category of terms (Class) that this term describes.
+  * Definition:	A description of the nature of the content of the term.
+  * Comment: Further commentary about the usage of the term, with examples and a reference to further information.
   * Details: 	A link to the complete information about the term, including access to its history
 
 <BR>
