@@ -35,7 +35,7 @@ Miscellaneous: notes attached to the taxon information. E.g. Pronunciation, etym
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> MiscDetail in block text format.
+> MiscDetail in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
