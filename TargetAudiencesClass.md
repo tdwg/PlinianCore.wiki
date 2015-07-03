@@ -4,23 +4,23 @@
 Users to which the information is addressed. The defined audiences are: Biodiversity researchers, teachers and students, decision makers, professionals from another areas and general public.
 
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p97.png)
+![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p97.png)
 
 ## Audience ##
 
 <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
 
-Repetitive concept where the target audiences are written one by one.
+> Repetitive concept where the target audiences are written one by one.
 
-The recommended controlled vocabulary list includes: Expert, Knowledgeable and General.
+> The recommended controlled vocabulary list includes: Expert, Knowledgeable and General.
 
-<b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 ## AudiencesUnstructured ##
 
-Audience codes list separated by commas or /.
+> Audience codes list separated by commas or /.
 
-<b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 <h3><b>Legend:</b></h3>
 
