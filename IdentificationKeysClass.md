@@ -1,9 +1,9 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Tool for the identification of organisms, comprising a series of steps, each of which represents a question about one or more characters of the organism. Each step offers multiple alternatives, choosing one of them will lead us to the next step until ending, finally, in the name of the organism. Most printed keys have only two alternatives, so called dichotomous keys. A taxon includes a key or an identification of key  in the subordinate taxons.
+Tool for the identification of organisms, comprising a series of steps, each of which represents a question about one or more characters of the organism. Each step offers multiple alternatives, choosing one of them will lead us to the next step until reaching, finally, the name of the organism. Most of the printed keys have only two alternatives, the so called dichotomous keys. A taxon can include an identification key for the subordinate taxa.
 
-For example:
- If we are in a register of a genre, this register would include the keys of the species that this register includes, and if it´s one specie, then it would include the key of the infraspecific rank (For plants: subspecies, variety forms)
+E.g: The register of a genre will include the keys of the species shown in this register, and the register of a species will include the keys of infraspecific ranks (in the case of plants: subspecies, variety, forms...).
+
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p52.png)
 ><h2>Keys</h2>
