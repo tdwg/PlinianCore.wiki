@@ -30,7 +30,9 @@ Standard information for every known taxon.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> A list of common names, in alphabetic order, optionally followed by language and region where it is used. For example, name1 (language, region), name2 (language, region). If language or region is omitted, it is assumed to be unknown.
+> A list of common names, in alphabetic order, optionally followed by language and region where it is used. If language or region is omitted, it is assumed to be unknown.
+
+> <b>e.g:</b> name1 (language, region), name2 (language, region). 
 
 > <b>Class:</b> [CommonNamesClass](https://github.com/pliniancore/documentation/wiki/CommonNamesClass)
 
