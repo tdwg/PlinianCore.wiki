@@ -8,7 +8,7 @@ Users to which the information is addressed. The defined audiences are: Biodiver
 
 > ## Audience ##
 
-> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)
 
 > Repetitive concept where the target audiences are written one by one.
 
@@ -17,6 +17,8 @@ Users to which the information is addressed. The defined audiences are: Biodiver
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > ## AudiencesUnstructured ##
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
 > Audience codes list separated by commas or /.
 
