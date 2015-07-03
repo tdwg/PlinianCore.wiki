@@ -43,7 +43,7 @@ List of vernacular names.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element CommonNamesUnstructured.
+> Ancillary information of the CommonNamesUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
