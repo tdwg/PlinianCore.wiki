@@ -3,9 +3,11 @@
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p134.png)
 
-> # Measurement Or Fact #
+> # MeasurementOrFact #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+
+> A measurement of or fact about an rdfs:Resource (http://www.w3.org/2000/01/rdf-schema#Resource).
 
 > <b>Class:</b> [MeassurementOrFactClass](https://github.com/pliniancore/documentation/wiki/MeasurementOrFactClass)
 
