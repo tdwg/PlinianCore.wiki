@@ -12,6 +12,7 @@ This element includes the information about the Version, Revision,the language a
 > Language used to write the species information, [ISO 639-2] (https://www.loc.gov/standards/iso639-2/php/code_list.php) according to GBIF Metadata Profile, Reference Guide http://links.gbif.org/gbif_metadata_profile_guide_en_v1.
 
 > <b>e.g:</b> spa, eng,.
+
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # TargetAudiences #
