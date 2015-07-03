@@ -1,9 +1,9 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
+This element includes the information about the Version, Revision,the language and target audiences of the Taxon Record.
+
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p234.png)
 
-
-This element includes the information about the Version, Revision,the language and target audiences of the Taxon Record.
 
 > # Language #
 
