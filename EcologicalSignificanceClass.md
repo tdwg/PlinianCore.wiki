@@ -20,7 +20,7 @@ Ecological importance of the taxon. (Placeholder)
 > <b>e.g.</b> Predator, Top predator, Decomposer, Disperser, Pollinator, Primary producer
 
 > <b>References:</b>
-> > - Martínez Ramos, M. 2008. Grupos funcionales, en Capital natural de México, vol. I: Conocimiento actual de la biodiver¬sidad. Conabio, México, pp. 365-412.
+- Martínez Ramos, M. 2008. Grupos funcionales, en Capital natural de México, vol. I: Conocimiento actual de la biodiver¬sidad. Conabio, México, pp. 365-412.
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
