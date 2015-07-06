@@ -9,7 +9,7 @@
 
 > <b>Quick Reference:</b> [dwc:ResourceRelationShip](http://rs.tdwg.org/dwc/terms/ResourceRelationship)
 
-> The category of information pertaining to relationships between resources (instances or records, such as Occurrences, Taxa, Locations, Events).
+> The category of information pertaining to relationships between resources.
 
 > Resources can be thought of as identifiable records and may include, but need not be limited to Occurrences, Locations, Events, Identifications, or Taxon records.
 
