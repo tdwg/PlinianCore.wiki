@@ -116,7 +116,7 @@ Most relevant description of the species.
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
-> Miscellaneous: notes attached to the taxon natural history information.
+> Miscellaneous: notes attached to the natural history information of the taxon.
 
 > <b>Class:</b> [MiscDetailClass] (https://github.com/pliniancore/documentation/wiki/MiscDetailClass)
 
