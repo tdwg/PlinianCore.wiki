@@ -16,7 +16,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Structured information
+> Reproduction element in structured format.
 
 > <b>Attribute:</b> e.g. reproductive strategy.
 
@@ -45,7 +45,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Reproduction in text block format.
+> Reproduction element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
