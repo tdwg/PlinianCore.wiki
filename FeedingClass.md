@@ -13,7 +13,7 @@ Information related to the food supply for the development and sustenance of the
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Feeding in structured format.
+> Feeding element in structured format.
 
 > A <b>controlled vocabulary</b> is recommended.
 
@@ -37,7 +37,7 @@ Information related to the food supply for the development and sustenance of the
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Feeding in text block format.
+> Feeding element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
