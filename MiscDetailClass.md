@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Miscellaneous: notes attached to the taxon information. E.g. Pronunciation, etymology, ...
+Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etymology, ...
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p206.png)
 
