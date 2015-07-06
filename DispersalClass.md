@@ -13,7 +13,7 @@ The permanent spreading of individuals away from each other not including return
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Dispersal in structured format.
+> Dispersal element in structured format.
 
 > <b>Class:</b> [DispersalAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass)
 
@@ -35,7 +35,7 @@ The permanent spreading of individuals away from each other not including return
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Dispersal in text block format.
+> Dispersal element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
