@@ -56,7 +56,7 @@ Most relevant description of the species.
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 
-> Information related to supply food for the development and sustenance of the individual and/or its offspring.
+> Information related to the food supply for the development and sustenance of the individual and/or its offspring.
 
 
 > <b>Class:</b> [FeedingClass](https://github.com/pliniancore/documentation/wiki/FeedingClass)
