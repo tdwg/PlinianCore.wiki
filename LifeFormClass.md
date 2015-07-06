@@ -13,7 +13,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> LifeForm in structured format.
+> LifeForm element in structured format.
 
 > In <b>DetailClass Value</b> field a <b>controlled vocabulary</b> is recommended.
 
@@ -41,7 +41,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> LifeForm in text block format.
+> LifeForm element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
