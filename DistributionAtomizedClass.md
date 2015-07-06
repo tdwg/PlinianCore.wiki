@@ -17,7 +17,7 @@ Species geographical  distribution.
 
 > <b>e.g:</b>
 
->> #Catalogue#
+> #Catalogue#
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
