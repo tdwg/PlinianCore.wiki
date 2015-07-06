@@ -10,9 +10,9 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Controlled vocabulary is recommended. 
+> A <b>controlled vocabulary</b> is recommended. 
 
-> <b>e.g:</b> Seasonal climatic variation, Resource availability and Reproduction
+> <b>e.g.</b> Seasonal climatic variation, Resource availability and Reproduction
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -20,9 +20,9 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Controlled vocabulary is recommended. 
+> A <b>controlled vocabulary</b> is recommended. 
 
-> <b>e.g:</b> Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant
+> <b>e.g.</b> Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
