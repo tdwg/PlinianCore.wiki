@@ -30,7 +30,7 @@ Distribution of the species
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Organism that lives exclusively in a particular territory and not found anywhere else.
+> Organism that lives exclusively in a particular territory and can not be found anywhere else.
 
 > <b>Class:</b> [EndemicClass](https://github.com/pliniancore/documentation/wiki/EndemicClass)
 
