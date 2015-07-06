@@ -18,7 +18,9 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> VC. String with the type of interaction. A <b>controlled vocabulary</b> is recommended.
+> VC. String with the interaction type. 
+
+> A <b>controlled vocabulary</b> is recommended.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
