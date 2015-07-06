@@ -124,7 +124,7 @@ Most relevant description of the species.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Set of environmental conditions within which it is believed that the species can persist; that is where its environmental requirements can be satisfied.
+> Set of environmental conditions within which it is believed that the species can persist; i.e. where its environmental requirements can be satisfied.
 
 > <b>Class:</b> [EnvironmentalEnvelopeClass] (https://github.com/pliniancore/documentation/wiki/EnvironmentalEnvelopeClass)
 
