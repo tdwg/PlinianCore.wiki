@@ -38,7 +38,7 @@ List of areas structured and categorized the degree of safety.
 >><b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 >> <b>References:</b>:<br>
->>> - Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA. <br>
+- Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA. <br>
 - Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: <a href='http://dicciomed.eusal.es'>http://dicciomed.eusal.es</a>. Fecha de consulta 15/08/2012.<br>
 - Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.<br>
 - Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión Nacional para el Conocimiento y Uso de la Biodiversidad.<br>
