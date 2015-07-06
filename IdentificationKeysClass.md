@@ -11,7 +11,7 @@ E.g. The register of a genre will include the keys of the species shown in this 
 
 >Dichotomic or multientrance keys.
 
-> <b>e.g:</b> For plants: subspecies, variety forms
+> <b>e.g.</b> In plants: subspecies, varieties, forms
 
 ><b>Class:</b> [NormalString](hhttps://github.com/pliniancore/documentation/wiki/NormalString)
 
