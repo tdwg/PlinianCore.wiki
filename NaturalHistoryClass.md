@@ -34,7 +34,7 @@ Most relevant description of the species.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> All data related to the production of offspring.
+> All data related to the generation of offspring.
 
 > <b>Controlled Vocabulary recommended.</b>
 
