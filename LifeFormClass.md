@@ -15,7 +15,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > LifeForm in structured format.
 
-> In the <b>field Value</b> from DetailClass a <b>controlled vocabulary</b> is recommended.
+> In <b>DetailClass Value</b> field a <b>controlled vocabulary</b> is recommended.
 
 > <b>e.g.</b> Tree, shrubs, herbs (Raunkiær plant life-form system).
 
