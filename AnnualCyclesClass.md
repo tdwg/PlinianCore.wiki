@@ -9,7 +9,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # AnnualCycleAtomized #
+> # AnnualCyclesAtomized #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
@@ -23,7 +23,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the AnnualCyleAtomized element.
+> Ancillary information of the AnnualCylesAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
@@ -33,7 +33,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> # AnnualCycleUnstructured #
+> # AnnualCyclesUnstructured #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
@@ -45,7 +45,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the AnnualCycleUnstructured element.
+> Ancillary information of the AnnualCyclesUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
