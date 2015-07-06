@@ -13,7 +13,7 @@ Distribution of the species
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> General description of the sites where the species is found (ecosystem, forest, environment or microhabitat). (Placeholder).
+> General description of the sites where the species is found (ecosystem, environment or microhabitat). (Placeholder).
 
 > <b>Class:</b> [HabitatsClass](https://github.com/pliniancore/documentation/wiki/HabitatsClass)
 
