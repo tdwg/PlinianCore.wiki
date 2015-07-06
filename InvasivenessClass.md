@@ -37,7 +37,7 @@ Information about invasive exotic species that could threaten native species, th
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> Invasiveness information in block text format.
+> Invasiveness information in text block format.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -45,7 +45,7 @@ Information about invasive exotic species that could threaten native species, th
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of  InvasivenessUnstructured element.
+> Ancillary information of InvasivenessUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
