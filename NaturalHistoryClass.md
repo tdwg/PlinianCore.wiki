@@ -34,10 +34,9 @@ Most relevant description of the species.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
+> All data related to the production of offspring.
 
 > <b>Controlled Vocabulary recommended.</b>
-
-> All data related to the production of offspring.
 
 > <b>Class:</b> [ReproductionClass](https://github.com/pliniancore/documentation/wiki/ReproductionClass)
 
