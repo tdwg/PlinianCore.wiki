@@ -13,7 +13,9 @@ Life history of a living organism: he sequence of life stages that an organisms 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> LifeCycle in structured format. Controlled vocabulary is recommended.
+> LifeCycle in structured format. 
+
+> Controlled vocabulary is recommended.
 
 > <b>e.g:</b>
 
