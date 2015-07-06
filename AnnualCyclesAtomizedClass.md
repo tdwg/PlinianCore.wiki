@@ -7,7 +7,7 @@
 
 >![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> <b>Controlled vocabulary</b> is recommended.
+> A <b>controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
