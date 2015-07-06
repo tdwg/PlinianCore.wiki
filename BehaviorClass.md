@@ -13,7 +13,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Behavior in structured format.
+> Behavior element in structured format.
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
@@ -35,7 +35,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> Behavior in text block format.
+> Behavior element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
