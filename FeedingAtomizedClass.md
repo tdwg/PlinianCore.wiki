@@ -6,22 +6,22 @@ List of areas structured and categorized the degree of safety.
 
 
 
-# type #
+> # type #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-<b>Attribute.</b>
+> <b>Attribute.</b>
 
-Primary diet source. A <b>controlled vocabulary</b> is recommended.
+> Primary diet source. A <b>controlled vocabulary</b> is recommended.
 
-<b>e.g.</b> Autotrophs, Heterotrophs-Herbivores, Heterotrophs-Carnivores, Heterotrophs-Omnivores, Heterotrophs-Saprophagous, Heterotrophs-Detitivores...
+> <b>e.g.</b> Autotrophs, Heterotrophs-Herbivores, Heterotrophs-Carnivores, Heterotrophs-Omnivores, Heterotrophs-Saprophagous, Heterotrophs-Detitivores...
 
-<b>References</b>
-- Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA.<br>
-- Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: <a href='http://dicciomed.eusal.es'>http://dicciomed.eusal.es</a>. Fecha de consulta 15/08/2012.<br>
-- Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.<br>
-- Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión ¬¬Nacional para el Conocimiento y Uso de la Biodiversidad.<br>
-- Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.<br></li></ul>
+> <b>References</b>
+> - Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA.<br>
+> - Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: <a href='http://dicciomed.eusal.es'>http://dicciomed.eusal.es</a>. Fecha de consulta 15/08/2012.<br>
+> - Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.<br>
+> - Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión ¬¬Nacional para el Conocimiento y Uso de la Biodiversidad.<br>
+> - Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.<br></li></ul>
 
 > # Thropic #
 
