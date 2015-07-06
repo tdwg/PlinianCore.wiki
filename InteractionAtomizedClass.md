@@ -10,7 +10,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> The category of information pertaining to relationships between resources (instances of data records, such as Occurrences, Taxa, Locations, Events.
+> Information category concerning relations between resources (instances of data records, such as Occurrences, Taxa, Locations, Events...).
 
 > <b> Class:</b> [ResourceRelationShipClass](https://github.com/pliniancore/documentation/wiki/ResourceRelationShipClass)
 
