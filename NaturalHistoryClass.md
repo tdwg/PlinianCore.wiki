@@ -36,7 +36,7 @@ Most relevant description of the species.
 
 > All data related to the generation of offspring.
 
-> <b>Controlled Vocabulary recommended.</b>
+> <b>Controlled Vocabulary is recommended.</b>
 
 > <b>Class:</b> [ReproductionClass](https://github.com/pliniancore/documentation/wiki/ReproductionClass)
 
