@@ -15,7 +15,7 @@ Species geographical  distribution.
 
 > Name of the geographic entity.
 
-> <b>e.g:</b>
+> <b>e.g.</b>
 
 > #Catalogue#
 
