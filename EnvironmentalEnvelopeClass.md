@@ -16,11 +16,11 @@ Set of environmental conditions within which it is believed that the species can
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> The category of information pertaining to measurements, facts, characteristics, or assertions about a resource (instance of data record, such as Occurrence, Taxon, Location, Event).
+> Information category concerning measurements, facts, characteristics, or assertions about a resource (instances or records, such as Occurrence, Taxon, Location, Event).
 
 > A <b>controlled vocabulary</b> is recommended.
 
-> <b>e.g:</b> Environmental ranges in which organisms live (e.g. annual precipitation/average/450/mm)
+> <b>e.g.</b> Environmental ranges in which organisms live (e.g. annual precipitation/average/450/mm)
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
@@ -43,7 +43,7 @@ Set of environmental conditions within which it is believed that the species can
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Environmetal Envelope in block text format.
+> Environmetal Envelope in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -51,7 +51,7 @@ Set of environmental conditions within which it is believed that the species can
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element LifeFormUnstructured.
+> Ancillary information of the LifeFormUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
