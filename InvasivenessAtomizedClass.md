@@ -1,6 +1,8 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Information about introduce exotic species that could threaten ecosystem, habitats and species. Ref: www.cbd.int/doc/legal/cbd-es.pdf
+Information about invasive exotic species that could threaten native species, their habitats, and negatively impact human health, the economy (i.e. tourism, agriculture), and native ecosystems.
+
+Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p169.png)
 
