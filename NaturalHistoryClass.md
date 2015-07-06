@@ -15,7 +15,7 @@ Most relevant description of the species.
 
 > General appearance. Characteristic mode of growth or occurrence associated to the environment, particularly for plants. Comprising the size, shape, texture and orientation. 
 
-><b>Controlled vocabulary is recommended</b> (https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form).
+> Controlled vocabulary is recommended (https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form).
 
 > <b>e.g:</b>  tree, shrub, herb.
 
@@ -36,7 +36,7 @@ Most relevant description of the species.
 
 > All data related to the generation of offspring.
 
-> <b>Controlled Vocabulary is recommended.</b>
+> Controlled Vocabulary is recommended.
 
 > <b>Class:</b> [ReproductionClass](https://github.com/pliniancore/documentation/wiki/ReproductionClass)
 
