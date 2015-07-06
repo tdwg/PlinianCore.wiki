@@ -35,7 +35,7 @@ Species geographical  distribution.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> The name of the country or major administrative unit in which the Location occurs. Recommended best practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names.
+> The name of the country or major administrative unit in which the Location occurs. It is recommended to use a <b>controlled vocabulary</b> such as the Getty Thesaurus of Geographic Names.
 
 > <b>Quick Reference:</b> http://rs.tdwg.org/dwc/terms/country
 
