@@ -13,7 +13,7 @@ Different names for the taxon. This concept is a placeholder field.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Synonyms in structured format. Name for this taxon. This concept is a placeholder field.
+> Synonyms element in structured format. Name for this taxon. This concept is a placeholder field.
 
 > <b>Class:</b> [SynonymsAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/SynonymsAtomizedClass)
 
@@ -35,7 +35,7 @@ Different names for the taxon. This concept is a placeholder field.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Synonyms in text block format.
+> Synonyms element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -43,7 +43,7 @@ Different names for the taxon. This concept is a placeholder field.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element SynonymsUnstructured.
+> Ancillary information of the SynonymsUnstructured element .
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
