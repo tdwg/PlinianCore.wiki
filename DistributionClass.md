@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Information about the distribution of the species based on information from the collection sites of the studied specimens.
+Information about the distribution of the species based on the studied specimens collection sites data.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p144.png)
 
