@@ -15,7 +15,7 @@ Information related to supply food for the development and sustenance of the ind
 
 > Feeding in structured format.
 
-> > <b>Controlled vocabulary</b> is recommended.
+> A <b>controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [FeedingAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass)
 
@@ -37,7 +37,7 @@ Information related to supply food for the development and sustenance of the ind
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Feeding in block text format.
+> Feeding in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -45,7 +45,7 @@ Information related to supply food for the development and sustenance of the ind
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element FeedingUnstructured.
+> Ancillary information of the FeedingUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
