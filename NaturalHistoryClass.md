@@ -15,9 +15,9 @@ Most relevant description of the species.
 
 > General appearance. Characteristic mode of growth or occurrence associated to the environment, particularly for plants. Comprising the size, shape, texture and orientation. 
 
-> <b>Example:</b>  tree, shrub, herb.
-
 > <b>Controlled vocabulary recommended:</b> https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form
+
+> <b>Example:</b>  tree, shrub, herb.
 
 > <b>Class:</b>  [LifeFormClass](https://github.com/pliniancore/documentation/wiki/LifeFormClass)
 
