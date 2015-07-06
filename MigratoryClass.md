@@ -13,7 +13,8 @@ The regular, usually seasonal, movement of all or part of an animal population o
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Migratory in structured format. <b>Controlled vocabulary</b> is recommended.
+> Migratory in structured format. 
+> A <b>controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [MigratoryAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass)
 
