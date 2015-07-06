@@ -15,9 +15,9 @@ Life history of a living organism: he sequence of life stages that an organisms 
 
 > LifeCycle in structured format. 
 
-> <b>Controlled vocabulary</b> is recommended.
+> A <b>controlled vocabulary</b> is recommended.
 
-> <b>e.g:</b>
+> <b>e.g.</b>
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
