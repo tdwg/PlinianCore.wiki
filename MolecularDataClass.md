@@ -13,7 +13,7 @@ Information about the chemical structures and biological processes at the molecu
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> MolecularData in structured format.
+> MolecularData element in structured format.
 
 > <b>Class:</b> [MolecularDataAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/MolecularDataAtomizedClass)
 
@@ -35,7 +35,7 @@ Information about the chemical structures and biological processes at the molecu
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> MolecularData in text block format.
+> MolecularData element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
