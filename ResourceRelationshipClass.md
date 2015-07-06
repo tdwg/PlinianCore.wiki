@@ -11,7 +11,7 @@
 
 > The category of information pertaining to relationships between resources.
 
-> Resources can be thought of as identifiable records and may include, but need not be limited to Occurrences, Locations, Events, Identifications, or Taxon records.
+> Resources can be thought of as identifiable records and may include, but need not be limited to Occurrences, Locations, Events, Identifications, or Taxa.
 
 <BR />
 
