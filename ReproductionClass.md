@@ -18,9 +18,9 @@
 
 > Structured information
 
-> <b>Attribute:</b> e.g.Reproductive strategy.
+> <b>Attribute:</b> e.g. reproductive strategy.
 
-> A <b>controlled vocabulary</b>  is recommended to use by user in <b>Value</b> field of <b>DetailClass</b>.
+> In <b>DetailClass Value</b> field a <b>controlled vocabulary</b> is recommended.
 
 > <b>e.g.</b> For reproductive strategy: polycyclic, semelparous, iteroparous...
 
