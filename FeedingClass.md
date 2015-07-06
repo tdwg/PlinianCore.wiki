@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Information related to supply food for the development and sustenance of the individual and/or its offspring.
+Information related to food supply for the development and sustenance of the individual and/or its offspring.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p156.png)
 
