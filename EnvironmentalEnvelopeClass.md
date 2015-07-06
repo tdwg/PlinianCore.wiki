@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Set of environmental conditions within which it is believed that the species can persist; that is where its environmental requirements can be satisfied.”
+Set of environmental conditions within which it is believed that the species can persist; that is, where its environmental requirements can be satisfied.
 
 <b>Reference:</b> Walker, P.A. and Cocks, K.D. 1991. HABITAT. a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology and Biogeography  Letter 1. 108-118.
 
