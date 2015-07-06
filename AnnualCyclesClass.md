@@ -15,7 +15,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > AnnualCycles in structured format.
 
-> <b>Controlled vocabulary</b> is recommended
+> A<b> controlled vocabulary</b> is recommended
 
 > <b>Class:</b> [AnnualCyclesAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/AnnualCyclesAtomizedClass)
 
