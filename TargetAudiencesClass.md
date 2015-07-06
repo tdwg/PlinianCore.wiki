@@ -12,7 +12,7 @@ Users to which the information is addressed. The defined audiences are: Biodiver
 
 > Repetitive concept where the target audiences are written one by one.
 
-> The recommended controlled vocabulary list includes: Expert, Knowledgeable and General.
+> The recommended <b>controlled vocabulary</b> list includes: Expert, Knowledgeable and General.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
