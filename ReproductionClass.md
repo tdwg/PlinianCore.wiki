@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> All data related to the production of offspring.
+> All data related to the generation of offspring.
 
 
 ![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p235.png)
