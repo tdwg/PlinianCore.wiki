@@ -42,7 +42,7 @@ Ecological importance of the taxon. (Placeholder)
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> EcologicalSignificance in block text format.
+> EcologicalSignificance in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -50,7 +50,7 @@ Ecological importance of the taxon. (Placeholder)
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element EcologicalSignificanceUnstructured.
+> Ancillary information of the EcologicalSignificanceUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
