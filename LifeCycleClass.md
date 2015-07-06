@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-VC. Life history of a living organism: The course of developmental changes in an organism from fertilized zygote to maturity or stages through which an organism passes. 
+VC. Life history of a living organism: he sequence of life stages that an organisms undergoes from the fertilized zygote to reproduction ending with the generation of the offspring, or stages through which an organism passes. 
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p185.png)
 
