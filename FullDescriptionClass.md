@@ -13,7 +13,7 @@ Complete and detailed account of the taxonomic and systematic characters, i.e. t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> FullDescription in structured format. Structured diagnostic characters.
+> FullDescription element in structured format. Structured diagnostic characters.
 
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
@@ -36,7 +36,7 @@ Complete and detailed account of the taxonomic and systematic characters, i.e. t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> FullDescription in text block format.
+> FullDescription element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
