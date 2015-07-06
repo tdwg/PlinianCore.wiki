@@ -13,7 +13,7 @@ Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etym
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> MiscDetail in structured format.
+> MiscDetail element in structured format.
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
@@ -35,7 +35,7 @@ Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etym
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> MiscDetail in text block format.
+> MiscDetail element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
