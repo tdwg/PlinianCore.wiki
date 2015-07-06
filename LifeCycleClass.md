@@ -39,7 +39,7 @@ Life history of a living organism: he sequence of life stages that an organisms 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> LifeCycles in block text format.
+> LifeCycle in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
