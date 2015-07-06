@@ -71,7 +71,7 @@ Standard information for every known taxon.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the UnstructuredNomenclatureAndClassification element.
+> Ancillary information of the NomenclatureAndClassificationUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
