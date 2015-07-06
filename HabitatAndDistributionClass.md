@@ -44,7 +44,7 @@ Distribution of the species
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> HabitatAndDistribution element in block text format.
+> HabitatAndDistribution element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
 
