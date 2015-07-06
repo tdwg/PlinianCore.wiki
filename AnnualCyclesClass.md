@@ -13,9 +13,9 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> <b>Controlled vocabulary</b> is recommended
-
 > AnnualCycles in structured format.
+
+> <b>Controlled vocabulary</b> is recommended
 
 > <b>Class:</b> [AnnualCyclesAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/AnnualCyclesAtomizedClass)
 
