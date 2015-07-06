@@ -13,7 +13,7 @@ Ecological importance of the taxon. (Placeholder)
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> EcologicalSignificance in structured format.
+> EcologicalSignificance element in structured format.
 
 > In the <b>DetailClass Attribute</b> field a <b>controlled vocabulary</b> is recommended.
 
@@ -42,7 +42,7 @@ Ecological importance of the taxon. (Placeholder)
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> EcologicalSignificance in text block format.
+> EcologicalSignificance element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
