@@ -17,7 +17,7 @@ Different names for this taxon. This concept is a placeholder field.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Controlled vocabulary is recommended.
+> <b>Controlled vocabulary</b> is recommended.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
