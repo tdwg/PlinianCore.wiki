@@ -25,7 +25,7 @@ Most relevant description of the species.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
-> Life history of a living organism: The course of developmental changes in an organism from fertilized zygote to maturity or stages through which an organism passes.
+> Life history of a living organism: The sequence of life stages that an organisms undergoes from the fertilized zygote to reproduction ending with the generation of the offspring, or stages through which an organism passes.
 
 > <b>Class:</b>  [LifeCycleClass](https://github.com/pliniancore/documentation/wiki/LifeCycleClass)
 
