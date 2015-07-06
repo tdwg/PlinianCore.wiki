@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Most relevant description ofthe species.
+Most relevant description of the species.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p210.png)
 
