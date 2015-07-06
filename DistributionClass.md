@@ -50,7 +50,7 @@ Information about the distribution of the species based on the studied specimens
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Distribution in structured format.
+> Distribution element in structured format.
 
 > <b>Class:</b> [DistributionAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass)
 
@@ -72,7 +72,7 @@ Information about the distribution of the species based on the studied specimens
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Distribution in block text format.
+> Distribution element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -80,7 +80,7 @@ Information about the distribution of the species based on the studied specimens
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element DistributionUnstructured.
+> Ancillary information of the DistributionUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
