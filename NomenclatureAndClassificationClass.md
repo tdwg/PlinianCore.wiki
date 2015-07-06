@@ -32,7 +32,7 @@ Standard information for every known taxon.
 
 > A list of common names, in alphabetic order, optionally followed by language and region where it is used. If language or region is omitted, it is assumed to be unknown.
 
-> <b>e.g:</b> name1 (language, region), name2 (language, region). 
+> <b>e.g.</b> name1 (language, region), name2 (language, region). 
 
 > <b>Class:</b> [CommonNamesClass](https://github.com/pliniancore/documentation/wiki/CommonNamesClass)
 
@@ -51,7 +51,7 @@ Standard information for every known taxon.
 
 > Miscellaneus: notes attached to the taxon information. 
 
-> <b>e.g:</b> Pronunciation, etymology, ...
+> <b>e.g.</b> Pronunciation, etymology, ...
 
 > <b>Class:</b> [MiscDetailsClass](https://github.com/pliniancore/documentation/wiki/MiscDetailClass) <BR />
 
