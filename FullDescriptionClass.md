@@ -36,7 +36,7 @@ Complete and detailed account of the taxonomic and systematic characters, i.e. t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> FullDescription in block text format.
+> FullDescription in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -44,7 +44,7 @@ Complete and detailed account of the taxonomic and systematic characters, i.e. t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element FullDescriptionUnstructured.
+> Ancillary information of the FullDescriptionUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
