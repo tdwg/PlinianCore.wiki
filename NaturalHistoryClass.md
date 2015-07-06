@@ -13,9 +13,7 @@ Most relevant description of the species.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
-> General appearance. Characteristic mode of growth or occurrence associated to the environment, particularly for plants. Comprising the size, shape, texture and orientation. 
-
-> <b>Controlled vocabulary recommended:</b> https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form
+> General appearance. Characteristic mode of growth or occurrence associated to the environment, particularly for plants. Comprising the size, shape, texture and orientation. <b>Controlled vocabulary is recommended</b> (https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form).
 
 > <b>Example:</b>  tree, shrub, herb.
 
