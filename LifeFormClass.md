@@ -40,7 +40,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> LifeForm in block text format.
+> LifeForm in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -48,7 +48,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element LifeFormUnstructured.
+> Ancillary information of the LifeFormUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
