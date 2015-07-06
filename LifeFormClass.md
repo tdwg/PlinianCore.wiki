@@ -14,12 +14,13 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > LifeForm in structured format.
-> In the <b>field Value</b> from DetailClass is <b>recommended</b> to use a <b>controlled vocabulary</b>.
+> In the <b>field Value</b> from DetailClass it is <b>recommended</b> to use a <b>controlled vocabulary</b>.
 
 > <B>e.g:</B> Tree, shrubs, herbs (Raunkiær plant life-form system.
->> <b>Reference:</b> http://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form.
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
+
+> <b>Reference:</b> http://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form.
 
 > # AncillaryData #
 
