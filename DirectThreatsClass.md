@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-VCR. Direct threats are the proximate human activities or processes that have caused, are causing, or may cause the destruction, degradation, and/or impairment of biodiversity targets (e.g., unsustainable fishing or logging). Direct threats are synonymous with sources of stress and proximate pressures. Threats can be past (historical), ongoing, and/or likely to occur in the future.
+VCR. Direct threats are immediate human activities or processes that have caused, are causing, or may cause the destruction, degradation, and/or decline of biodiversity targets (e.g., unsustainable fishing or logging). Direct threats stand for stress sources and proximate pressures. Threats can be past (historical), ongoing, and/or likely to occur in the future.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p135.png)
 
