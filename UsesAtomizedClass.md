@@ -10,14 +10,15 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> Acc. TDWG Economic Botany. Is the source personal observation, or from else where? If the latter, reference citations sho uld be given. Where appropriate, voucher specimen details should be provided (collector, number, date, herbari um) and detai ls of the inform ant recorded (name, gender, approximate age, occupation, ethnic identi t y, locality
-and language spoken).
+> Acc. TDWG Economic Botany. Is the source personal observation, or from else where? If the latter, reference citations sho uld be given. Where appropriate, voucher specimen details should be provided (collector, number, date, herbari um) and detai ls of the inform ant recorded (name, gender, approximate age, occupation, ethnic identity, locality and spoken language).
+
+> <b>Reference:</b> [Acc. TDWG Economic Botany](http://www.kew.org/tdwguses/)
 
 >> # References #
 
 >> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
->> <b> Quick reference:</b> [tcs: ReferenceType](http://tdwg.napier.ac.uk/tcs_doc100/#complexType_ReferenceType_Link03E533C0) 
+>> <b>Quick reference:</b> [tcs: ReferenceType](http://tdwg.napier.ac.uk/tcs_doc100/#complexType_ReferenceType_Link03E533C0) 
 
 
 > # Use-Value #
