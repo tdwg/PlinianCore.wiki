@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-List of areas structured and categorized the degree of safety.
+List of areas structured and categorized by the degree of safety.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p147.png)
 
