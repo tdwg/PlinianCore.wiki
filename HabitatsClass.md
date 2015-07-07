@@ -15,7 +15,7 @@ General description of the sites where the species is found (ecosystem, forest, 
 
 > In <b>DetailClass Attribute</b> field a <b>controlled vocabulary</b> is recommended. 
 
-> <b>e.g.</b> IUCN Habitats Classification Scheme,EUNIS.
+> <b>e.g.</b> IUCN Habitats Classification Scheme, EUNIS.
 
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
