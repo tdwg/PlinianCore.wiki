@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Ways in which species are utilized by people. Including Folklore. Are also applied to Animals and Fungis
+Ways in which species are utilized by people, including Folklore. Also applied to Animals and Fungi.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p256.png)
 
