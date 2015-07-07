@@ -13,7 +13,7 @@ VCR. Direct threats are immediate human activities or processes that have caused
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> DirectThreats in structured format.
+> DirectThreats element in structured format.
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
@@ -35,7 +35,7 @@ VCR. Direct threats are immediate human activities or processes that have caused
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> DirectThreats in block text format.
+> DirectThreats element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -43,7 +43,7 @@ VCR. Direct threats are immediate human activities or processes that have caused
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element DirectThreatUnstructured.
+> Ancillary information of the DirectThreatUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
