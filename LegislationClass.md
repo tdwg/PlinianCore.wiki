@@ -13,7 +13,7 @@ National and/or regional law or group of laws.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Legislation in structured format.
+> Legislation element in structured format.
 
 > <b>Class:</b> [LegislationAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass)
 
@@ -35,7 +35,7 @@ National and/or regional law or group of laws.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Legislations in block text format.
+> Legislation element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -43,7 +43,7 @@ National and/or regional law or group of laws.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element LegislationUnstructured.
+> Ancillary information of the LegislationUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
