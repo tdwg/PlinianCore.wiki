@@ -59,7 +59,7 @@ National and/or regional law or group of laws.
 
 > A <b>controlled vocabulary is recommended.
 
-> <b>Class: [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # AppliesTo #
 
