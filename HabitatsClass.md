@@ -13,7 +13,7 @@ General description of the sites where the species is found (ecosystem, forest, 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> In <b>DetailClass Attribute</b> field a <b>controlled vocabulary</b> is recommended. 
+> In the <b>DetailClass Attribute</b> field a <b>controlled vocabulary</b> is recommended. 
 
 > <b>e.g.</b> IUCN Habitats Classification Scheme, EUNIS.
 
