@@ -64,7 +64,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
-> DemographyAndThreat in block text format.
+> DemographyAndThreat element in text block format.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
