@@ -26,7 +26,9 @@ List of areas structured and categorized by the degree of safety.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> The concept is applied to an area either multinational or local. <b>e.g.</b>:
+> The concept is applied to an area either multinational or local. 
+
+> <b>e.g.</b>:
 
 > - Vicuña (Vicugna vicugna Molina, 1782) endemic to the Andean region.
 
