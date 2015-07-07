@@ -13,7 +13,9 @@ Ways in which species are used by people, including Folklore
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Uses in structured format. <b>Controlled vocabulary</b> is recommended.
+> Uses element in structured format. 
+
+> A <b>controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [UsesAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/UsesAtomizedClass)
 
@@ -35,7 +37,7 @@ Ways in which species are used by people, including Folklore
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Uses in block text format.
+> Uses element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -43,7 +45,7 @@ Ways in which species are used by people, including Folklore
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element UsesUnstructured.
+> Ancillary information of the UsesUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
