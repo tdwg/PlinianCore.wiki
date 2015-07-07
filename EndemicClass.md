@@ -13,7 +13,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Endemic in structured format. List of areas structured and categorized the degree of safety.
+> Endemic element in structured format. List of areas structured and categorized by the degree of safety.
 
 > <b>Class:</b> [EndemicAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/EndemicAtomizedClass)
 
@@ -35,7 +35,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Endemic in block text format.
+> Endemic element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -43,7 +43,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element EndemicUnstructured.
+> Ancillary information of the EndemicUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
