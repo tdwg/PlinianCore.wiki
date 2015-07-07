@@ -13,7 +13,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.)
+> Information, mostly associated to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.).
 
 > <b>Class:</b> [TerritoryClass](https://github.com/pliniancore/documentation/wiki/TerritoryClass)
 
@@ -30,7 +30,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Information about the status of the taxon.
+> Information about the threat status of the taxon.
 
 ><B>Class:</B> [ThreatStatusClass](https://github.com/PlinianCore/Documentation/wiki/ThreatStatusClass)
 
@@ -39,7 +39,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Direct threats are the proximate human activities or processes that have caused, are causing, or may cause the destruction, degradation, and/or impairment of biodiversity targets (e.g., unsustainable fishing or logging). Direct threats are synonymous with sources of stress and proximate pressures. Threats can be past (historical), ongoing, and/or likely to occur in the future.
+> Direct threats are immediate human activities or processes that have caused, are causing, or may cause the destruction, degradation, and/or decline of biodiversity targets (e.g., unsustainable fishing or logging). Direct threats stand for stress sources and proximate pressures. Threats can be past (historical), ongoing, and/or likely to occur in the future.
 
 > A <b>controlled vocabulary</b>  is recommended.
 
