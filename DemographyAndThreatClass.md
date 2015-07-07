@@ -49,7 +49,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> A national proposed  law or group of laws. A regional proposed  law or group of laws.
+> National and/or regional law or group of laws.
 
 > <b>Class:</b> [LegislationClass](https://github.com/pliniancore/documentation/wiki/LegislationClass)
 
