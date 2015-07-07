@@ -11,7 +11,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
-> Information about the status of the taxon. In structured format.
+> ThreatStatus element in structured format.
 
 > <b>Class:</b> [ThreatStatusAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/ThreatStatusAtomizedClass)
 
@@ -19,7 +19,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element InteractionUnstructured.
+> Ancillary information of the ThreatStatusAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
@@ -32,7 +32,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> ThreatStatus in block text format.
+> ThreatStatus element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -40,7 +40,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element InteractionUnstructured.
+> Ancillary information of the ThreatStatusUnstructured element .
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
