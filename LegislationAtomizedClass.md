@@ -12,15 +12,17 @@ National and/or regional law or group of laws.
 
 > Word or phrase to designate the law or group of laws.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # ProtectionLegalStatus #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Description of the status. Controlled vocabulary is recommended
+> Description of the legal status. 
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> A <b>controlled vocabulary</b> is recommended
+
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
 > # LegislationRead #
@@ -29,31 +31,35 @@ National and/or regional law or group of laws.
 
 > The oficial document in which the user can read the legislation.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Status #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Controlled vocabulary is recommended. e.g: Consolidated, Repealed.
+> A <b>controlled vocabulary</b> is recommended. 
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>e.g.</b> Consolidated, Repealed.
+
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Type #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Controlled vocabulary is recommended. e.g: Included, not included.
+> A <b>controlled vocabulary</b> is recommended. 
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>e.g.</b> Included, not included.
+
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Norm #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Controlled vocabulary is recommended.
+> A <b>controlled vocabulary is recommended.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class: [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # AppliesTo #
 
@@ -61,7 +67,7 @@ National and/or regional law or group of laws.
 
 > Location where the legislation is used.
 
-> <b> Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
+> <b>Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
 
 
 > # AncillaryData #
