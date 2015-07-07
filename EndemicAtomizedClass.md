@@ -11,7 +11,9 @@ List of areas structured and categorized by the degree of safety.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> The concept is applied to one or several countries. <b>e.g.</b>
+> The concept is applied to one or several countries. 
+
+> <b>e.g.</b>
 
 > -	Giant panda (Ailuropoda melanoleuca (David, 1869) endemic to China.
 
