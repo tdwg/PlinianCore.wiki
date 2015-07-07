@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.).
+Information, mostly associated to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.).
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p249.png)
 
@@ -13,7 +13,7 @@ Information associated mostly to vertebrates, referring to the territorial exten
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Territory in structured format.
+> Territory element in structured format.
 
 > <b>Class:</b> [TerritoryAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/TerritoryAtomizedClass)
 
@@ -35,7 +35,7 @@ Information associated mostly to vertebrates, referring to the territorial exten
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> Territory in block text format.
+> Territory element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -43,7 +43,7 @@ Information associated mostly to vertebrates, referring to the territorial exten
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element TerritoryUnstructured.
+> Ancillary information of the TerritoryUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
