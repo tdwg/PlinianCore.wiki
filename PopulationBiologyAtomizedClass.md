@@ -9,9 +9,9 @@ Study of the variations in time and space, as well as in the size and density of
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Controlled vocabulary is recommended.
+> A <b>controlled vocabulary</b> is recommended.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 <br>
 
@@ -21,40 +21,44 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Total number of individuals of a population.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
 
 
 > # DensityData #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> Size of a population in relation to a definite unit of space.
+> Population size in relation to a defined space unit.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
 
 > # PatternDistribution #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
-> Controlled vocabulary is recommended. e.g: Clumped, Uniform and  Random. 
+> A <b>controlled vocabulary</b> is recommended. 
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
+> <b>e.g.</b> Clumped, Uniform and  Random. 
+
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
 
 > # Size #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> Estimation of the size, usually expressed as a range, of the populations of a species. (E.g. “total population size is estimated between 200,000 to 400,000 ducks in its distribution area”).
+> Size estimation, usually expressed as a range, of the populations of a species. 
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
+> <b>e.g.</b> “total population size is estimated between 200,000 to 400,000 ducks in its distribution area”).
+
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
  
 > # SexRatio #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> The relative number of males to females in a population.
+> Relative number of males to females in a population.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # Fecundity #
@@ -63,16 +67,16 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Potential ability of an organism to produce eggs or young; rate of production of young by a female.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # MortalityRate #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> The probability of dying; the ratio of number dying in a given time interval to the number alive at the beginning of the time interval.
+> Probability of dying; the ratio between the number of deaths in a given time interval to the number of subjects alive at the start of this interval.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # BirthRate #
@@ -81,7 +85,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Production of new individuals in a population.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 > # NumberIndividualsPerObservation #
 
@@ -89,7 +93,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > In case of having census data.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 > # AverageDensity #
 
@@ -97,16 +101,18 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Average of the densities obtained for a population.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # PopulationTrend #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> Controlled vocabulary is recommended. e.g: Stable, Increasing and Dreasing.
+> A <b>controlled vocabulary</b> is recommended. 
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>e.g:</b> Stable, Increasing and Dreasing.
+
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # Recruitment #
