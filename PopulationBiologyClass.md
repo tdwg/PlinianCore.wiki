@@ -13,7 +13,7 @@ Study of the variations in time and space of the size and density of populations
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> PopulationBiology in structured format. 
+> PopulationBiology element in structured format. 
 
 > A <b>controlled vocabulary</b> is recommended.
 
