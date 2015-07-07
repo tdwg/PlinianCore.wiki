@@ -22,7 +22,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Study of the variations in time and space as well as size and density of populations, and the factors that cause such variations.
+> Study of the variations in time and space of the size and density of populations, and the factors that cause such variations.
 
 > <b>Class:</b> [PopulationBiologyClass](https://github.com/pliniancore/documentation/wiki/PopulationBiologyClass)
 
