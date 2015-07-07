@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Study of the variations in time and space as well as size and density of populations, and the factors that cause such variations.
+Study of the variations in time and space of the size and density of populations, and the factors that cause such variations.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p233.png)
 
