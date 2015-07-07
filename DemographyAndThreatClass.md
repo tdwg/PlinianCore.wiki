@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Information concerning the demographic aspects of the species, as well as the conservation status.
+Information concerning the demographic aspects of the species, as well as their conservation status.
 
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p130.png)
