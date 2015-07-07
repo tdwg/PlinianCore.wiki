@@ -1,5 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
+Description of Taxon: Brief description, Full description, Identification keys and Ancillary Data.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p243.png)
 
