@@ -30,7 +30,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Information about the threat status of the taxon.
+> Information about the conservation status of the taxon.
 
 ><B>Class:</B> [ThreatStatusClass](https://github.com/PlinianCore/Documentation/wiki/ThreatStatusClass)
 
