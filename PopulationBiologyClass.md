@@ -13,7 +13,9 @@ Study of the variations in time and space as well as size and density of populat
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> PopulationBiology in structured format. <b>Controlled vocabulary</b> is recommended.
+> PopulationBiology in structured format. 
+
+> A <b>controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [PopulationBiologyAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass)
 
