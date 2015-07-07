@@ -13,6 +13,8 @@ Study of the variations in time and space, as well as in the size and density of
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
+<br>
+
 > # AbundanceData #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
