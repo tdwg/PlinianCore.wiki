@@ -48,7 +48,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Size estimation, usually expressed as a range, of the populations of a species. 
 
-> <b>e.g.</b> “total population size is estimated between 200,000 to 400,000 ducks in its distribution area”).
+> <b>e.g.</b> total population size is estimated between 200,000 to 400,000 ducks in its distribution area.
 
 > <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
  
