@@ -119,18 +119,18 @@ Study of the variations in time and space, as well as in the size and density of
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> Rate that estimates the annual growth rate of a population based on the births, rates, emigration and immigration.
+> Rate that estimates the annual growth rate of a population based on the births, deaths, emigration and immigration.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # PopulationGrowthRate #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> Rate that estimates the annual growth rate of a population based on the births, rates, emigration and immigration.
+> Rate that estimates the annual growth rate of a population based on the births, deaths, emigration and immigration.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # Emigration #
@@ -139,7 +139,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Movement of individuals outside a population, or from one area to another.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # Immigration #
@@ -148,7 +148,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Individuals entering a population.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # DescriptionLifeStages #
@@ -157,7 +157,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Sex/age categories or life stages of a species; can be size in the case of plants.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # ProportionIndividualsPerStageLife #
@@ -166,15 +166,15 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Percentage of individuals that belong to each life stage.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 > # CarryingCapacity #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> Maximum population density defined by resources in the absence of predator and parasites.
+> Maximum population density defined by resources in the absence of predators and parasites.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
 
 > # AncillaryData #
