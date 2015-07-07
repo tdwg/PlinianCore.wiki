@@ -19,7 +19,9 @@ Information, mostly associated to vertebrates, referring to the territorial exte
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Area within its 'extent of occurrence' (see EOO) which is occupied by a taxon, excluding cases of vagrancy. The measure reflects the fact that a taxon will not usually occur throughout the area of its extent of occurrence, which may contain unsuitable or unoccupied habitats. Reference: http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions
+> Area within its 'extent of occurrence' (see EOO) which is occupied by a taxon, excluding cases of vagrancy. The measure reflects the fact that a taxon will not usually occur throughout the area of its extent of occurrence, which may contain unsuitable or unoccupied habitats. 
+
+> <b>Reference:</b> http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions
 
 > <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
