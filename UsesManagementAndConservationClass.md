@@ -11,7 +11,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ways in which species are utilized by people. Including Folklore
+> Ways in which species are utilized by people, including Folklore.
 
 > <b>Class:</b> [UsesClass](https://github.com/pliniancore/documentation/wiki/UsesClass)
 
@@ -19,7 +19,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Management: actions directed at conserving or restoring species / Conservation: interventions undertaken designed to preserve species.
+> Management: actions aimed at conserving or recovering species / Conservation: undertaken interventions designed to preserve species.
 
 > <b>Class:</b> [ManagementAndConservationClass](https://github.com/pliniancore/documentation/wiki/ManagementAndConservationClass)
 
@@ -33,7 +33,7 @@
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
-> UsesManagementAndConservation in block text format.
+> UsesManagementAndConservation element in text block format.
 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
@@ -41,7 +41,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Ancillary information of the unstructured element UsesManagementAndConservation.
+> Ancillary information of the UsesManagementAndConservationUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
 
