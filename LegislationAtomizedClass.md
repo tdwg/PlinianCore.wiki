@@ -57,7 +57,7 @@ National and/or regional law or group of laws.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> A <b>controlled vocabulary is recommended.
+> A <b>controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
