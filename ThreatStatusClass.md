@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Information about the status of the taxon.
+> Information about the threat status of the taxon.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p255.png)
 
