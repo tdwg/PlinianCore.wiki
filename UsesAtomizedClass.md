@@ -16,9 +16,9 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 >> # References #
 
->> Used to refer the sources.
-
 >> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
+
+>> Used to refer the sources.
 
 >> <b>Quick reference:</b> [tcs: ReferenceType](http://tdwg.napier.ac.uk/tcs_doc100/#complexType_ReferenceType_Link03E533C0) 
 
