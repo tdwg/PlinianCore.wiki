@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-A national proposed law or group of laws. A regional proposed law or group of laws.
+National and/or regional law or group of laws.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p184.png)
 
