@@ -92,8 +92,7 @@ of special tools, timing etc.
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
 > Acc. TDWG Economic Botany. This is particulary relevant for medicines,
-poisons (e.g. insecticides), social drugs and some environmental purposes (e.g.
-fertilisers).
+poisons (e.g. insecticides), social drugs and some environmental purposes (e.g. fertilisers).
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -148,7 +147,7 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > Acc. TDWG Economic Botany. Details of properties which influence its value for a specified purpose.
 
-> <b>e.g.</b> Nutritional value for foods; occurrence of bioactive compounds for medicines / poisons; mechanical and physical properties of woods; nectar flow periods and flowering dates for honey plants; calorific values and burning qualities of fuels; sizes of plants environmentally used, etc.
+> <b>e.g.</b> Nutritional value for foods; occurrence of bioactive compounds for medicines / poisons; mechanical and physical properties of woods; nectar flow periods and flowering dates for honey plants; calorific values and burning qualities of fuels, etc.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
