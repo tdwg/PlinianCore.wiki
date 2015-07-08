@@ -79,7 +79,7 @@
 
 > A bibliographic reference for the resource. Sufficient bibliographic detail should be included to identify the resources as unambiguously as possible.
 
-> <b>Quick reference:</b> http://rs.tdwg.org/dwc/terms/index.htm#dcterms:bibliographicCitation
+> <b>Quick reference:</b> [dcterms:biliographicCitation] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:bibliographicCitation) 
 
 > # audience #
 
