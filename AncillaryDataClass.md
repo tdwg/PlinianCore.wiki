@@ -47,6 +47,8 @@
 
 > Date on which the resource was changed.
 
+> <b>Quick reference:</b> [dcterms:modified] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:modified) 
+
 
 > # dc:title #
 
