@@ -10,7 +10,7 @@
 
 > <b>Quick Reference:</b>
 
-> Recommended to use a globally unique identifier to unambiguously refer to the resource.
+> It is recommended to use a globally unique identifier to unambiguously refer to the resource.
 
 > <b>Class:</b>
 
