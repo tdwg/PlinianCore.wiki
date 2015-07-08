@@ -81,7 +81,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> A bibliographic reference for the resource. Sufficient bibliographic detail should be included to identify the resources as unambiguously as possible.
+> A bibliographic reference for the resource. Sufficient bibliographic details should be included to identify the resources as unambiguously as possible.
 
 > <b>Quick reference:</b> [dcterms:biliographicCitation] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:bibliographicCitation) 
 
