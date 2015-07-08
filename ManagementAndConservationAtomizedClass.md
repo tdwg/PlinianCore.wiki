@@ -5,11 +5,11 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p187.png)
 
 
-# type #
+# Type #
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-Controlled vocabulary is recommended. 
+> A <b>controlled vocabulary</b> is recommended. 
 
 <b>e.g.</b> Conservation, management, restoration, eradication...
 
@@ -34,13 +34,13 @@ Controlled vocabulary is recommended.
 
 >> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
->>> # type Attribute #
+>>> # TypeAttribute #
 
->>> Controlled vocabulary is recommended. 
+>>> A <b>controlled vocabulary</b> is recommended. 
 
 >>> <b>e.g.</b> IUCN Conservation Actions Classification Scheme
 
-> # HumanAndEnvironmentalrrelevance #
+> # HumanAndEnvironmentalrelevance #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
