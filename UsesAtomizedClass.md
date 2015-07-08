@@ -128,7 +128,7 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Botany. Real or potential existence of trade in live plants, plant parts or derivatives and, if so, the scale trade.
+> Acc. TDWG Economic Botany. Real or potential existence of trade in live plants, plant parts or derivatives and, if so, the trade scale.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -137,7 +137,7 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Botany. Is the plant highly valued for its use or are ot her species pref erred and , if so, which? Try to record factors influencing any preference, e.g. rarity, inaccessi bilit y, depleted source, or low quality, ineffecti veness, difficult harvesting or proc essing requi rements.
+> Acc. TDWG Economic Botany. Assessment of the plant for its use and possible preference to other species, pointing out, in this case, which species are they. It is usefull to record the factors influencing any preference, e.g. rarity, inaccessibility, low quality or depleted source, ineffectiveness or difficult harvesting or processing requirements.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -146,13 +146,11 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Botany. Provide details of properties which influence its value for a specified
-purp ose, e.g . nutritional value for foods; occurrence of bioactive compounds for
-med icines/poisons; mechanical and physical properties of woods; nectar flow periods
-and flowering dates for bee plants; calorific values and burning qualities of fuels; sizes
-of plants used environmentally etc.
+> Acc. TDWG Economic Botany. Details of properties which influence its value for a specified purpose.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>e.g.</b> Nutritional value for foods; occurrence of bioactive compounds for medicines / poisons; mechanical and physical properties of woods; nectar flow periods and flowering dates for honey plants; calorific values and burning qualities of fuels; sizes of plants environmentally used, etc.
+
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
 > # Potential #
