@@ -38,7 +38,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Date on which the resource was changed.
+> Date on which the resource was created.
 
 
 > # dcterms:modified #
