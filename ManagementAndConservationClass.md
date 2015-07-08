@@ -13,7 +13,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> ManagementAndConservation in structured format. <b>Controlled vocabulary</b> is recommended.
+> ManagementAndConservation element in structured format. <b>Controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [ManagementAndConservationAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationAtomizedClass)
 
@@ -35,7 +35,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
 
-> ManagementAndConservations in block text format.
+> ManagementAndConservation element in text block format.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -43,7 +43,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information of the element ManagementAndConservationUnstructured.
+> Ancillary information of the ManagementAndConservationUnstructured element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
