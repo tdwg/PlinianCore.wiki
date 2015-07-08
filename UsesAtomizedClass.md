@@ -51,7 +51,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Botany. the one who recognizes the value and/or use of the plant. 
+> Acc. TDWG Economic Botany. The one who recognizes the value and/or use of the plant. 
 
 > <b>e.g.</b> State ethnic group (tribe/caste /sect, etc.) with a language/dialect, in a locality/area.
 
@@ -72,7 +72,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Botany. The name of the ta xon mus t be distinguished from the name of plant parts, the names of any processing stages, and the final product. Names used in trade should be identified. It should also be mentioned if any vernacular name refe rs t o more t han one ta xon. The use of some names may be restricted to a time of year or occasion, or have sacred connotations. The language and dialect to whi ch the names belong should be stated along wi t h details of ethnic group . Care should be t aken with transl iteration int o the Roman alphabet; if a standard system exists, use it and note which one it is.
+> Acc. TDWG Economic Botany. The name of the taxon must be distinguished from the name of theplant parts, the names of any processing stages, and the final product name. Names used in trade should be identified. It should also be mentioned if any vernacular name refers to more than one taxon. The use of some names may be restricted to a time of year or occasion, or have sacred connotations. The language or dialect to which the names belong should be stated along with details of the ethnic group. Care should be taken with transliteration into the Roman alphabet; if a standard system exists, use it and note which one it is.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -81,20 +81,19 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
-> TAcc. TDWG Economic Botany. (where relevant). Are wild /protected /cultivated plants used? Give
-details of cultivation, harvesting , yie lds, processing and storage methods and take note
-of specia l t ools, t iming etc.
+> TAcc. TDWG Economic Botany. (where relevant). Give details of protection, cultivation, harvesting, yields, processing and storage methods used and take note
+of special tools, timing etc.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
 > # MeansOfApplication-Administration #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
-> Acc. TDWG Economic Botany. This is of particular relevance to medicines,
-poisons (e.g. insecticides), so cial products and some environmental purposes (e.g.
-f ert ilisers).
+> Acc. TDWG Economic Botany. This is particulary relevant for medicines,
+poisons (e.g. insecticides), social drugs and some environmental purposes (e.g.
+fertilisers).
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
