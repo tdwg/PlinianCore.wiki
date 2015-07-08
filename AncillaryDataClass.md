@@ -72,6 +72,8 @@
 
 > A person or organization owning or managing rights over the resource.
 
+> <b>Quick reference:</b> [dcterms:biliographicCitation] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:rightsHolder) 
+
 
 > # dcterms:bibliographicCitation #
 
