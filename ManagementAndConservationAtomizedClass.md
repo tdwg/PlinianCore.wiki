@@ -9,7 +9,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> A <b>controlled vocabulary</b> is recommended. 
+A <b>controlled vocabulary</b> is recommended. 
 
 <b>e.g.</b> Conservation, management, restoration, eradication...
 
