@@ -25,7 +25,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Describes the file format of the resource. Recommended for use with media resources, but not needed for text descriptions.
+> Describes the file format of the resource. Recommended for use in media resources, but not needed for text descriptions.
 
 
 > # agent #
@@ -52,7 +52,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> A name given to the resource. Recommended for use with all text descriptions as well as sound and video media. Detailed captions for media should be included in the description element below.
+> A name given to the resource. Recommended for use in all text descriptions as well as sound and video media. Detailed captions for media should be included in the description element below.
 
 > # license #
 
@@ -125,7 +125,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Natural language description of the locality where the resource was collected or created. Not recommended for use with text descriptions.
+> Natural language description of the locality where the resource was collected or created. Not recommended for use int text descriptions.
 
 
 > # geo:Point #
