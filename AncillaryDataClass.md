@@ -118,34 +118,34 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-A URL reference directly to a thumbnail image associated with the media resource.
+> An URL reference directly to a thumbnail image associated with the media resource.
 
 
-# location #
+> # location #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-Natural language description of the locality where the resource was collected or created. Not recommended for use with text descriptions.
-
-
-# geo:Point #
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-Location of the entity in decimal WGS84 latitude and longitude (and optional altitude) as defined by the W3C Basic Geo Vocabulary. See http://www.w3.org/2003/01/geo/ for more information on this standard.
-
-# reference #
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
-
-A related resource that is referenced, cited, or otherwise pointed to by the described resource. Recommended to use well-formed bibliographic citations. Strongly recommended to include identifiers which unambiguously refer to the specified resource when available.
+> Natural language description of the locality where the resource was collected or created. Not recommended for use with text descriptions.
 
 
-# additionalInformation #
+> # geo:Point #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-Anything can be put in here. Use only when necessary as information in this element may be ignored by consumers
+> Location of the entity in decimal WGS84 latitude and longitude (and optional altitude) as defined by the W3C Basic Geo Vocabulary. See http://www.w3.org/2003/01/geo/ for more information on this standard.
+
+> # reference #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+
+> A related resource that is referenced, cited, or otherwise pointed to by the described resource. Recommended to use well-formed bibliographic citations. Strongly recommended to include identifiers which unambiguously refer to the specified resource when available.
+
+
+> # additionalInformation #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
+> Anything can be put in here. Use only when necessary as information in this element may be ignored by consumers
 
 <h3><b>Legend:</b></h3>
 
