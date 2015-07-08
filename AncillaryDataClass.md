@@ -4,119 +4,119 @@
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p2.png)
 
-# dc:identifier #
+> # dc:identifier #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-<b>Quick Reference:</b>
+> <b>Quick Reference:</b>
 
-Recommended to use a globally unique identifier to unambiguously refer to the resource.
+> Recommended to use a globally unique identifier to unambiguously refer to the resource.
 
-<b>Class:</b>
+> <b>Class:</b>
 
-# Data Type #
+> # DataType #
 
-<img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
-Required. Describes the nature of the resource using the DCMI Type vocabulary.
-
-
-# mime Type #
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-Describes the file format of the resource. Recommended for use with media resources, but not needed for text descriptions.
+> Required. Describes the nature of the resource using the DCMI Type vocabulary.
 
 
-# agent #
+> # MimeType #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-Examples of an agent include a person, organization, and software agent which has contributed to the creation of the resource. Strongly recommended to include the role the agent played in the creation of the resource.
-
-# dcterms:created #
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-Examples of an agent include a person, organization, and software agent which has contributed to the creation of the resource. Strongly recommended to include the role the agent played in the creation of the resource.
+> Describes the file format of the resource. Recommended for use with media resources, but not needed for text descriptions.
 
 
-# dcterms:modified #
+> # agent #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-Date on which the resource was changed.
+> Examples of an agent include a person, organization, and software agent which has contributed to the creation of the resource. Strongly recommended to include the role the agent played in the creation of the resource.
 
+> # dcterms:created #
 
-# dc:title #
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-A name given to the resource. Recommended for use with all text descriptions as well as sound and video media. Detailed captions for media should be included in the description element below.
-
-# license #
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-License under which the resource is provided. To the greatest extent possible, the Encyclopedia of Life promotes an open-source, open-access approach.
-
-# dc:rights #
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-Statement of rights associated with the resource. Creative Commons licenses require the resource to be attributed "in the manner specified by the author or licensor", and this is where that should be specified.
-
-# dcterms:rightsHolder #
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-A person or organization owning or managing rights over the resource.
+> Examples of an agent include a person, organization, and software agent which has contributed to the creation of the resource. Strongly recommended to include the role the agent played in the creation of the resource.
 
 
-# dcterms:bibliographicCitation #
+> # dcterms:modified #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-A bibliographic reference for the resource. Sufficient bibliographic detail should be included to identify the resources as unambiguously as possible.
-
-
-# audience #
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
-
-A class of entity for whom the resource is intended or useful.
+> Date on which the resource was changed.
 
 
-# dc:source #
+> # dc:title #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-The URL of a web page which describes the resource.
+> A name given to the resource. Recommended for use with all text descriptions as well as sound and video media. Detailed captions for media should be included in the description element below.
 
+> # license #
 
-# subject #
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+> License under which the resource is provided. To the greatest extent possible, the Encyclopedia of Life promotes an open-source, open-access approach.
 
-The topic of the resource.
+> # dc:rights #
 
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-# dc:description #
+> Statement of rights associated with the resource. Creative Commons licenses require the resource to be attributed "in the manner specified by the author or licensor", and this is where that should be specified.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> # dcterms:rightsHolder #
 
-An account of the resource. For text descriptions, the entire account should be located here. For media resources, captions should be included here. Recommended to remove all embedded HTML tags and include only plain text.
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-# mediaURL #
-
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
-
-A URL reference directly to the media resource.
+> A person or organization owning or managing rights over the resource.
 
 
-# thumbnailURL #
+> # dcterms:bibliographicCitation #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
+> A bibliographic reference for the resource. Sufficient bibliographic detail should be included to identify the resources as unambiguously as possible.
+
+
+> # audience #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+
+> A class of entity for whom the resource is intended or useful.
+
+
+> # dc:source #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
+> The URL of a web page which describes the resource.
+
+
+> # subject #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+
+> The topic of the resource.
+
+
+> # dc:description #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
+> An account of the resource. For text descriptions, the entire account should be located here. For media resources, captions should be included here. Recommended to remove all embedded HTML tags and include only plain text.
+
+> # mediaURL #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+
+> A URL reference directly to the media resource.
+
+
+> # thumbnailURL #
+
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
 A URL reference directly to a thumbnail image associated with the media resource.
 
