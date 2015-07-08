@@ -19,9 +19,9 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > <b>e.g.</b> Tree, shrubs, herbs (Raunkiær plant life-form system).
 
-> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
-
 > <b>Reference:</b> http://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form.
+
+> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
 > # AncillaryData #
 
