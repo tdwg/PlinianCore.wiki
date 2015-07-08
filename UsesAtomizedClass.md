@@ -27,18 +27,25 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Botany. What is t he plant used for, or what negative values does it have (e.g . as a
-weed affecting f ood product ion, or as an accid ent al poison)?
+> What is the plant used for, or what negative values does it have 
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>e.g.</b> weeds affecting food production, poisons, environmental uses,...
+
+> <b>Reference:</b> [Acc. TDWG Economic Botany](http://www.kew.org/tdwguses/rptLevel1_2States.htm)
+
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # PartUsed #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
-> Acc. TDWG Economic Botany. Whi ch plant parts are used, or have any negative va lues ? 
+>  Specific plant parts used
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+>  <b>e.g.</b> Entire plant, galls, seeds, bark,...
+
+> <b>Reference:</b> [Acc. TDWG Economic Botany](http://www.kew.org/tdwguses/rptLevel1_2States.htm)
+
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Users #
 
