@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Management: actions directed at conserving or restoring species / Conservation: interventions undertaken designed to preserve species 
+Management: actions aimed at conserving or recovering species / Conservation: undertaken interventions designed to preserve species.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p187.png)
 
