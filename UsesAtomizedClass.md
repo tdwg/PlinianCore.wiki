@@ -95,40 +95,40 @@ of special tools, timing etc.
 poisons (e.g. insecticides), social drugs and some environmental purposes (e.g.
 fertilisers).
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # SeasonOfAvailability-Use #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Acc. TDWG Economic Botany. Note these and , if relevant, time of day.
+> Acc. TDWG Economic Botany. The season in which the plant is available/is used and, if relevant, the time of day.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # Conservation-ExplotationData #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
-> Acc. TDWG Economic Botany. Record frequency of plants, details of rege neration, sustainabi lity or
-over-exploitation and note any locally imposed bans on felling or harvesting.
+> Acc. TDWG Economic Botany. Frequency record of plants, details of regeneration, sustainability or
+over-exploitation and any locally imposed bans on felling or harvesting.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
 > # UseTypeAtomized #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Is it a traditional, modern indust rial or just a possible use?
+> Acc. TDWG Economic Botany. Type of use: traditional, modern, industrial or just a possible use
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
 > # Economics #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Botany. Is t here trade in the live plants, plant parts, or derived products , and , if so , on what scale?
+> Acc. TDWG Economic Botany. Real or potential existence of trade in live plants, plant parts or derivatives and, if so, the scale trade.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
