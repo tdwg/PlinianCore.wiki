@@ -51,17 +51,21 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Botany. Who recognises the value of t he pla nt? State ethnic group (tribe/caste /sect etc. with language/dialect, locality/a rea ).
+> Acc. TDWG Economic Botany. the one who recognizes the value and/or use of the plant. 
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>e.g.</b> State ethnic group (tribe/caste /sect, etc.) with a language/dialect, in a locality/area.
+
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
  
 > # Organisms #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
-> Acc. TDWG Economic Botany. Which organisms use t he plant/plant parts (e.g . for forage , medicines) or are affect ed by the plant (e.g. by poisons)?
+> Acc. TDWG Economic Botany. Organisms which use the plant/plant parts (e.g . for forage , medicines) or are affected by the plant (e.g. by poisons)
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>e.g.</b> Birds, mammals, bacteria,...
+
+> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 
 > # VernacularNameUseAnnotations #
