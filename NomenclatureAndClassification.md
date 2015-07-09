@@ -3,7 +3,7 @@
 
 Standard information for every known taxon: Taxon Record Name, Synomyms, Common Names, Hierarchy, Misc. Details and Ancillary Data.
 
-> **Class:** [NomenclatureAndClassificationClass] (https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass)
+**Class:** [NomenclatureAndClassificationClass] (https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass)
 
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p84.png)
