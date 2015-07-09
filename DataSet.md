@@ -27,6 +27,7 @@ Root element from which all other elements will branch.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) 
 
+> Ancillary information of the TaxonRecord element.
 
 > <b>Class:</b>  [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
