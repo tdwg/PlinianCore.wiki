@@ -75,7 +75,7 @@ Each element is of a kind of data or Class.
     * [TaxonomicDescription Class](TaxonomicDescriptionClass)
       * [BriefDescription](https://github.com/PlinianCore/Documentation/wiki/TaxonomicalDescriptionClass#brief-description)
       * [FullDescription Class](FullDescriptionClass)
-      * [Identification Keys](https://github.com/PlinianCore/Documentation/wiki/TaxonomicalDescriptionClass#identification-keys)
+      * [IdentificationKeys Class](IdentificationKeysClass)
     * [NaturalHistory Class](NaturalHistoryClass)
       * [LifeForm Class](LifeFormClass)
          * [Detail Class](DetailClass)
