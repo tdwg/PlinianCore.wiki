@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-> Information about the status of the taxon. In atomized format.
+> Information about the status of the taxon in atomized format.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p251.png)
 
@@ -9,7 +9,9 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
-> Description of the threat status. A <b>controlled vocabulary</b> is recommended.
+> Description of the conservation status. 
+
+> A <b>controlled vocabulary</b> is recommended.
 
 > <b>e.g.</b> IUCN Red List Categories.
 
