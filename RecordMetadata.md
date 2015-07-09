@@ -2,7 +2,7 @@
 
 This element includes the information about the Version, Revision,the language and target audiences of the Taxon Record.
 
-<b>Class:</b> [RecordMetadataClass](https://github.com/PlinianCore/Documentation/wiki/RecordMetadataClass)
+> <b>Class:</b> [RecordMetadataClass](https://github.com/PlinianCore/Documentation/wiki/RecordMetadataClass)
 
 ![] (https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p88.png)
 
