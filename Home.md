@@ -72,7 +72,7 @@ Each element is of a kind of data or Class.
       * [Hierarchy Class](HierarchyClass)
       * [MiscDetails Class](MiscDetailClass)
         * [Detail Class](DetailClass)
-    * [TaxonomicalDescription Class](TaxonomicalDescriptionClass)
+    * [TaxonomicDescription Class](TaxonomicDescriptionClass)
       * [BriefDescription](https://github.com/PlinianCore/Documentation/wiki/TaxonomicalDescriptionClass#brief-description)
       * [FullDescription Class](FullDescriptionClass)
       * [Identification Keys](https://github.com/PlinianCore/Documentation/wiki/TaxonomicalDescriptionClass#identification-keys)
