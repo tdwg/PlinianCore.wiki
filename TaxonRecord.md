@@ -1,6 +1,6 @@
 <h2><b>Schema and Legend:</b></h2>
 
-
+<img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
 
 ![http://img825.imageshack.us/img825/7923/rssx.jpg](http://img825.imageshack.us/img825/7923/rssx.jpg)
 
@@ -17,4 +17,4 @@
 
 <h2><b>Taxon Record:</b></h2>
 
-<img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' /> <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' /> <img src='http://img198.imageshack.us/img198/6134/unoinfinito.jpg' width='26' height='24' />
+
