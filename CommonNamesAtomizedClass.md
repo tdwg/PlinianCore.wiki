@@ -23,7 +23,7 @@
 
 > <b>Reference Guide:</b> http://links.gbif.org/gbif_metadata_profile_guide_en_v1.
 
-> <b>e.g:</b> spa, eng,...
+> <b>e.g.</b> spa, eng,...
 
 > # Used In #
 
