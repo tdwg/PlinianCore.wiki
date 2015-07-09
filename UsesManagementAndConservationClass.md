@@ -2,6 +2,7 @@
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p275.png)
 
+Uses: Ways in which species are utilized by people, including Folklore/ Management: actions aimed at conserving or recovering species / Conservation: undertaken interventions designed to preserve species.
 
 ##Atomized branch##
 
