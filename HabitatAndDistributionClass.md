@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Distribution of the species
+Habitat and distribution of the species.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p158.png)
 
