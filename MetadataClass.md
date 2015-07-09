@@ -44,7 +44,7 @@ Information about the collections of records.
 
 > The dataset element is a wrapper for all other elements relating to a single dataset.
 
-> <b>Class:</b> [DatasetType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./././eml-dataset.html#DatasetType) EML.
+> <b>Class:</b> [eml:DatasetType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./././eml-dataset.html#DatasetType).
 
 
 > # resourceLogoUrl #
