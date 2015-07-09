@@ -19,7 +19,9 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile, Reference Guide http://links.gbif.org/gbif_metadata_profile_guide_en_v1.
+> Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile.
+
+> <b>Reference Guide:</b> http://links.gbif.org/gbif_metadata_profile_guide_en_v1.
 
 > <b>e.g:</b> spa, eng,...
 
@@ -43,7 +45,7 @@
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Ancillary information for each CommonNamesAtomized.
+> Ancillary information for each CommonNamesAtomized element.
 
 > <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
 
