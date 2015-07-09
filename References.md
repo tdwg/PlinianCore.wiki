@@ -2,7 +2,7 @@
 
 It represents the references that an element could have, in different formats.
 
-><b>Class Reference:</b> [eol:referenceType] (http://eol.org/info/148).
+><b>Quick reference:</b> [eol:referenceType] (http://eol.org/info/148).
 
 > **Class:** [ReferencesClass](https://github.com/Pliniancore/documentation/wiki/associatedPartyClass)
 
