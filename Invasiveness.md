@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-Information about invasive exotic species that could threaten ecosystem, habitats and species
+Information about invasive exotic species that could threaten ecosystems, habitats and species.
 
 > **Class:**  [InvasivenessClass] (https://github.com/PlinianCore/Documentation/wiki/InvasivenessClass)
 
