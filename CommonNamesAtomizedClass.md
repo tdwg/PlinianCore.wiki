@@ -10,7 +10,7 @@
 
 > The name of the common name.
 
-> e.g: Polar Bear
+> <b>e.g.</b> Polar Bear
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
