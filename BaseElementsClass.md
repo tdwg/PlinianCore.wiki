@@ -20,9 +20,9 @@ Basic information to identify the record.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> <b>Quick Reference:</b> http://rs.tdwg.org/dwc/terms/taxonConceptID
-
 > An identifier for the taxonomic concept to which the record refers - not for the nomenclatural details of a taxon.
+
+> <b>Quick Reference:</b> http://rs.tdwg.org/dwc/terms/taxonConceptID
 
 > <b>Class:</b> http://rs.tdwg.org/dwc/terms/Taxon
 
