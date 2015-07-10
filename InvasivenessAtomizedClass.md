@@ -36,7 +36,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > By which means a species occupies a new territoriy
 
-> e.g.: fishing boats; dirty boots, cars (Aedes albopictus)
+> <b>e.g.</b> fishing boats; dirty boots, cars (Aedes albopictus)
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
