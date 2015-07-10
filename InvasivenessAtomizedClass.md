@@ -20,7 +20,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > An indication of the actual impact as a free text string.
 
-> e.g.
+> <b>e.g.</b>
 * destroys riparian vegetation
 * destroys irrigation systems
 *  displaces Arvicola sapidus
