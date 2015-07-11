@@ -25,7 +25,7 @@
 
 > <b>e.g.</b> spa, eng,...
 
-> # Used In #
+> # UsedIn #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
@@ -33,7 +33,7 @@
 
 > <b>Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
 
-> # Used By #
+> # UsedBy #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
