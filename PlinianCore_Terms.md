@@ -42,9 +42,6 @@
   > (<a href=“#MolecularData”>MolecularData</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#MolecularDataUnstructured”>MolecularDataUnstructured</a><br>
   > (<a href="#Migratory">Migratory</a>) > <a href="#Casues">Causes</a> | <a href="#patterns">Patterns</a> | <a href="#Routes">Routes</a> <a href="#Season">Season</a> | <a href="#MigratoryUnstructured">MigratoryUnstructured</a><br>
   > (<a href=“#EcologicalSignificance”>EcologicalSignificance</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#EcologicalSignificanceUnstructured”> EcologicalSignificanceUnstructured</a><br>
-  > (<a href=“#MiscDetails”>MiscDetails</a>)<br>
-  > (<a href=“#EnviromentalEnvelope”>EnviromentalEnvelope</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#EnviromentalEnvelopeUnstructured”> EnviromentalEnvelopeUnstructured</a><br>
-  > <a href="#NaturalHistoryUnstructured">NaturalHistoryUnstructured</a><br>
 
 
   <h3><a href="#Invasiveness">Invasiveness</a></h3>
