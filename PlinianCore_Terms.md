@@ -31,13 +31,21 @@
 
 
   <h3><a href="#NaturalHistory">Natural History</a></h3>
-  > (<a href="#MeassurementOrFact">MeassurementOrFact</a>) > <a href="#LifeForm">LifeForm</a> | <a href="#LifeCycle">LifeCycle</a> | <a href="#Reproduction">Reproduction</a> | <a href="#Behavior">Behavior</a> | <a href="#MolecularData">MolecularData</a> | <a href="#EcologicalSignificance">EcologicalSignificance</a> | <a href="#MiscDetail">MiscDetails</a> | <a href="#EnviromentalEnvelope">EnviromentalEnvelope</a>  <br>
+  > (<a href="#MeassurementOrFact">MeassurementOrFact</a>) > <a href="#LifeForm">LifeForm</a> | <a href="#LifeCycle">LifeCycle</a> | <a href="#Reproduction">Reproduction</a> | <a href="#Behavior">Behavior</a> | <a href="#MolecularData">MolecularData</a> | <a href="#EcologicalSignificance">EcologicalSignificance</a> | <a href="#MiscDetails”>MiscDetails</a> | <a href="#EnviromentalEnvelope">EnviromentalEnvelope</a>  <br>
+  > (<a href=“#LifeForm”>LifeForm</a> > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#LifeFormUnstructured”>LifeFormUnstructured</a>
+  > (<a href=“#LifeCycle”>LifeCycle</a> > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#LifeCycle Unstructured”>LifeCycleUnstructured</a>
+  > (<a href=“#Reproduction”>Reproduction</a> > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#ReproductionUnstructured”>ReproductionUnstructured</a>
   > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCycleUnstructured">AnnualcycleUnstructured</a> <br>
   > (<a href="#Feeding">Feeding</a>) > <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
   > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Type">Type</a> | <a href="#structuredDispersed">structuredDispersed</a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
+  > (<a href=“#Behavior”>Behavior</a> > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#BehaviorUnstructured”>BehaviorUnstructured</a>  
   > (<a href="#Interactions">Interactions</a>) > <a href="#InteractionSpecies">InteractionSpecies</a> | <a href="#InteractionSpeciesType">InteractionSpeciesType</a> | <a href="#InteractionUnstructured">InteractionUnstructured</a><br>
+  > (<a href=“#MolecularData”> MolecularData </a> > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#MolecularDataUnstructured”>MolecularDataUnstructured</a>
   > (<a href="#Migratory">Migratory</a>) > <a href="#Casues">Causes</a> | <a href="#patterns">Patterns</a> | <a href="#Routes">Routes</a> <a href="#Season">Season</a> | <a href="#MigratoryUnstructured">MigratoryUnstructured</a><br>
-  > <a href="#NaturalHistoryUnstructured">NaturalHistoryUnstructured</a>
+  > (<a href=“#EcologicalSignificance”>EcologicalSignificance</a> > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#EcologicalSignificanceUnstructured”> EcologicalSignificanceUnstructured</a><br>
+  > (<a href=“#MiscDetails”>MiscDetails</a><br>
+  > (<a href=“#EnviromentalEnvelope”>EnviromentalEnvelope</a> > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#EnviromentalEnvelopeUnstructured”> EnviromentalEnvelopeUnstructured</a><br>
+  > <a href="#NaturalHistoryUnstructured">NaturalHistoryUnstructured</a><br>
 
 
   <h3><a href="#Invasiveness">Invasiveness</a></h3>
