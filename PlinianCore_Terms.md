@@ -37,9 +37,9 @@
   > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCycleUnstructured">AnnualcycleUnstructured</a> <br>
   > (<a href="#Feeding">Feeding</a>) > <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
   > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Type">Type</a> | <a href="#structuredDispersed">structuredDispersed</a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
-  > (<a href=“#Behavior”>Behavior</a>) > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#BehaviorUnstructured”>BehaviorUnstructured</a>  
+  > (<a href=“#Behavior”>Behavior</a>) > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#BehaviorUnstructured”>BehaviorUnstructured</a> <br> 
   > (<a href="#Interactions">Interactions</a>) > <a href="#InteractionSpecies">InteractionSpecies</a> | <a href="#InteractionSpeciesType">InteractionSpeciesType</a> | <a href="#InteractionUnstructured">InteractionUnstructured</a><br>
-  > (<a href=“#MolecularData”> MolecularData </a>) > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#MolecularDataUnstructured”>MolecularDataUnstructured</a>
+  > (<a href=“#MolecularData”> MolecularData </a>) > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#MolecularDataUnstructured”>MolecularDataUnstructured</a><br>
   > (<a href="#Migratory">Migratory</a>) > <a href="#Casues">Causes</a> | <a href="#patterns">Patterns</a> | <a href="#Routes">Routes</a> <a href="#Season">Season</a> | <a href="#MigratoryUnstructured">MigratoryUnstructured</a><br>
   > (<a href=“#EcologicalSignificance”>EcologicalSignificance</a>) > <a href="#MeassurementOrFact ">MeassurementOrFact </a> | <a href="#EcologicalSignificanceUnstructured”> EcologicalSignificanceUnstructured</a><br>
   > (<a href=“#MiscDetails”>MiscDetails</a>)<br>
