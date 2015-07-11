@@ -1,5 +1,7 @@
 # Term index #
 
+  > (<a href=“#MiscDetails”>MiscDetails</a>)<br>
+
 >This quick guide provides a list of all current elements of the Plinian Core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core elements that are classes (elements that have other elements to describe them). The elements that describe a given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index.
 
   <h3><a href="#Metadata">Metadata</a></h3>
