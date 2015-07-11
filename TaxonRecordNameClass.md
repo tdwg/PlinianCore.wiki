@@ -4,7 +4,7 @@ Complete information about the name of the taxon.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p245.png)
 
-<h2>Scientific Name</h2>
+<h2>ScientificName</h2>
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
@@ -14,10 +14,10 @@ Canonical name enforcing strict inclusion of only nomenclatural information - <i
 
 <b>Class:</b> <a href='http://www.tdwg.org/uploads/media/v101.xsd'>http://www.tdwg.org/uploads/media/v101.xsd</a> (tcs: Scientific Name)<br />
 
-<h2>Ancillary Data</h2>
+<h2>AncillaryData</h2>
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-Ancillary Data.
+Additional information of scientific name.
 
 <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
