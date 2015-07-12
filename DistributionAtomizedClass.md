@@ -11,7 +11,7 @@ Species geographical  distribution.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
 
-> # Geographic Entity #
+> # GeographicEntity #
 
 > Name of the geographic entity.
 
