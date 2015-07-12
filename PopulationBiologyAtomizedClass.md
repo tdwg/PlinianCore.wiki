@@ -110,7 +110,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > A <b>controlled vocabulary</b> is recommended. 
 
-> <b>e.g:</b> Stable, Increasing and Dreasing.
+> <b>e.g:</b> Stable, Increasing and Decreasing.
 
 > <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
