@@ -7,7 +7,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p169.png)
 
 
-> # GISIN elements #
+> # GISIN terms #
 
 > <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Model_info.php?ModelID=1&WebSiteID=4
 
