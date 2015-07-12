@@ -663,3 +663,39 @@
 </table>
 
 <BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name=“DensityData”>Term name: DensityData</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/DensityData</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory|NaturalHistory]] <B>></B>  [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> DensityData</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass">purl.org/pliniancore/classes/MeasurementOrFactClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Population size in relation to a defined space unit.</TD>
+</TR>
+<TR>
+    <TD>Comments:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#densitydata”>DensityData</a></TD>
+</TR>
+</tbody>
+</table>
