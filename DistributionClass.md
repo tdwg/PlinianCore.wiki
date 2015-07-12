@@ -17,7 +17,7 @@ Information about the distribution of the species based on the studied specimens
 
 >> List of regions structured and categorized.
 
->> A <b>controled vocabulary</b> is recommended.
+>> A <b>controlled vocabulary</b> is recommended.
 
 >> <b>e.g.</b> Historical, Current, Restricted and Wide.
 
