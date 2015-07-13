@@ -23,6 +23,10 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 >> <b>Quick reference:</b> [tcs: ReferenceType](http://tdwg.napier.ac.uk/tcs_doc100/#complexType_ReferenceType_Link03E533C0) 
 
 
+>> # SourceOfInformationText #
+
+>> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
+
 > # Use-Value #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
