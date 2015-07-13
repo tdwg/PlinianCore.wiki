@@ -17,6 +17,8 @@ Life history of a living organism: he sequence of life stages that an organisms 
 
 > A <b>controlled vocabulary</b> is recommended.
 
+|Image|Description|
+|:----|:----------|
 |MeasurementType|MeasurementValue|MeasurementRemarks|
 |Stage|Spore|haploid; stage 1|
 |Stage|Amoeba|diploid; stage 2|
