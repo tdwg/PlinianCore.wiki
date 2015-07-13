@@ -24,6 +24,13 @@
 
 > <b>e.g.</b> For reproductive strategy: polycyclic, semelparous, iteroparous...
 
+|MeasurementType|MeasurementValue|
+|:--------------|:----------|
+|Reproductive strategy|semelparous|
+|Reproduction sexual/asexual|sexual|
+|Reproductive strategy (2)|R-selection|
+
+
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
 
 
