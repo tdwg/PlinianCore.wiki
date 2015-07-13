@@ -17,13 +17,11 @@ Life history of a living organism: he sequence of life stages that an organisms 
 
 > A <b>controlled vocabulary</b> is recommended.
 
-|Image|Description|
-|:----|:----------|
-|!MeasurementType|MeasurementValue|MeasurementRemarks|
-|!Stage|Spore|haploid; stage 1|
-|Stage|Amoeba|diploid; stage 2|
-|Stage|Plasmodium|diploid; stage 3|
-|Stage|Fruit Body|spore formation process, meiosis occurs; stage 4|
+> |MeasurementType|MeasurementValue|MeasurementRemarks|
+> |Stage|Spore|haploid; stage 1|
+> |Stage|Amoeba|diploid; stage 2|
+> |Stage|Plasmodium|diploid; stage 3|
+> |Stage|Fruit Body|spore formation process, meiosis occurs; stage 4|
 
 
 > <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
