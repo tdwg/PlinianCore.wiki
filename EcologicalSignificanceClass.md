@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Ecological importance of the taxon. (Placeholder)
+Role of the species in ecosystems. Could be referred to its position in food chains, ecosystems services or its use as bioindicators.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p146.png)
 
