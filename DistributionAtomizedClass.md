@@ -21,7 +21,7 @@ Species geographical  distribution.
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
-> VC. The geographic entity according to [ISO 3166](https://www.iso.org/obp/ui/#search). Catalogue where the GeographicEntity is documented.
+> VC. The geographic entity according to [ISO 3166](https://www.iso.org/obp/ui/#search) catalogue where the GeographicEntity is documented.
 
 > A <b>controlled vocabulary</b> is recommended.
 
