@@ -1,1 +1,1 @@
-In this section you can learn how Plinian Core could be adapted to DarwinCore-Archive format, and in this way, you can publish the information of your species through the IPT tool to the GBIF network:
+In this section you can learn how Plinian Core could be adapted to DarwinCore-Archive format, and in this way, you can publish the information of your species through the IPT tool to the GBIF network. (To be completed. Work in progress).
