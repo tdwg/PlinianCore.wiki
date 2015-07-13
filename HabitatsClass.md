@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-General description of the sites where the species is found (ecosystem, forest, environment or microhabitat). (Placeholder).
+General description of the enviroments where the species is found (plantscape, ecosystem, macro or microhabitat). 
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p159.png)
 
