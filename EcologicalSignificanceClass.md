@@ -14,6 +14,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > EcologicalSignificance element in structured format.
+
 > <b>e.g.</b>
 
 |MeasurementType|MeasurementValue|
