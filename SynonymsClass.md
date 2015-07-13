@@ -1,7 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Different names for the taxon. This concept is a placeholder field.
-
+Different names for the taxon. 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p241.png)
 
 
@@ -13,7 +12,7 @@ Different names for the taxon. This concept is a placeholder field.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Synonyms element in structured format. Name for this taxon. This concept is a placeholder field.
+> Synonyms element in structured format.
 
 > <b>Class:</b> [SynonymsAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/SynonymsAtomizedClass)
 
