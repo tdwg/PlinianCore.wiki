@@ -18,10 +18,11 @@ Life history of a living organism: he sequence of life stages that an organisms 
 > A <b>controlled vocabulary</b> is recommended.
 
 > <b>e.g.</b>
+
 |MeasurementType|MeasurementValue|MeasurementRemarks|
 |Stage|Spore|haploid; stage 1|
 |Stage|Amoeba|diploid; stage 2|
-|Stage|Plasmodium|diploid; stage 31
+|Stage|Plasmodium|diploid; stage 3|
 |Stage|Fruit Body|spore formation process, meiosis occurs; stage 4|
 
 
