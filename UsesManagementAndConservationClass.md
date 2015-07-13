@@ -1,8 +1,8 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Uses: Ways in which species are utilized by people, including Folklore<br>
+Uses: Ways in which species are utilized by people, including Folklore.<br>
 
-Management: actions aimed at conserving or recovering species <br>
+Management: actions aimed at conserving or recovering species.<br>
 
 Conservation: undertaken interventions designed to preserve species.
 
