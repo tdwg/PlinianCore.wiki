@@ -73,9 +73,9 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> <b>Quick reference:</b> [dcterms:rights] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:rights)
-
 > Statement of rights associated with the resource. Creative Commons licenses require the resource to be attributed "in the manner specified by the author or licensor", and this is where that should be specified.
+
+> <b>Quick reference:</b> [dcterms:rights] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:rights)
 
 > # dcterms:rightsHolder #
 
