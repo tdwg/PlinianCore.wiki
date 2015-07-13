@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-Different names for this taxon. This concept is a placeholder field.
+Different names for this taxon.
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p238.png)
 
