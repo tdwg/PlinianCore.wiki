@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
-The measurementOrFactClass has been created to can include the information to know with which element measurementOrFact is related ,thorugh the element called "relatedTo". The classes is used to defined in a conceptual way a ComplexType of the xsd file.
+The MeasurementOrFactClass has been created to include the information to know with which element MeasurementOrFact is related ,thorugh the element called "relatedTo". The classes is used to defined in a conceptual way a ComplexType of the xsd file.
 
 Description of the morphology of the taxon (size, weight, perimeter, length, volume, life expectancy, etc.). Makes reference to any meristic data of the species (wing span/maximum/228.6/ cm)
 
