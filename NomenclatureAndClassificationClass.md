@@ -21,7 +21,7 @@ Standard information for every known taxon.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Different names for this taxon. This concept is a placeholder field.
+> Different names for this taxon.
 
 > <b>Class:</b> [SynonymsClass](https://github.com/pliniancore/documentation/wiki/SynonymsClass)
 
