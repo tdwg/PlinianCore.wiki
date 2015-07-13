@@ -16,6 +16,8 @@ Information about the chemical structures and biological processes at the molecu
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
+> Specifies to which PlinianCore term the information contained under MolecularDataAtomized refers to. The controlled vocabulary is the rest of the PlinianCore elements.
+
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
 
