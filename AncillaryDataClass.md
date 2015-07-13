@@ -115,7 +115,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> The topic of the resource. Controlled vocabulary: 
+> The topic of the resource. Controlled vocabulary: [subjectTypes] (http://eol.org/info/toc_subjects)
 
 > <b>Class: </b> [xsd:anyURY] (http://www.w3.org/TR/xmlschema-2/#anyURI)
 
@@ -133,6 +133,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > A URL reference directly to the media resource.
 
+> <b>Class:</b> [xsd:anyURY] (http://www.w3.org/TR/xmlschema-2/#anyURI)
 
 > # thumbnailURL #
 
@@ -140,6 +141,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > An URL reference directly to a thumbnail image associated with the media resource.
 
+> <b>Class:</b> [xsd:anyURY] (http://www.w3.org/TR/xmlschema-2/#anyURI)
 
 > # location #
 
@@ -147,6 +149,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Natural language description of the locality where the resource was collected or created. Not recommended for use int text descriptions.
 
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # geo:Point #
 
@@ -154,14 +157,17 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Location of the entity in decimal WGS84 latitude and longitude (and optional altitude) as defined by the W3C Basic Geo Vocabulary. 
 
-> <b>Reference:</b> See http://www.w3.org/2003/01/geo/ for more information on this standard.
+> <b>Quick Reference:</b> See http://www.w3.org/2003/01/geo/ for more information on this standard.
 
 > # reference #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> A related resource that is referenced, cited, or otherwise pointed to by the described resource. Recommended to use well-formed bibliographic citations. Strongly recommended to include identifiers which unambiguously refer to the specified resource when available.
+> A related resource that is referenced, cited, or otherwise pointed to by the described resource. Recommended to use well-formed bibliographic citations. Strongly recommended to include identifiers which unambiguously refer to the specified resource when available. 
 
+> <b>e.g.</b> bici, coden, doi, eissn, handle, isbn, issn, lsid, oclc, sici, url and urn. 
+
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # additionalInformation #
 
