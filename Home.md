@@ -53,7 +53,7 @@ Plinian core is made up for a group of elements that you can see below:
 
 <BR />
 
-Each element is of a kind of data or Class. 
+Each term is of a kind of data or Class. 
 
 <h2><b>- List of classes:</b></h2>
 
