@@ -17,7 +17,7 @@ Different names for this taxon. This concept is a placeholder field.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> A <b>controlled vocabulary</b> is recommended.
+> This is equivalent and probably replaceable by dc:nomenclarturalStatus http://rs.tdwg.org/dwc/terms/index.htm#nomenclaturalStatus
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
