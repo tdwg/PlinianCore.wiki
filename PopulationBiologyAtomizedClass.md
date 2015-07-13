@@ -119,7 +119,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)  
 
-> Rate that estimates the annual growth rate of a population based on the births, deaths, emigration and immigration.
+> Proportion of plants or animals that reach a size or age when they become less vulnerable to a change in their environment. Stage in which plants or animals can be consumed and can survive, as well as reproduce.
 
 > <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
 
