@@ -24,8 +24,8 @@
 Below, you can see a structure that can be used to look at the elements that make up Plinian Core 3.
 Plinian core is made up for a group of elements that you can see below:
 
-<h2><b>- List of elements:</b></h2>
->  * [Plinian Core Elements](PlinianCore_Elements)
+<h2><b>- List of terms:</b></h2>
+>  * [Plinian Core Terms](PlinianCore_Terms)
     * [Dataset](DataSet)
       * [Metadata](Metadata)
          * [Dataset_ID](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id)
