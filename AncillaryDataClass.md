@@ -10,9 +10,9 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> <b>Quick Reference:</b> <a href="http://dublincore.org/documents/dcmi-terms/#terms-identifier">dc:identifier</a>
-
 > It is recommended to use a globally unique identifier to unambiguously refer to the resource.
+
+> <b>Quick Reference:</b> <a href="http://dublincore.org/documents/dcmi-terms/#terms-identifier">dc:identifier</a>
 
 > <b>Class:</b>
 
@@ -20,7 +20,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
-> Required. Describes the nature of the resource using the DCMI Type vocabulary.
+> Required. Describes the nature of the resource using the DCMI Type vocabulary: http://purl.org/dc/dcmitype/MovingImage, http://purl.org/dc/dcmitype/Sound, http://purl.org/dc/dcmitype/StillImage and http://purl.org/dc/dcmitype/Text.
 
 
 > # MimeType #
@@ -29,6 +29,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Describes the file format of the resource. Recommended for use in media resources, but not needed for text descriptions.
 
+> <b>e.g.</b> application/pdf, audio/mpeg, audio/x-ms-wma, audio/x-pn-realaudio, audio/x-realaudio, audio/x-wav, image/bmp, image/gif, image/jpeg, image/png, image/svg+xml, image/tiff, text/html, text/plain, text/richtext, text/rtf, text/xml, video/mp4, video/mpeg, video/quicktime, video/x-flv, video/x-ms-wmv.      
 
 > # agent #
 
@@ -42,21 +43,23 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Date on which the resource was created.
 
+> <b>Quick Reference:</b> <a href="http://dublincore.org/documents/dcmi-terms/#terms-created">dc:created</a>
 
 > # dcterms:modified #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
 > Date on which the resource was changed.
 
-> <b>Quick reference:</b> [dcterms:modified] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:modified) 
-
+> <b>Quick reference:</b> [dcterms:modified] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:modified)
 
 > # dc:title #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
 > A name given to the resource. Recommended for use in all text descriptions as well as sound and video media. Detailed captions for media should be included in the description element below.
+
+> <b>Quick reference:</b> [dcterms:title] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:title)
 
 > # license #
 
@@ -64,9 +67,13 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > License under which the resource is provided. To the greatest extent possible, the Encyclopedia of Life promotes an open-source, open-access approach.
 
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+
 > # dc:rights #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
+> <b>Quick reference:</b> [dcterms:rights] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:rights)
 
 > Statement of rights associated with the resource. Creative Commons licenses require the resource to be attributed "in the manner specified by the author or licensor", and this is where that should be specified.
 
@@ -87,12 +94,14 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > <b>Quick reference:</b> [dcterms:biliographicCitation] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:bibliographicCitation) 
 
+
 > # audience #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> A class of entity for whom the resource is intended or useful.
+> A class of entity for whom the resource is intended or useful. Controlled vocabulary: Expert users, General public and Children.
 
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
 > # dc:source #
 
@@ -100,19 +109,23 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > The URL of a web page which describes the resource.
 
+> <b>Quick reference:</b> [dcterms:source] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:source) 
 
 > # subject #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> The topic of the resource.
+> The topic of the resource. Controlled vocabulary: 
 
+> <b>Class: </b> [xsd:anyURY] (http://www.w3.org/TR/xmlschema-2/#anyURI)
 
 > # dc:description #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
 > An account of the resource. For text descriptions, the entire account should be located here. For media resources, captions should be included here. Recommended to remove all embedded HTML tags and include only plain text.
+
+> <b>Quick reference:</b> [dcterms:description] (http://rs.tdwg.org/dwc/terms/index.htm#dcterms:description ) 
 
 > # mediaURL #
 
