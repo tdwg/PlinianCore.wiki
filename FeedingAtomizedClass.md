@@ -6,11 +6,9 @@ List of areas structured and categorized the degree of safety.
 
 
 
-> # type #
+# type (Attribute)#
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
-
-> <b>Attribute.</b>
 
 > Primary diet source. 
 
