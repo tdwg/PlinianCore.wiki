@@ -10,7 +10,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> <b>Quick Reference:</b>
+> <b>Quick Reference:</b> <a href="http://dublincore.org/documents/dcmi-terms/#terms-identifier">dc:identifier</a>
 
 > It is recommended to use a globally unique identifier to unambiguously refer to the resource.
 
