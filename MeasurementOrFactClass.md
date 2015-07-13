@@ -18,6 +18,8 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 
 >![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
+> Specifies to which PlinianCore term the information contained under MeasurementsAndFacts refers to. The controlled vocabulary is the rest of the PlinianCore elements.
+
 ><b>Class:</b> [NormalString](https://github.com/mcubillos/pliniancore/blob/wiki/NormalString)
 
 
