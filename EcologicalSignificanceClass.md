@@ -14,10 +14,15 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
 > EcologicalSignificance element in structured format.
+> <b>e.g.</b>
 
-> In the <b>DetailClass Attribute</b> field a <b>controlled vocabulary</b> is recommended.
-
-> <b>e.g.</b> Predator, Top predator, Decomposer, Disperser, Pollinator, Primary producer
+|MeasurementType|MeasurementValue|
+|:----|:----------|
+|Trophic level|Predator|
+|Trophic level|Top predator|
+|Trophic level|Decomposer|
+|Ecosystem services|Disperser|
+|Ecosystem services|Pollinator|
 
 > <b>References:</b>
 - Martínez Ramos, M. 2008. Grupos funcionales, en Capital natural de México, vol. I: Conocimiento actual de la biodiver¬sidad. Conabio, México, pp. 365-412.
