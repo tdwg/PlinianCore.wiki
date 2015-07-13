@@ -17,7 +17,6 @@ Life history of a living organism: he sequence of life stages that an organisms 
 
 > A <b>controlled vocabulary</b> is recommended.
 
-> <b>e.g.</b>
 |Image|Description|
 |:----|:----------|
 |!MeasurementType|MeasurementValue|MeasurementRemarks|
