@@ -7,7 +7,7 @@ Hierarchical categories. Modified from Plinean Core. Option: fill all or princip
 
 
 |Name|Type|Description|References|
-|:---|:---|:----------|:---------|
+|:---|:---|:----------|:---------------------------------|
 |classification|xs:string|(Ver)||
 |recommended|xs:integer|Flag used to know which of all classification is the recommended||
 |kingdom|xs:string|Kingdom name|http://rs.tdwg.org/dwc/2009-09-23/terms/index.htm#kingdom|
