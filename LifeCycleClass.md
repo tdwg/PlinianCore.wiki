@@ -15,7 +15,9 @@ Life history of a living organism: he sequence of life stages that an organisms 
 
 > LifeCycle element in structured format. 
 
-> A <b>controlled vocabulary</b> is recommended.
+> A <b>controlled vocabulary</b> is recommended
+
+> <b>e.g.</b>
 
 |MeasurementType|MeasurementValue|MeasurementRemarks|
 |:----|:----------|:-----------------|
