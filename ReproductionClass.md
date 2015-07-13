@@ -22,7 +22,7 @@
 
 > In <b>DetailClass Value</b> field a <b>controlled vocabulary</b> is recommended.
 
-> <b>e.g.</b> For reproductive strategy: polycyclic, semelparous, iteroparous...
+> <b>e.g.</b> 
 
 |MeasurementType|MeasurementValue|
 |:--------------|:----------|
