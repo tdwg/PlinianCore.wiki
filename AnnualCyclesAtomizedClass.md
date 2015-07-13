@@ -7,6 +7,8 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > # Event #
 
+> An action that occurs at some location during some time.
+
 >![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
 
 > A <b>controlled vocabulary</b> is recommended.
