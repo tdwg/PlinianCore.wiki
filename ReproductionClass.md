@@ -18,10 +18,6 @@
 
 > Reproduction element in structured format.
 
-> <b>Attribute:</b> e.g. reproductive strategy.
-
-> In <b>DetailClass Value</b> field a <b>controlled vocabulary</b> is recommended.
-
 > <b>e.g.</b> 
 
 |MeasurementType|MeasurementValue|
