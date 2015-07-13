@@ -1,3 +1,3 @@
-**Quick Reference:**
+**Quick Reference:** http://www.w3.org/TR/xmlschema11-2/#date
 
-String (i. e. xs:string with minimum length=1) extended with language attribute
+date represents top-open intervals of exactly one day in length on the timelines of dateTime, beginning on the beginning moment of each day, up to but not including the beginning moment of the next day).  For non-timezoned values, the top-open intervals disjointly cover the non-timezoned timeline, one per day.  For timezoned values, the intervals begin at every minute and therefore overlap. 
