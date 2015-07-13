@@ -1,6 +1,6 @@
 **Index**
 * [[Home|Home]]
-    * [[List of Elements|https://github.com/PlinianCore/Documentation/wiki#--list-of-elements]]
+    * [[List of Terms|https://github.com/PlinianCore/Documentation/wiki#--list-of-terms]]
     * [[List of Classes|https://github.com/PlinianCore/Documentation/wiki#--list-of-classes]]
 * [[Plinian Core Terms|PlinianCore_Terms]]
     * [[Dataset|Dataset]]
