@@ -9,19 +9,19 @@ Plinian Core scheme allows us to use both branches. This feature is very importa
 List of the classes that make up the standard of Plinian Core:
 
 ##Generic classes:##
-   - [Metadata] (MetadataClass)
-   - [BaseElements] (BaseElementsClass)
-   - [RecordMetadata] (RecordMetadataClass)
-   - [NomenclatureAndClassification] (NomenclatureAndClassificationClass)
-   - [TaxonomicDescription] (TaxonomicDescriptionClass)
-   - [NaturalHistory] (NaturalHistoryClass)
-   - [Invasiveness] (InvasivenessClass)
-   - [HabitatAndDistribution] (HabitatAndDistributionClass)
-   - [DemographyAndThreat] (DemographyAndThreatClass)
-   - [UsesManagementAndConservation] (UsesManagementAndConservationClass)
-   - [associatedParty] (associatedPartyClass)
-   - [References] (ReferencesClass)
-   - [AncillaryData] (AncillaryDataClass)
+   - [Metadata Class] (MetadataClass)
+   - [BaseElements Class] (BaseElementsClass)
+   - [RecordMetadata Class] (RecordMetadataClass)
+   - [NomenclatureAndClassification Class] (NomenclatureAndClassificationClass)
+   - [TaxonomicDescription Class] (TaxonomicDescriptionClass)
+   - [NaturalHistory Class] (NaturalHistoryClass)
+   - [Invasiveness Class] (InvasivenessClass)
+   - [HabitatAndDistribution Class] (HabitatAndDistributionClass)
+   - [DemographyAndThreat Class] (DemographyAndThreatClass)
+   - [UsesManagementAndConservation Class] (UsesManagementAndConservationClass)
+   - [associatedParty Class] (associatedPartyClass)
+   - [References Class] (ReferencesClass)
+   - [AncillaryData Class] (AncillaryDataClass)
 
 
 ##Complex classes:##
