@@ -39,7 +39,7 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Season in which a species migrates.
+> Time of year in which a species migrates.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
