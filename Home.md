@@ -128,7 +128,7 @@ Each term is of a kind of data or Class.
       * [ManagementAndConservation Class](ManagementAndConservationClass)
         * [ManagementAndConservationAtomized Class](ManagementAndConservationAtomizedClass)
     * [eml:AgentWithRoleType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty)
-    * [eol:referenceType](http://eol.org/info/148)
+    * [ReferencesClass](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass)
     * [AncillaryData Class](AncillaryDataClass)
 
 <BR />
