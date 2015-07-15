@@ -117,7 +117,7 @@ Each term is of a kind of data or Class.
               * [TerritoryAtomized Class](TerritoryAtomizedClass)
           * [PopulationBiology Class](PopulationBiologyClass)
               * [PopulationBiologyAtomized Class](PopulationBiologyAtomizedClass)
-          * [ThreatStatusClass](ThreatStatusClass)
+          * [ThreatStatus Class](ThreatStatusClass)
               * [ThreatStatusAtomized Class](ThreatStatusAtomizedClass)
           * [DirectThreats Class](DirectThreatsClass)
               * [Detail Class](DetailClass)
@@ -128,8 +128,8 @@ Each term is of a kind of data or Class.
               * [UsesAtomized Class](UsesAtomizedClass)
           * [ManagementAndConservation Class](ManagementAndConservationClass)
               * [ManagementAndConservationAtomized Class](ManagementAndConservationAtomizedClass)
-       * [eml:AgentWithRoleType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty)
-       * [ReferencesClass](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass)
+       * [associatedParty Class](associatedPartyClass)
+       * [References Class](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass)
        * [AncillaryData Class](AncillaryDataClass)
 
 <BR />
