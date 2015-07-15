@@ -59,7 +59,7 @@ Each term is of a kind of data or Class.
 
 >  * [Plinian Core Classes](PlinianCore_Classes)
     * [Metadata Class](MetadataClass)
-       * [eml:DatasetType](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)
+       * [eml:DatasetType](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./././eml-dataset.html#DatasetType)
     * [TaxonRecordClass](TaxonRecordClass)
        * [BaseElementsClass](BaseElementsClass)
        * [RecordMetadataClass](RecordMetadataClass)
