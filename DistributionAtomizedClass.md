@@ -27,6 +27,8 @@ Species geographical  distribution.
 
 > A <b>controlled vocabulary</b> is recommended.
 
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+
 <BR />
 
 **Option 2:**
