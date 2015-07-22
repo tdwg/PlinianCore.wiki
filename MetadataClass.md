@@ -33,7 +33,7 @@ Information about the collections of records.
 
 > A single citation for use when citing the dataset.
 
-> <b>e.g.</b> 
+> <b>e.g.</b> http://www.researchgate.net/publication/28271701_Sobre_la_presencia_de_Callithamnion_sepositum_%28Ceramiales_Rhodophyta%29_en_las_costas_de_la_Pennsula_Ibrica
 
 > <b>Class:</b> xs:anyURY. A URI, DOI or other persistent identifier for the  citation.
 
