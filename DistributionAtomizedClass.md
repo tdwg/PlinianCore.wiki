@@ -17,6 +17,8 @@ Species geographical  distribution.
 
 > <b>e.g.</b>
 
+> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+
 > #Catalogue#
 
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
