@@ -1170,7 +1170,7 @@
     <TD>purl.org/pliniancore/terms/Minor </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|Version]] <B>></B> Minor </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|VersionClass]] <B>></B> Minor </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1208,7 +1208,7 @@
     <TD>purl.org/pliniancore/terms/Modifier </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|Version]] <B>></B> Modifier </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|VersionClass]] <B>></B> Modifier </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1246,7 +1246,7 @@
     <TD>purl.org/pliniancore/terms/DateIssued </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|Version]] <B>></B> DateIssued</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|VersionClass]] <B>></B> DateIssued</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -1265,7 +1265,7 @@
     <TD>Source for Dublin-Core standard element Date.Issued: Citable 'publication date' of the current version (comp. Revision_Data/Date_Created and Date_Modified for version- independent dates). This date should be missing if the current version is not yet published!.</TD>
 </TR>
 <TR>
-    <TD>Comment:</TD>
+    <TD>Comment: http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-issued.</TD>
     <TD></TD>
 </TR>
 <TR>
@@ -1285,7 +1285,7 @@
     <TD>purl.org/pliniancore/terms/PreferredFlag </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|Version]] <B>></B> PreferredFlag </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|VersionClass]] <B>></B> PreferredFlag </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1361,7 +1361,7 @@
     <TD>purl.org/pliniancore/terms/pubDate </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Revision|Revision]] <B>></B> pubDate </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Revision|RevisionClass]] <B>></B> pubDate </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -1399,7 +1399,7 @@
     <TD>purl.org/pliniancore/terms/created </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Revision|Revision]] <B>></B> created </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Revision| RevisionClass]] <B>></B> created </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
