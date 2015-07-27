@@ -1265,8 +1265,8 @@
     <TD>Source for Dublin-Core standard element Date.Issued: Citable 'publication date' of the current version (comp. Revision_Data/Date_Created and Date_Modified for version- independent dates). This date should be missing if the current version is not yet published!.</TD>
 </TR>
 <TR>
-    <TD>Comment: http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-issued.</TD>
-    <TD></TD>
+    <TD>Comment:</TD>
+    <TD>http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-issued.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -1372,7 +1372,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="">yearDate</a>
+    <a href="">EML Gbif Profile: yearDate</a>
     </TD>
 </TR>
 <TR>
@@ -1418,12 +1418,12 @@
     <TD>The date on which the resource was created.</TD>
 </TR>
 <TR>
-    <TD>Comment: <a href="http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-created">http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-created</a></TD>
-    <TD></TD>
+    <TD>Comment:</a></TD>
+    <TD><a href="http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-created">http://dublincore.org/documents/2012/06/14/dcmi-terms/?v=terms#terms-created</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/RevisionClass#created"> created </a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/RevisionClass#created">created</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1449,7 +1449,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/TaxonRecordNameClass">/pliniancore/classes/TaxonRecordNameClass</a>
+    <a href="https://purl.org/pliniancore/classes/TaxonRecordNameClass">purl.org/pliniancore/classes/TaxonRecordNameClass</a>
     </TD>
 </TR>
 <TR>
@@ -1462,7 +1462,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass#taxonrecordname"> TaxonRecordName </a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass#taxonrecordname">TaxonRecordName</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1477,7 +1477,7 @@
     <TD>purl.org/pliniancore/terms/ScientificName </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[TaxonRecordName|TaxonRecordName]] <B>></B> ScientificName </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[TaxonRecordName|TaxonRecordNameClass]] <B>></B> ScientificName </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -1496,8 +1496,8 @@
     <TD>Canonical name enforcing strict inclusion of only nomenclatural information - not taxonomic information. The name entered here must comply with rules and recommendations of the international nomenclatural code pertaining to the organisms (Zoological, Botanical, of Cultivated Pants, or Bacteriological).</TD>
 </TR>
 <TR>
-    <TD>Comment: <a href="http://www.tdwg.org/schemas/tcs/1.01">http://www.tdwg.org/schemas/tcs/1.01</a></TD>
-    <TD></TD>
+    <TD>Comment:</TD>
+    <TD><a href="http://www.tdwg.org/schemas/tcs/1.01">http://www.tdwg.org/schemas/tcs/1.01</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -1532,7 +1532,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Different names for this taxon. This concept is a placeholder field.</TD>
+    <TD>Different names for this taxon.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -1554,7 +1554,7 @@
     <TD>purl.org/pliniancore/terms/SynonymName </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Synonyms|Synonyms]] <B>></B> [[SynonymsAtomizedClass|SynonymsAtomizedClass]] <B>></B> SynonymName </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Synonyms|SynonymsClass]] <B>></B> [[SynonymsAtomized|SynonymsAtomizedClass]] <B>></B> SynonymName</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -1589,10 +1589,10 @@
 <tbody>
 <TR><TH colspan="2"><A name="SynonymStatus">Term name: SynonymStatus </A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/SynonymStatus </TD>
+    <TD>purl.org/pliniancore/terms/SynonymStatus</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Synonyms|Synonyms]] <B>></B> [[SynonymsAtomizedClass|SynonymsAtomizedClass]] <B>></B> SynonymStatus </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Synonyms|SynonymsClass]] <B>></B> [[SynonymsAtomized|SynonymsAtomizedClass]] <B>></B> SynonymStatus </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1607,7 +1607,7 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: NULL. A controlled vocabulary is recommended.</TD>
+    <TD>This is equivalent and probably replaceable by dc:nomenclaturalStatus http://rs.tdwg.org/dwc/terms/index.htm#nomenclaturalStatus</TD>
     <TD></TD>
 </TR>
 <TR>
@@ -1630,7 +1630,7 @@
     <TD>purl.org/pliniancore/terms/SynonymUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Synonyms|Synonyms]] <B>></B> SynonymUnstructured </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Synonyms|SynonymsClass]] <B>></B> SynonymUnstructured </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
