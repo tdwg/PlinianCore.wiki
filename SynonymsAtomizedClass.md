@@ -10,6 +10,8 @@ Different names for this taxon.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
+> Scientific name of the synonym.
+
 > <b> Quick reference:</b> [tcs: ScientificName](http://tdwg.napier.ac.uk/tcs_doc100/#complexType_ScientificName_Link03E58FE8) 
 
 
