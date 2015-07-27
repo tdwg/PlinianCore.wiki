@@ -1937,7 +1937,7 @@
     <TD>purl.org/pliniancore/terms/kingdom</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  kingdom </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  kingdom </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1952,9 +1952,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Kingdom name.
+    <TD>Definition:
 </TD>
-    <TD></TD>
+    <TD>Kingdom name./TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -1975,7 +1975,7 @@
     <TD>purl.org/pliniancore/terms/phylum</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  phylum </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  phylum </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1990,9 +1990,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Phylum name.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Phylum name.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2013,7 +2013,7 @@
     <TD>purl.org/pliniancore/terms/class</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  class </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  class </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2028,9 +2028,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Class name.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Class name.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2051,7 +2051,7 @@
     <TD>purl.org/pliniancore/terms/order</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  order </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  order </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2066,9 +2066,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Order name.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Order name.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2089,7 +2089,7 @@
     <TD>purl.org/pliniancore/terms/family </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  family </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  family </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2104,9 +2104,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Family name.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Family name.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2128,7 +2128,7 @@
     <TD>purl.org/pliniancore/terms/genus </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  genus </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  genus </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2143,9 +2143,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Genus name.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Genus name.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2166,7 +2166,7 @@
     <TD>purl.org/pliniancore/terms/subgenus </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  subgenus </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  subgenus </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2181,9 +2181,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Subgenus name.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Subgenus name.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2204,7 +2204,7 @@
     <TD>purl.org/pliniancore/terms/taxonRank </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  taxonRank </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  taxonRank </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2219,9 +2219,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: The taxonomic rank of the most specific name in the scientificName. Recommended best practice is to use a controlled vocabulary.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>The taxonomic rank of the most specific name in the scientificName. Recommended best practice is to use a controlled vocabulary.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2243,7 +2243,7 @@
     <TD>purl.org/pliniancore/terms/specificEpithet </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  specificEpithet </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  specificEpithet </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2258,9 +2258,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: The name of the first or species epithet of the scientificName.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>The name of the first or species epithet of the scientificName.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2282,7 +2282,7 @@
     <TD>purl.org/pliniancore/terms/infraspecificEpithet </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  infraspecificEpithet </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  infraspecificEpithet </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2297,9 +2297,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: The name of the lowest or terminal infraspecific epithet of the scientificName, excluding any rank designation.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>The name of the lowest or terminal infraspecific epithet of the scientificName, excluding any rank designation.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2322,7 +2322,7 @@
     <TD>purl.org/pliniancore/terms/higherClassification </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  higherClassification </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  higherClassification </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2337,9 +2337,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: A list (concatenated and separated) of taxa names terminating at the rank immediately superior to the taxon referenced in the taxon record. Recommended best practice is to order the list starting with the highest rank and separating the names for each rank with a semi-colon (";").
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>A list (concatenated and separated) of taxa names terminating at the rank immediately superior to the taxon referenced in the taxon record. Recommended best practice is to order the list starting with the highest rank and separating the names for each rank with a semi-colon (";").</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2361,7 +2361,7 @@
     <TD>purl.org/pliniancore/terms/ParentTaxon </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|Hierarchy]]  <B>></B>  ParentTaxon </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Hierarchy|HierarchyClass]]  <B>></B>  ParentTaxon </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2376,9 +2376,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: NULL
+    <TD>Definition:
 </TD>
-    <TD></TD>
+    <TD>ID Parent Taxon</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
