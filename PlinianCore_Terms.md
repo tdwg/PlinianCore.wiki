@@ -34,7 +34,7 @@
   > (<a href="#LifeForm">LifeForm</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#LifeFormUnstructured">LifeFormUnstructured</a><br>
   > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#LifeCycle Unstructured">LifeCycleUnstructured</a><br>
   > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a><br>
-  > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCycleUnstructured">AnnualcycleUnstructured</a> <br>
+  > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCyclesUnstructured">AnnualcyclesUnstructured</a> <br>
   > (<a href="#Feeding">Feeding</a>) > <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
   > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Type">Type</a> | <a href="#structuredDispersed">structuredDispersed</a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
   > (<a href="#Behavior">Behavior</a>) > <a href="#MeassurementOrFact">MeassurementOrFact </a> | <a href="#BehaviorUnstructured">BehaviorUnstructured</a> <br> 
@@ -2862,7 +2862,7 @@
     <TD>purl.org/pliniancore/terms/LifeCycleUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[LifeCycle|LifeCycle]] <B>></B> LifeCycleUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[LifeCycle|LifeCycleClass]] <B>></B> LifeCycleUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -2877,9 +2877,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: LifeCycle element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>LifeCycle element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2940,7 +2940,7 @@
     <TD>purl.org/pliniancore/terms/ReproductionUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Reproduction|Reproduction]] <B>></B> ReproductionUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Reproduction|ReproductionClass]] <B>></B> ReproductionUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -2955,9 +2955,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Reproduction element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Reproduction element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3019,7 +3019,7 @@
     <TD>purl.org/pliniancore/terms/Event </TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[AnnualCycles|AnnualCycles]] <B>></B> [[AnnualCyclesAtomized|AnnualCyclesAtomized]] <B>></B> Event</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[AnnualCycles|AnnualCyclesClass]] <B>></B> [[AnnualCyclesAtomized|AnnualCyclesAtomizedClass]] <B>></B> Event</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -3034,9 +3034,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: A controlled vocabulary is recommended.
+    <TD>Definition:
 </TD>
-    <TD></TD>
+    <TD>An action that occurs at some location during some time. A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3058,7 +3058,7 @@
     <TD>purl.org/pliniancore/terms/startTimeInterval</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[AnnualCycles|AnnualCycles]] <B>></B> [[AnnualCyclesAtomized|AnnualCyclesAtomized]] <B>></B> startTimeInterval </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[AnnualCycles|AnnualCyclesClass]] <B>></B> [[AnnualCyclesAtomized|AnnualCyclesAtomizedClass]] <B>></B> startTimeInterval </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3073,10 +3073,10 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: The date-time or interval at which an event starts. Recommended best practice is to use an encoding scheme, such as ISO 8601:2004(E). A controlled vocabulary is recommended.
-e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours earlier than UTC, "2009-02-20T08:40Z" is 20 Feb 2009 8:40am UTC, "1809-02-12" is 12 Feb 1809, "1906-06" is Jun 1906, "1971" is just that year, "2007-03-01T13:00:00Z/2008-05-11T15:30:00Z" is the interval between 1 Mar 2007 1pm UTC and 11 May 2008 3:30pm UTC, "2007-11-13/15" is the interval between 13 Nov 2007 and 15 Nov 2007.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>The date-time or interval at which an event starts. Recommended best practice is to use an encoding scheme, such as ISO 8601:2004(E). A controlled vocabulary is recommended.
+e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours earlier than UTC, "2009-02-20T08:40Z" is 20 Feb 2009 8:40am UTC, "1809-02-12" is 12 Feb 1809, "1906-06" is Jun 1906, "1971" is just that year, "2007-03-01T13:00:00Z/2008-05-11T15:30:00Z" is the interval between 1 Mar 2007 1pm UTC and 11 May 2008 3:30pm UTC, "2007-11-13/15" is the interval between 13 Nov 2007 and 15 Nov 2007.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3098,7 +3098,7 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
     <TD>purl.org/pliniancore/terms/endTimeInterval</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[AnnualCycles|AnnualCycles]] <B>></B> [[AnnualCyclesAtomized|AnnualCyclesAtomized]] <B>></B> endTimeInterval </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[AnnualCycles|AnnualCyclesClass]] <B>></B> [[AnnualCyclesAtomized|AnnualCyclesAtomizedClass]] <B>></B> endTimeInterval </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3113,10 +3113,10 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
     </TD>
 </TR>
 <TR>
-    <TD>Definition: The date-time or interval at which an event ends. Recommended best practice is to use an encoding scheme, such as ISO 8601:2004(E). A controlled vocabulary is recommended.
-e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours earlier than UTC, "2009-02-20T08:40Z" is 20 Feb 2009 8:40am UTC, "1809-02-12" is 12 Feb 1809, "1906-06" is Jun 1906, "1971" is just that year, "2007-03-01T13:00:00Z/2008-05-11T15:30:00Z" is the interval between 1 Mar 2007 1pm UTC and 11 May 2008 3:30pm UTC, "2007-11-13/15" is the interval between 13 Nov 2007 and 15 Nov 2007.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>The date-time or interval at which an event ends. Recommended best practice is to use an encoding scheme, such as ISO 8601:2004(E). A controlled vocabulary is recommended.
+e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours earlier than UTC, "2009-02-20T08:40Z" is 20 Feb 2009 8:40am UTC, "1809-02-12" is 12 Feb 1809, "1906-06" is Jun 1906, "1971" is just that year, "2007-03-01T13:00:00Z/2008-05-11T15:30:00Z" is the interval between 1 Mar 2007 1pm UTC and 11 May 2008 3:30pm UTC, "2007-11-13/15" is the interval between 13 Nov 2007 and 15 Nov 2007.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3138,7 +3138,7 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
     <TD>purl.org/pliniancore/terms/AnnualCyclesUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[AnnualCycles|AnnualCycles]] <B>></B> AnnualCyclesUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[AnnualCycles|AnnualCyclesClass]] <B>></B> AnnualCyclesUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
