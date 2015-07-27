@@ -2847,7 +2847,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#lifecycle”>LifeCycle</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#lifecycle">LifeCycle</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2925,7 +2925,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#reproduction”>Reproduction</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#reproduction">Reproduction</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3004,7 +3004,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#annualcycles”>AnnualCycles</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#annualcycles">AnnualCycles</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3202,7 +3202,7 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#feeding”>Feeding</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#feeding">Feeding</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3248,7 +3248,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategy”>Strategy</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategy">Strategy</a></TD>
 </TR>
 </tbody>
 
@@ -3287,7 +3287,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategyremarks”>StrategyRemarks</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategyremarks">StrategyRemarks</a></TD>
 </TR>
 </tbody>
 
@@ -3364,7 +3364,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#dispersal”>Dispersal</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#dispersal">Dispersal</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3404,7 +3404,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#purpose”>Purpose</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#purpose">Purpose</a></TD>
 </TR>
 </tbody>
 
@@ -3413,7 +3413,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Type”>Term name: Type</A></TH></TR>
+<TR><TH colspan="2"><A name="Type">Term name: Type</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Type</TD>
 </TR>
@@ -3443,7 +3443,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#type”>Type</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#type">Type</a></TD>
 </TR>
 </tbody>
 
@@ -3452,7 +3452,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="StructureDispersed”>Term name: StructureDispersed</A></TH></TR>
+<TR><TH colspan="2"><A name="StructureDispersed">Term name: StructureDispersed</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/StructureDispersed</TD>
 </TR>
@@ -3482,7 +3482,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#structuredispersed”>StructureDispersed</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#structuredispersed">StructureDispersed</a></TD>
 </TR>
 </tbody>
 
@@ -3521,7 +3521,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#distance”>Distance</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#distance">Distance</a></TD>
 </TR>
 </tbody>
 
@@ -3598,7 +3598,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#behavior”>Behavior</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#behavior">Behavior</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3677,7 +3677,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#interactions”>Interactions</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#interactions">Interactions</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3717,7 +3717,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InteractionAtomizedClass#interactionspecies”>InteractionSpecies</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InteractionAtomizedClass#interactionspecies">InteractionSpecies</a></TD>
 </TR>
 </tbody>
 
@@ -3726,7 +3726,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="InteractionSpeciesType”>Term name: InteractionSpeciesType</A></TH></TR>
+<TR><TH colspan="2"><A name="InteractionSpeciesType">Term name: InteractionSpeciesType</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/InteractionSpeciesType</TD>
 </TR>
@@ -3756,7 +3756,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InteractionAtomizedClass#interactionspeciestype”>InteractionSpeciesType</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InteractionAtomizedClass#interactionspeciestype">InteractionSpeciesType</a></TD>
 </TR>
 </tbody>
 
@@ -3805,7 +3805,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="MolecularData”>Term name: MolecularData</A></TH></TR>
+<TR><TH colspan="2"><A name="MolecularData">Term name: MolecularData</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/MolecularData</TD>
 </TR>
@@ -3835,7 +3835,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#moleculardata”>MolecularData</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#moleculardata">MolecularData</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3884,7 +3884,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Migratory”>Term name: Migratory</A></TH></TR>
+<TR><TH colspan="2"><A name="Migratory">Term name: Migratory</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Migratory</TD>
 </TR>
@@ -3914,7 +3914,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#mirgatory”>Migratory</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#mirgatory">Migratory</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3925,7 +3925,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Causes”>Term name: Causes</A></TH></TR>
+<TR><TH colspan="2"><A name="Causes">Term name: Causes</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Causes</TD>
 </TR>
@@ -3955,7 +3955,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#casues”>Casues</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#casues">Casues</a></TD>
 </TR>
 </tbody>
 
@@ -3964,7 +3964,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Patters”>Term name: Patters</A></TH></TR>
+<TR><TH colspan="2"><A name="Patters">Term name: Patters</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Patters</TD>
 </TR>
@@ -3994,7 +3994,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#patters”>Patters</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#patters">Patters</a></TD>
 </TR>
 </tbody>
 
@@ -4002,7 +4002,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Routes”>Term name: Routes</A></TH></TR>
+<TR><TH colspan="2"><A name="Routes">Term name: Routes</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Routes</TD>
 </TR>
@@ -4032,7 +4032,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#routes”>Routes</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#routes">Routes</a></TD>
 </TR>
 </tbody>
 
@@ -4041,7 +4041,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Season”>Term name: Season</A></TH></TR>
+<TR><TH colspan="2"><A name="Season">Term name: Season</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Season</TD>
 </TR>
@@ -4071,7 +4071,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#season”>Season</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#season">Season</a></TD>
 </TR>
 </tbody>
 
@@ -4118,7 +4118,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="EcologicalSignificance”>Term name: EcologicalSignificance</A></TH></TR>
+<TR><TH colspan="2"><A name="EcologicalSignificance">Term name: EcologicalSignificance</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/EcologicalSignificance</TD>
 </TR>
@@ -4148,7 +4148,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#ecologicalsignificance”>EcologicalSignificance</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#ecologicalsignificance">EcologicalSignificance</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4197,7 +4197,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="EnvironmentalEnvelope”>Term name: EnvironmentalEnvelope</A></TH></TR>
+<TR><TH colspan="2"><A name="EnvironmentalEnvelope">Term name: EnvironmentalEnvelope</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/EnvironmentalEnvelope </TD>
 </TR>
@@ -4227,7 +4227,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#environmentalenvelope”>EnvironmentalEnvelope</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#environmentalenvelope">EnvironmentalEnvelope</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4314,7 +4314,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="GISIN”>Term name: GISIN terms</A></TH></TR>
+<TR><TH colspan="2"><A name="GISIN">Term name: GISIN terms</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/GISIN</TD>
 </TR>
@@ -4344,7 +4344,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#gisin-terms”>GISIN terms</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#gisin-terms">GISIN terms</a></TD>
 </TR>
 </tbody>
 
@@ -4353,7 +4353,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="WhatImpact”>Term name: WhatImpact</A></TH></TR>
+<TR><TH colspan="2"><A name="WhatImpact">Term name: WhatImpact</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/WhatImpact</TD>
 </TR>
@@ -4383,7 +4383,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#whatimpact”>WhatImpact</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#whatimpact">WhatImpact</a></TD>
 </TR>
 </tbody>
 
@@ -4392,7 +4392,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="vector”>Term name: vector</A></TH></TR>
+<TR><TH colspan="2"><A name="vector">Term name: vector</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/vector </TD>
 </TR>
@@ -4422,7 +4422,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#vector”>vector</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#vector">vector</a></TD>
 </TR>
 </tbody>
 
@@ -4430,7 +4430,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Route”>Term name: Route</A></TH></TR>
+<TR><TH colspan="2"><A name="Route">Term name: Route</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Route </TD>
 </TR>
@@ -4455,12 +4455,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD></TD>
 </TR>
 <TR>
-    <TD>Comment: <a href="”>gisin:route</a></TD>
+    <TD>Comment: <a href="">gisin:route</a></TD>
     <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#route”>Route</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#route">Route</a></TD>
 </TR>
 </tbody>
 
@@ -4469,7 +4469,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="impactTarget”>Term name: impactTarget</A></TH></TR>
+<TR><TH colspan="2"><A name="impactTarget">Term name: impactTarget</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/impactTarget </TD>
 </TR>
@@ -4489,7 +4489,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>This is equivalent and probably replaceable by <a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5”>gisin:route</a>
+    <TD>This is equivalent and probably replaceable by <a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5">gisin:route</a>
 </TD>
     <TD></TD>
 </TR>
@@ -4499,7 +4499,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#impacttarget”>impactTarget</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#impacttarget">impactTarget</a></TD>
 </TR>
 </tbody>
 
@@ -4508,7 +4508,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="impactMechanism”>Term name: impactMechanism</A></TH></TR>
+<TR><TH colspan="2"><A name="impactMechanism">Term name: impactMechanism</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/impactMechanism</TD>
 </TR>
@@ -4538,7 +4538,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#impactmechanism”>impactMechanism</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#impactmechanism">impactMechanism</a></TD>
 </TR>
 </tbody>
 
@@ -4546,7 +4546,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="InvasivenessUnstructured”>Term name: InvasivenessUnstructured</A></TH></TR>
+<TR><TH colspan="2"><A name="InvasivenessUnstructured">Term name: InvasivenessUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/InvasivenessUnstructured</TD>
 </TR>
@@ -4576,7 +4576,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessClass#InvasivenessUnstructured”>InvasivenessUnstructured</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessClass#InvasivenessUnstructured">InvasivenessUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -4584,7 +4584,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Habitats”>Term name: Habitats</A></TH></TR>
+<TR><TH colspan="2"><A name="Habitats">Term name: Habitats</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Habitats</TD>
 </TR>
@@ -4614,7 +4614,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#habitats”>Habitats</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#habitats">Habitats</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4623,7 +4623,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="HabitatUnstructured”>Term name: HabitatUnstructured</A></TH></TR>
+<TR><TH colspan="2"><A name="HabitatUnstructured">Term name: HabitatUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/HabitatUnstructured</TD>
 </TR>
@@ -4653,7 +4653,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/HabitatsClass#habitatunstructured”>HabitatUnstructured</a></TD>
+    <TD><a href="https://github.com/pliniancore/documentation/wiki/HabitatsClass#habitatunstructured">HabitatUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4663,7 +4663,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Distribution”>Term name: Distribution</A></TH></TR>
+<TR><TH colspan="2"><A name="Distribution">Term name: Distribution</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Distribution </TD>
 </TR>
@@ -4693,7 +4693,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#distribution”>Distribution</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#distribution">Distribution</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4703,7 +4703,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="DistributionScope”>Term name: DistributionScope</A></TH></TR>
+<TR><TH colspan="2"><A name="DistributionScope">Term name: DistributionScope</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/DistributionScope</TD>
 </TR>
@@ -4733,7 +4733,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#distributionscope”>DistributionScope</a></TD>
+    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#distributionscope">DistributionScope</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4743,7 +4743,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="TemporalCoverage”>Term name: TemporalCoverage</A></TH></TR>
+<TR><TH colspan="2"><A name="TemporalCoverage">Term name: TemporalCoverage</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/TemporalCoverage </TD>
 </TR>
@@ -4773,7 +4773,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#temporalcoverage”>TemporalCoverage</a></TD>
+    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#temporalcoverage">TemporalCoverage</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4782,7 +4782,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="GeographicEntity”>Term name: GeographicEntity</A></TH></TR>
+<TR><TH colspan="2"><A name="GeographicEntity">Term name: GeographicEntity</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/GeographicEntity </TD>
 </TR>
@@ -4812,7 +4812,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#geographicentity”>GeographicEntity</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#geographicentity">GeographicEntity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4822,7 +4822,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="country”>Term name: country</A></TH></TR>
+<TR><TH colspan="2"><A name="country">Term name: country</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/country </TD>
 </TR>
@@ -4852,7 +4852,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#geographicentity”>GeographicEntity</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#geographicentity">GeographicEntity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4862,7 +4862,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="stateProvince”>Term name: stateProvince</A></TH></TR>
+<TR><TH colspan="2"><A name="stateProvince">Term name: stateProvince</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/stateProvince</TD>
 </TR>
@@ -4887,12 +4887,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TD>
 </TR>
 <TR>
-    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/stateProvince”>dwc:stateProvince</a></TD>
+    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/stateProvince">dwc:stateProvince</a></TD>
     <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#stateprovince”>stateProvince</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#stateprovince">stateProvince</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4902,7 +4902,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="stateProvince”>Term name: county</A></TH></TR>
+<TR><TH colspan="2"><A name="stateProvince">Term name: county</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/county</TD>
 </TR>
@@ -4927,12 +4927,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TD>
 </TR>
 <TR>
-    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/county”>dwc:county</a></TD>
+    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/county">dwc:county</a></TD>
     <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#county”>county</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#county">county</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4941,7 +4941,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="municipality”>Term name: municipality</A></TH></TR>
+<TR><TH colspan="2"><A name="municipality">Term name: municipality</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/county</TD>
 </TR>
@@ -4966,12 +4966,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TD>
 </TR>
 <TR>
-    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/municipality”>dwc:municipality</a></TD>
+    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/municipality">dwc:municipality</a></TD>
     <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#municipality”>municipality</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#municipality">municipality</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4981,7 +4981,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="locality”>Term name: locality</A></TH></TR>
+<TR><TH colspan="2"><A name="locality">Term name: locality</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/locality</TD>
 </TR>
@@ -5006,12 +5006,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TD>
 </TR>
 <TR>
-    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/locality”>dwc:locality</a></TD>
+    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/locality">dwc:locality</a></TD>
     <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#locality”>locality</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#locality">locality</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5020,7 +5020,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="DistributionUnstructured”>Term name: DistributionUnstructured</A></TH></TR>
+<TR><TH colspan="2"><A name="DistributionUnstructured">Term name: DistributionUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/DistributionUnstructured</TD>
 </TR>
@@ -5050,7 +5050,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#distributionunstructured”>DistributionUnstructured</a></TD>
+    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#distributionunstructured">DistributionUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5060,7 +5060,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Endemic”>Term name: Endemic</A></TH></TR>
+<TR><TH colspan="2"><A name="Endemic">Term name: Endemic</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Endemic </TD>
 </TR>
@@ -5090,7 +5090,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#endemic”>Endemic</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#endemic">Endemic</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5100,7 +5100,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="EndemicTo”>Term name: EndemicTo</A></TH></TR>
+<TR><TH colspan="2"><A name="EndemicTo">Term name: EndemicTo</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/EndemicTo</TD>
 </TR>
@@ -5130,7 +5130,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/EndemicAtomizedClass#endemicto”>EndemicTo</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/EndemicAtomizedClass#endemicto">EndemicTo</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5139,7 +5139,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="EndemicIn”>Term name: EndemicIn</A></TH></TR>
+<TR><TH colspan="2"><A name="EndemicIn">Term name: EndemicIn</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/EndemicIn</TD>
 </TR>
@@ -5169,7 +5169,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/EndemicAtomizedClass#endemicin”>EndemicIn</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/EndemicAtomizedClass#endemicin">EndemicIn</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5178,7 +5178,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="EndemicUnstructured”>Term name: EndemicUnstructured</A></TH></TR>
+<TR><TH colspan="2"><A name="EndemicUnstructured">Term name: EndemicUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/EndemicUnstructured</TD>
 </TR>
@@ -5208,7 +5208,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/EndemicClass#endemicunstructured”>EndemicUnstructured</a></TD>
+    <TD><a href="https://github.com/pliniancore/documentation/wiki/EndemicClass#endemicunstructured">EndemicUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5258,7 +5258,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Territory”>Term name: Territory</A></TH></TR>
+<TR><TH colspan="2"><A name="Territory">Term name: Territory</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Territory </TD>
 </TR>
@@ -5287,7 +5287,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#territory”>Territory</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#territory">Territory</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5413,7 +5413,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="PopulationBiology”>Term name: PopulationBiology</A></TH></TR>
+<TR><TH colspan="2"><A name="PopulationBiology">Term name: PopulationBiology</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/PopulationBiology </TD>
 </TR>
@@ -5442,7 +5442,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#populationbiology”>PopulationBiology</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#populationbiology">PopulationBiology</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5452,7 +5452,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="AbundanceData”>Term name: AbundanceData</A></TH></TR>
+<TR><TH colspan="2"><A name="AbundanceData">Term name: AbundanceData</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/AbundanceData</TD>
 </TR>
@@ -5481,7 +5481,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#abundancedata”>AbundanceData</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#abundancedata">AbundanceData</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5490,7 +5490,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="DensityData”>Term name: DensityData</A></TH></TR>
+<TR><TH colspan="2"><A name="DensityData">Term name: DensityData</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/DensityData</TD>
 </TR>
@@ -5519,7 +5519,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#densitydata”>DensityData</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#densitydata">DensityData</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5528,7 +5528,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="PatternDistribution”>Term name: PatternDistribution</A></TH></TR>
+<TR><TH colspan="2"><A name="PatternDistribution">Term name: PatternDistribution</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/PatternDistribution</TD>
 </TR>
@@ -5557,7 +5557,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#patterndistribution”>PatternDistribution</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#patterndistribution">PatternDistribution</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5566,7 +5566,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Size”>Term name: Size</A></TH></TR>
+<TR><TH colspan="2"><A name="Size">Term name: Size</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Size</TD>
 </TR>
@@ -5595,7 +5595,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#size”>Size</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#size">Size</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5604,7 +5604,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="SexRatio”>Term name: SexRatio</A></TH></TR>
+<TR><TH colspan="2"><A name="SexRatio">Term name: SexRatio</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/SexRatio</TD>
 </TR>
@@ -5633,7 +5633,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#sexratio”>SexRatio</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#sexratio">SexRatio</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5642,7 +5642,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Fecundity”>Term name: Fecundity</A></TH></TR>
+<TR><TH colspan="2"><A name="Fecundity">Term name: Fecundity</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Fecundity</TD>
 </TR>
@@ -5671,7 +5671,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#fecundity”>Fecundity</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#fecundity">Fecundity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5680,7 +5680,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="MortalityRate”>Term name: MortalityRate</A></TH></TR>
+<TR><TH colspan="2"><A name="MortalityRate">Term name: MortalityRate</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/MortalityRate</TD>
 </TR>
@@ -5709,7 +5709,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#mortalityrate”>MortalityRate</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#mortalityrate">MortalityRate</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5720,7 +5720,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="BirthRate”>Term name: BirthRate</A></TH></TR>
+<TR><TH colspan="2"><A name="BirthRate">Term name: BirthRate</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/BirthRate</TD>
 </TR>
@@ -5749,7 +5749,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#birthrate”>BirthRate</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#birthrate">BirthRate</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5759,7 +5759,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="NumberIndividualsPerObservation”>Term name: NumberIndividualsPerObservation</A></TH></TR>
+<TR><TH colspan="2"><A name="NumberIndividualsPerObservation">Term name: NumberIndividualsPerObservation</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/NumberIndividualsPerObservation</TD>
 </TR>
@@ -5788,7 +5788,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#numberindividualsperobservation”>NumberIndividualsPerObservation</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#numberindividualsperobservation">NumberIndividualsPerObservation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5798,7 +5798,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="AverageDensity”>Term name: AverageDensity</A></TH></TR>
+<TR><TH colspan="2"><A name="AverageDensity">Term name: AverageDensity</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/AverageDensity</TD>
 </TR>
@@ -5827,7 +5827,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#averagedensity”>AverageDensity</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#averagedensity">AverageDensity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5836,7 +5836,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="PopulationTrend”>Term name: PopulationTrend</A></TH></TR>
+<TR><TH colspan="2"><A name="PopulationTrend">Term name: PopulationTrend</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/PopulationTrend</TD>
 </TR>
@@ -5865,7 +5865,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#populationtrend”>PopulationTrend</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#populationtrend">PopulationTrend</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5874,7 +5874,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Recruitment”>Term name: Recruitment</A></TH></TR>
+<TR><TH colspan="2"><A name="Recruitment">Term name: Recruitment</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Recruitment</TD>
 </TR>
@@ -5903,7 +5903,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#recruitment”>Recruitment</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#recruitment">Recruitment</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5913,7 +5913,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="PopulationGrowthRate”>Term name: PopulationGrowthRate</A></TH></TR>
+<TR><TH colspan="2"><A name="PopulationGrowthRate">Term name: PopulationGrowthRate</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/PopulationGrowthRate</TD>
 </TR>
@@ -5942,7 +5942,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#populationgrowthrate”>PopulationGrowthRate</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#populationgrowthrate">PopulationGrowthRate</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5951,7 +5951,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Emigration”>Term name: Emigration</A></TH></TR>
+<TR><TH colspan="2"><A name="Emigration">Term name: Emigration</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Emigration</TD>
 </TR>
@@ -5980,7 +5980,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#emigration”>Emigration</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#emigration">Emigration</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5989,7 +5989,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Immigration”>Term name: Immigration</A></TH></TR>
+<TR><TH colspan="2"><A name="Immigration">Term name: Immigration</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Immigration</TD>
 </TR>
@@ -6018,7 +6018,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#immigration”>Immigration</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#immigration">Immigration</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6027,7 +6027,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="DescriptionLifeStages”>Term name: DescriptionLifeStages</A></TH></TR>
+<TR><TH colspan="2"><A name="DescriptionLifeStages">Term name: DescriptionLifeStages</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/DescriptionLifeStages</TD>
 </TR>
@@ -6056,7 +6056,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#descriptionlifestages”>DescriptionLifeStages</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#descriptionlifestages">DescriptionLifeStages</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6066,7 +6066,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="ProportionIndividualsPerStageLife”>Term name: ProportionIndividualsPerStageLife</A></TH></TR>
+<TR><TH colspan="2"><A name="ProportionIndividualsPerStageLife">Term name: ProportionIndividualsPerStageLife</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ProportionIndividualsPerStageLife</TD>
 </TR>
@@ -6095,7 +6095,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#proportionindividualsperstagelife”>ProportionIndividualsPerStageLife</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#proportionindividualsperstagelife">ProportionIndividualsPerStageLife</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6105,7 +6105,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="CarryingCapacity”>Term name: CarryingCapacity</A></TH></TR>
+<TR><TH colspan="2"><A name="CarryingCapacity">Term name: CarryingCapacity</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/CarryingCapacity</TD>
 </TR>
@@ -6134,7 +6134,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#carryingcapacity”>CarryingCapacity</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#carryingcapacity">CarryingCapacity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6182,7 +6182,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="ThreatStatus”>Term name: ThreatStatus</A></TH></TR>
+<TR><TH colspan="2"><A name="ThreatStatus">Term name: ThreatStatus</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ThreatStatus </TD>
 </TR>
@@ -6211,7 +6211,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#threatstatus”>ThreatStatus</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#threatstatus">ThreatStatus</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6378,7 +6378,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="DirectThreats”>Term name: DirectThreats</A></TH></TR>
+<TR><TH colspan="2"><A name="DirectThreats">Term name: DirectThreats</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/DirectThreats </TD>
 </TR>
@@ -6407,7 +6407,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#directthreats”>DirectThreats</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#directthreats">DirectThreats</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6456,7 +6456,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Legislation”>Term name: Legislation</A></TH></TR>
+<TR><TH colspan="2"><A name="Legislation">Term name: Legislation</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Legislation </TD>
 </TR>
@@ -6485,7 +6485,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#legislation”>Legislation</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#legislation">Legislation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6494,7 +6494,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="LegislationName”>Term name: LegislationName</A></TH></TR>
+<TR><TH colspan="2"><A name="LegislationName">Term name: LegislationName</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/LegislationName </TD>
 </TR>
@@ -6523,7 +6523,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#legislationname”>LegislationName</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#legislationname">LegislationName</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6533,7 +6533,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="ProtectionLegalStatus”>Term name: ProtectionLegalStatus</A></TH></TR>
+<TR><TH colspan="2"><A name="ProtectionLegalStatus">Term name: ProtectionLegalStatus</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ProtectionLegalStatus </TD>
 </TR>
@@ -6562,7 +6562,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#protectionlegalstatus”>ProtectionLegalStatus</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#protectionlegalstatus">ProtectionLegalStatus</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6572,7 +6572,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="LegislationRead”>Term name: LegislationRead</A></TH></TR>
+<TR><TH colspan="2"><A name="LegislationRead">Term name: LegislationRead</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/LegislationRead</TD>
 </TR>
@@ -6601,7 +6601,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#legislationread”>LegislationRead</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#legislationread">LegislationRead</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6611,7 +6611,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Status”>Term name: Status</A></TH></TR>
+<TR><TH colspan="2"><A name="Status">Term name: Status</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/LegislationRead</TD>
 </TR>
@@ -6640,7 +6640,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#status”>Status</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#status">Status</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6650,7 +6650,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Type”>Term name: Type</A></TH></TR>
+<TR><TH colspan="2"><A name="Type">Term name: Type</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Type</TD>
 </TR>
@@ -6679,7 +6679,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#type”>Type</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#type">Type</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6689,7 +6689,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Norm”>Term name: Norm</A></TH></TR>
+<TR><TH colspan="2"><A name="Norm">Term name: Norm</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Norm</TD>
 </TR>
@@ -6718,7 +6718,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#norm”>Norm</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#norm">Norm</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6727,7 +6727,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="AppliesTo”>Term name: AppliesTo</A></TH></TR>
+<TR><TH colspan="2"><A name="AppliesTo">Term name: AppliesTo</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/AppliesTo</TD>
 </TR>
@@ -6743,7 +6743,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/DistributionClass”>purl.org/pliniancore/classes/DistributionClass</a>
+    	<a href="https://purl.org/pliniancore/classes/DistributionClass">purl.org/pliniancore/classes/DistributionClass</a>
     </TD>
 </TR>
 <TR>
@@ -6756,7 +6756,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#appliesto”>AppliesTo</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#appliesto">AppliesTo</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6805,7 +6805,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="DemographyAndThreatUnstructured”>Term name: ThreatStatusUnstructured</A></TH></TR>
+<TR><TH colspan="2"><A name="DemographyAndThreatUnstructured">Term name: ThreatStatusUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/DemographyAndThreatUnstructured </TD>
 </TR>
@@ -6834,7 +6834,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#demographyandthreatunstructured”>ThreatStatusUnstructured</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#demographyandthreatunstructured">ThreatStatusUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6844,7 +6844,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Uses”>Term name: Uses</A></TH></TR>
+<TR><TH colspan="2"><A name="Uses">Term name: Uses</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Uses </TD>
 </TR>
@@ -6860,7 +6860,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/UsesClass”>purl.org/pliniancore/classes/UsesClass</a>
+    	<a href="https://purl.org/pliniancore/classes/UsesClass">purl.org/pliniancore/classes/UsesClass</a>
     </TD>
 </TR>
 <TR>
@@ -6873,7 +6873,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass#uses”>Uses</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass#uses">Uses</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6883,7 +6883,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="SourceOfInformation”>Term name: SourceOfInformation</A></TH></TR>
+<TR><TH colspan="2"><A name="SourceOfInformation">Term name: SourceOfInformation</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/SourceOfInformation</TD>
 </TR>
@@ -6899,7 +6899,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/ReferenceClass”>purl.org/pliniancore/classes/ReferenceClass</a>
+    	<a href="https://purl.org/pliniancore/classes/ReferenceClass">purl.org/pliniancore/classes/ReferenceClass</a>
     </TD>
 </TR>
 <TR>
@@ -6907,12 +6907,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>Where does the observation come from? Reference citations should be given. Where appropriate, voucher specimen details should be provided (collector, number, date, herbarium) as well as details of the recorded informant (name, gender, approximate age, occupation, ethnic identity, locality and spoken language).</TD>
 </TR>
 <TR>
-    <TD>Comments:<a href="http://www.kew.org/tdwguses/”>Acc. TDWG Economic Botany</a></TD>
+    <TD>Comments:<a href="http://www.kew.org/tdwguses/">Acc. TDWG Economic Botany</a></TD>
     <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#SourceOfInformation”>SourceOfInformation</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#SourceOfInformation">SourceOfInformation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6921,7 +6921,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Use-Value”>Term name: Use-Value</A></TH></TR>
+<TR><TH colspan="2"><A name="Use-Value">Term name: Use-Value</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Use-Value</TD>
 </TR>
@@ -6937,7 +6937,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -6945,12 +6945,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>What is the plant used for, or what negative values does it have. e.g. weeds affecting food production, poisons, environmental uses,...</TD>
 </TR>
 <TR>
-    <TD>Comments:<a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm”>Acc. TDWG Economic Botany</a></TD>
+    <TD>Comments:<a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
     <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#use-value”>Use-Value</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#use-value">Use-Value</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6960,7 +6960,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="PartUsed”>Term name: PartUsed</A></TH></TR>
+<TR><TH colspan="2"><A name="PartUsed">Term name: PartUsed</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/PartUsed</TD>
 </TR>
@@ -6976,7 +6976,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -6984,12 +6984,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>Specific plant parts used. e.g. Entire plant, galls, seeds, bark,...</TD>
 </TR>
 <TR>
-    <TD>Comments:<a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm”>Acc. TDWG Economic Botany</a></TD>
+    <TD>Comments:<a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
     <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#partused”>PartUsed</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#partused">PartUsed</a></TD>
 </TR>
 </tbody>
 </table>
@@ -6998,7 +6998,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Users”>Term name: Users</A></TH></TR>
+<TR><TH colspan="2"><A name="Users">Term name: Users</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Users</TD>
 </TR>
@@ -7014,7 +7014,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7027,7 +7027,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#users”>Users</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#users">Users</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7036,7 +7036,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Organisms”>Term name: Organisms</A></TH></TR>
+<TR><TH colspan="2"><A name="Organisms">Term name: Organisms</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Organisms</TD>
 </TR>
@@ -7052,7 +7052,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7065,7 +7065,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#organisms”>Organisms</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#organisms">Organisms</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7074,7 +7074,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="VernacularNameUseAnnotations”>Term name: VernacularNameUseAnnotations</A></TH></TR>
+<TR><TH colspan="2"><A name="VernacularNameUseAnnotations">Term name: VernacularNameUseAnnotations</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/VernacularNameUseAnnotations</TD>
 </TR>
@@ -7090,7 +7090,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7103,7 +7103,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#vernacularnameuseannotations”>VernacularNameUseAnnotations</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#vernacularnameuseannotations">VernacularNameUseAnnotations</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7113,7 +7113,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="ProductionDetails”>Term name: ProductionDetails</A></TH></TR>
+<TR><TH colspan="2"><A name="ProductionDetails">Term name: ProductionDetails</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ProductionDetails</TD>
 </TR>
@@ -7129,7 +7129,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7142,7 +7142,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#productiondetails”>ProductionDetails</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#productiondetails">ProductionDetails</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7152,7 +7152,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="MeansOfApplication-Administration”>Term name: MeansOfApplication-Administration</A></TH></TR>
+<TR><TH colspan="2"><A name="MeansOfApplication-Administration">Term name: MeansOfApplication-Administration</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/MeansOfApplication-Administration</TD>
 </TR>
@@ -7168,7 +7168,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7181,7 +7181,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#meansofapplication-administration”>MeansOfApplication-Administration</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#meansofapplication-administration">MeansOfApplication-Administration</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7191,7 +7191,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="SeasonOfAvailability-Use”>Term name: SeasonOfAvailability-Use</A></TH></TR>
+<TR><TH colspan="2"><A name="SeasonOfAvailability-Use">Term name: SeasonOfAvailability-Use</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/SeasonOfAvailability-Use</TD>
 </TR>
@@ -7207,7 +7207,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7220,7 +7220,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#seasonofavailability-use”>SeasonOfAvailability-Use</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#seasonofavailability-use">SeasonOfAvailability-Use</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7229,7 +7229,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Conservation-ExplotationData”>Term name: Conservation-ExplotationData</A></TH></TR>
+<TR><TH colspan="2"><A name="Conservation-ExplotationData">Term name: Conservation-ExplotationData</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Conservation-ExplotationData</TD>
 </TR>
@@ -7245,7 +7245,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7258,7 +7258,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#conservation-explotationData”>Conservation-ExplotationData</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#conservation-explotationData">Conservation-ExplotationData</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7268,7 +7268,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="UseTypeAtomized”>Term name: UseTypeAtomized</A></TH></TR>
+<TR><TH colspan="2"><A name="UseTypeAtomized">Term name: UseTypeAtomized</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/UseTypeAtomized</TD>
 </TR>
@@ -7284,7 +7284,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7297,7 +7297,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#usetypeatomized”>UseTypeAtomized</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#usetypeatomized">UseTypeAtomized</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7307,7 +7307,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Economics”>Term name: Economics</A></TH></TR>
+<TR><TH colspan="2"><A name="Economics">Term name: Economics</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Economics</TD>
 </TR>
@@ -7323,7 +7323,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7336,7 +7336,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#economics”>Economics</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#economics">Economics</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7345,7 +7345,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="RatingPopularity”>Term name: RatingPopularity</A></TH></TR>
+<TR><TH colspan="2"><A name="RatingPopularity">Term name: RatingPopularity</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/RatingPopularity</TD>
 </TR>
@@ -7361,7 +7361,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7374,7 +7374,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#ratingpopularity”>RatingPopularity</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#ratingpopularity">RatingPopularity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7382,7 +7382,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <BR>
 
 
-<TR><TH colspan="2"><A name="Properties”>Term name: Properties</A></TH></TR>
+<TR><TH colspan="2"><A name="Properties">Term name: Properties</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Properties</TD>
 </TR>
@@ -7398,7 +7398,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7411,7 +7411,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#properties”>Properties</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#properties">Properties</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7420,7 +7420,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <BR>
 
 
-<TR><TH colspan="2"><A name="Potential”>Term name: Potential</A></TH></TR>
+<TR><TH colspan="2"><A name="Potential">Term name: Potential</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Potential</TD>
 </TR>
@@ -7436,7 +7436,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7449,7 +7449,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#potential”>Potential</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#potential">Potential</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7458,7 +7458,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <BR>
 
 
-<TR><TH colspan="2"><A name="UseNotes”>Term name: UseNotes</A></TH></TR>
+<TR><TH colspan="2"><A name="UseNotes">Term name: UseNotes</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/UseNotes</TD>
 </TR>
@@ -7474,7 +7474,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7487,7 +7487,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#usenotes”>UseNotes</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#usenotes">UseNotes</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7497,7 +7497,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="UsesUnstructured”>Term name: UsesUnstructured</A></TH></TR>
+<TR><TH colspan="2"><A name="UsesUnstructured">Term name: UsesUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/UsesUnstructured </TD>
 </TR>
@@ -7513,7 +7513,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7526,7 +7526,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/UsesClass#usesunstructured”>UsesUnstructured</a></TD>
+    <TD><a href="https://github.com/pliniancore/documentation/wiki/UsesClass#usesunstructured">UsesUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7538,7 +7538,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="ManagementAndConservation”>Term name: ManagementAndConservation</A></TH></TR>
+<TR><TH colspan="2"><A name="ManagementAndConservation">Term name: ManagementAndConservation</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ManagementAndConservation </TD>
 </TR>
@@ -7554,7 +7554,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/ManagementAndConservationClass”>purl.org/pliniancore/classes/ManagementAndConservationClass</a>
+    	<a href="https://purl.org/pliniancore/classes/ManagementAndConservationClass">purl.org/pliniancore/classes/ManagementAndConservationClass</a>
     </TD>
 </TR>
 <TR>
@@ -7567,7 +7567,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass#managementandconservation”>ManagementAndConservation</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass#managementandconservation">ManagementAndConservation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7576,7 +7576,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <BR>
 
 
-<TR><TH colspan="2"><A name="Objectives”>Term name: Objectives</A></TH></TR>
+<TR><TH colspan="2"><A name="Objectives">Term name: Objectives</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Objectives</TD>
 </TR>
@@ -7592,7 +7592,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7605,7 +7605,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#objectives”>Objectives</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#objectives">Objectives</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7614,7 +7614,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <BR>
 
 
-<TR><TH colspan="2"><A name="ManagementPlan”>Term name: ManagementPlan</A></TH></TR>
+<TR><TH colspan="2"><A name="ManagementPlan">Term name: ManagementPlan</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ManagementPlan</TD>
 </TR>
@@ -7630,7 +7630,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7643,7 +7643,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#managementplan”>ManagementPlan</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#managementplan">ManagementPlan</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7651,7 +7651,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <BR>
 
 
-<TR><TH colspan="2"><A name="Actions”>Term name: Actions</A></TH></TR>
+<TR><TH colspan="2"><A name="Actions">Term name: Actions</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Actions</TD>
 </TR>
@@ -7667,7 +7667,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7680,7 +7680,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#actions”>Actions</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#actions">Actions</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7688,7 +7688,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <BR>
 
 
-<TR><TH colspan="2"><A name="HumanAndEnvironmentalrelevance”>Term name: HumanAndEnvironmentalrelevance</A></TH></TR>
+<TR><TH colspan="2"><A name="HumanAndEnvironmentalrelevance">Term name: HumanAndEnvironmentalrelevance</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/HumanAndEnvironmentalrelevance</TD>
 </TR>
@@ -7704,7 +7704,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7717,7 +7717,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#HumanAndEnvironmentalrelevance”>humanandenvironmentalrelevance</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#HumanAndEnvironmentalrelevance">humanandenvironmentalrelevance</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7727,7 +7727,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="ManagementAndConservationUnstructured”>Term name: ManagementAndConservationUnstructured</A></TH></TR>
+<TR><TH colspan="2"><A name="ManagementAndConservationUnstructured">Term name: ManagementAndConservationUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ManagementAndConservationUnstructured</TD>
 </TR>
@@ -7743,7 +7743,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString”>purl.org/pliniancore/classes/NormalString</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7756,7 +7756,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/ManagementAndConservationClass#ManagementAndConservationUnstructured”>ManagementAndConservationUnstructured</a></TD>
+    <TD><a href="https://github.com/pliniancore/documentation/wiki/ManagementAndConservationClass#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7765,7 +7765,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="UsesManagementAndConservationUnstructured”>Term name: UsesManagementAndConservationUnstructured</A></TH></TR>
+<TR><TH colspan="2"><A name="UsesManagementAndConservationUnstructured">Term name: UsesManagementAndConservationUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/UsesManagementAndConservationUnstructured </TD>
 </TR>
@@ -7794,7 +7794,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass#usesmanagementandconservationunstructured”>UsesManagementAndConservationUnstructured</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass#usesmanagementandconservationunstructured">UsesManagementAndConservationUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
