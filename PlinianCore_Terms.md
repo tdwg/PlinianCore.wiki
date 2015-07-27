@@ -1645,8 +1645,8 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Synonyms element in text block format.</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Synonyms element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -1707,7 +1707,7 @@
     <TD>purl.org/pliniancore/terms/Name </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNames]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomized]]<B>></B> Name </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B> > </B>  [[CommonNames|CommonNamesClass]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomizedClass]] <B>></B> Name </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -1722,11 +1722,11 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: The name of the common name. e.g. Polar Bear</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>The name of the common name. e.g. Polar Bear</TD>
 </TR>
 <TR>
-    <TD>Comment: </TD>
+    <TD>Comment:</TD>
     <TD></TD>
 </TR>
 <TR>
@@ -1745,7 +1745,7 @@
     <TD>purl.org/pliniancore/terms/Language </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNames]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomized]]<B>></B> Language </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNamesClass]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomizedClass]] <B>></B> Language </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1760,12 +1760,12 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile. e.g. spa, eng,...</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile. e.g. spa, eng,...</TD>
 </TR>
 <TR>
-    <TD>Comment: Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v1">http://links.gbif.org/gbif_metadata_profile_guide_en_v1</a></TD>
-    <TD></TD>
+    <TD>Comment:</TD>
+    <TD>Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v1">http://links.gbif.org/gbif_metadata_profile_guide_en_v1</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -1784,7 +1784,7 @@
     <TD>purl.org/pliniancore/terms/UsedIn </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNames]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomized]]<B>></B> UsedIn </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNamesClass]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomizedClass]] <B>></B> UsedIn </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1799,8 +1799,8 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Location where de common name is used.</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Location where de common name is used.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -1822,7 +1822,7 @@
     <TD>purl.org/pliniancore/terms/UsedBy </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNames]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomized]]<B>></B> UsedBy </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNamesClass]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomizedClass]] <B>></B> UsedBy </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1837,9 +1837,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Sometimes names used by one group of people are adopted by another.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Sometimes names used by one group of people are adopted by another.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -1861,7 +1861,7 @@
     <TD>purl.org/pliniancore/terms/CommonNamesUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNames]]  <B>></B>  CommonNamesUnstructured </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNamesClass]]  <B>></B>  CommonNamesUnstructured </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -1876,9 +1876,8 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: CommonNames element in text block format.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>CommonNames element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
