@@ -43,7 +43,7 @@
   > (<a href="#Migratory">Migratory</a>) > <a href="#Casues">Causes</a> | <a href="#patterns">Patterns</a> | <a href="#Routes">Routes</a> <a href="#Season">Season</a> | <a href="#MigratoryUnstructured">MigratoryUnstructured</a><br>
   > (<a href="#EcologicalSignificance">EcologicalSignificance</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#EcologicalSignificanceUnstructured"> EcologicalSignificanceUnstructured</a><br>
   > (<a href="#MiscDetails">MiscDetails</a>)<br>
-  > (<a href="#EnviromentalEnvelope">EnviromentalEnvelope</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#EnviromentalEnvelopeUnstructured"> EnviromentalEnvelopeUnstructured</a><br>
+  > (<a href="#EnvironmentalEnvelope">EnvironmentalEnvelope</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#EnvironmentalEnvelopeUnstructured"> EnvironmentalEnvelopeUnstructured</a><br>
   > <a href="#NaturalHistoryUnstructured">NaturalHistoryUnstructured</a><br>
 
 
@@ -3450,7 +3450,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="StructureDispersed">Term name: StructureDispersed</A></TH></TR> 
 <TR><TD>Identifier:</TD>
-    <TD>pi</TD>
+    <TD>purl.org/pliniancore/terms/StructureDispersed</TD>
 </TR>
 <TR><TD>Source:</TD>
         <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal|DispersalClass]] <B>></B> [[DispersalAtomized|DispersalAtomizedClass]] <B>></B> StructureDispersed</TD>
@@ -3607,7 +3607,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/BehaviorUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Behavior|Behavior]] <B>></B> BehaviorUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Behavior|BehaviorClass]] <B>></B> BehaviorUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -3622,9 +3622,9 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Behavior element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Behavior element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3686,7 +3686,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/InteractionSpecies</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Interactions|Interactions]] <B>></B> [[InteractionAtomized|InteractionAtomized]] <B>></B> InteractionSpecies</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Interactions|InteractionsClass]] <B>></B> [[InteractionAtomized|InteractionAtomizedClass]] <B>></B> InteractionSpecies</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3701,9 +3701,9 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
+    <TD>Definition:</TD>
     <TD>Information category concerning relations between resources (instances or records, such as Occurrences, Taxa, Locations, Events,...).
 </TD>
-    <TD></TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3725,7 +3725,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/InteractionSpeciesType</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Interactions|Interactions]] <B>></B> [[InteractionAtomized|InteractionAtomized]] <B>></B> InteractionSpeciesType</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Interactions|InteractionsClass]] <B>></B> [[InteractionAtomized|InteractionAtomizedClass]] <B>></B> InteractionSpeciesType</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3740,9 +3740,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>String with the interaction type. A controlled vocabulary is recommended.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>String with the interaction type. A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3762,10 +3761,10 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="InteractionUnstructured">Term name: InteractionUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/InteractionUnstructured </TD>
+    <TD>purl.org/pliniancore/terms/InteractionUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Interactions|Interactions]] <B>></B> InteractionUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Interactions|InteractionsClass]] <B>></B> InteractionUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -3780,9 +3779,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Interactions element in text block format.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Interactions element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3859,9 +3857,9 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: MolecularData element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>MolecularData element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3924,7 +3922,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Causes</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|Migratory]] <B>></B> [[MigratoryAtomized| MigratoryAtomized]] <B>></B> Causes</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|MigratoryClass]] <B>></B> [[MigratoryAtomized| MigratoryAtomizedClass]] <B>></B> Causes</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3963,7 +3961,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Patters</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|Migratory]] <B>></B> [[MigratoryAtomized| MigratoryAtomized]] <B>></B> Patters</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|MigratoryClass]] <B>></B> [[MigratoryAtomized| MigratoryAtomizedClass]] <B>></B> Patters</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -4001,7 +3999,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Routes</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|Migratory]] <B>></B> [[MigratoryAtomized| MigratoryAtomized]] <B>></B> Routes</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|MigratoryClass]] <B>></B> [[MigratoryAtomized| MigratoryAtomizedClass]] <B>></B> Routes</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -4016,9 +4014,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Trajectory followed by the species.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Trajectory followed by the species.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -4040,7 +4037,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Season</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|Migratory]] <B>></B> [[MigratoryAtomized| MigratoryAtomized]] <B>></B> Season</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|MigratoryClass]] <B>></B> [[MigratoryAtomized|MigratoryAtomizedClass]] <B>></B> Season</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -4055,9 +4052,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Season in which a species migrates.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Season in which a species migrates.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -4079,7 +4075,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/MigratoryUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|Migratory]] <B>></B> MigratoryUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|MigratoryClass]] <B>></B> MigratoryUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -4094,9 +4090,9 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Migratory element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Migratory element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -4157,7 +4153,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/EcologicalSignificanceUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[EcologicalSignificance|EcologicalSignificance]] <B>></B> EcologicalSignificanceUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[EcologicalSignificance|EcologicalSignificanceClass]] <B>></B> EcologicalSignificanceUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -4172,9 +4168,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: EcologicalSignificance element in text block format.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>EcologicalSignificance element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -4235,7 +4230,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/EnvironmentalEnvelopeUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[EnvironmentalEnvelope|EnvironmentalEnvelope]] <B>></B> EnvironmentalEnvelopeUnstructured </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[EnvironmentalEnvelope|EnvironmentalEnvelopeClass]] <B>></B> EnvironmentalEnvelopeUnstructured </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -4250,9 +4245,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: EnvironmentalEnvelope element in text block format.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>EnvironmentalEnvelope element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -4289,9 +4283,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: NaturalHistory element in text block format.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>NaturalHistory element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
