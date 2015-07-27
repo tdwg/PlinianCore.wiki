@@ -1607,8 +1607,8 @@
     </TD>
 </TR>
 <TR>
+    <TD>Definition:</TD>
     <TD>This is equivalent and probably replaceable by dc:nomenclaturalStatus http://rs.tdwg.org/dwc/terms/index.htm#nomenclaturalStatus</TD>
-    <TD></TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
