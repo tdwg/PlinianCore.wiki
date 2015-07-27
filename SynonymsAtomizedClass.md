@@ -19,7 +19,7 @@ Different names for this taxon.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)  
 
-> This is equivalent and probably replaceable by dc:nomenclarturalStatus http://rs.tdwg.org/dwc/terms/index.htm#nomenclaturalStatus
+> This is equivalent and probably replaceable by dc:nomenclaturalStatus http://rs.tdwg.org/dwc/terms/index.htm#nomenclaturalStatus
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
