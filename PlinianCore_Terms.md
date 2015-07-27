@@ -2784,7 +2784,7 @@
     <TD>purl.org/pliniancore/terms/LifeFormUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[LifeForm|LifeForm]] <B>></B> LifeFormUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[LifeForm|LifeFormClass]] <B>></B> LifeFormUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -2799,9 +2799,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: LifeForm element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>LifeForm element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
