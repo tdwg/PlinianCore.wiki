@@ -31,9 +31,9 @@
 
 
   <h3><a href="#NaturalHistory">Natural History</a></h3>
-  > (<a href="#LifeForm">LifeForm</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#LifeFormUnstructured">LifeFormUnstructured</a>
-  > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#LifeCycle Unstructured">LifeCycleUnstructured</a>
-  > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a>
+  > (<a href="#LifeForm">LifeForm</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#LifeFormUnstructured">LifeFormUnstructured</a><br>
+  > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#LifeCycle Unstructured">LifeCycleUnstructured</a><br>
+  > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a><br>
   > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCycleUnstructured">AnnualcycleUnstructured</a> <br>
   > (<a href="#Feeding">Feeding</a>) > <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
   > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Type">Type</a> | <a href="#structuredDispersed">structuredDispersed</a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
