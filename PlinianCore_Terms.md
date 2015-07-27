@@ -36,7 +36,7 @@
   > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a><br>
   > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCyclesUnstructured">AnnualCyclesUnstructured</a> <br>
   > (<a href="#Feeding">Feeding</a>) > <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
-  > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Type">Type</a> | <a href="#structuredDispersed">structuredDispersed</a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
+  > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Dispersal-Type">Type</a> | <a href=“#StructuredDispersed">StructuredDispersed</a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
   > (<a href="#Behavior">Behavior</a>) > <a href="#MeassurementOrFact">MeassurementOrFact </a> | <a href="#BehaviorUnstructured">BehaviorUnstructured</a> <br> 
   > (<a href="#Interactions">Interactions</a>) > <a href="#InteractionSpecies">InteractionSpecies</a> | <a href="#InteractionSpeciesType">InteractionSpeciesType</a> | <a href="#InteractionUnstructured">InteractionUnstructured</a><br>
   > (<a href="#MolecularData">MolecularData</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#MolecularDataUnstructured">MolecularDataUnstructured</a><br>
@@ -3377,7 +3377,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Purpose</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal|Dispersal]] <B>></B> [[DispersalAtomized|DIspersalAtomized]] <B>></B> Purpose</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal|DispersalClass]] <B>></B> [[DispersalAtomized|DispersalAtomizedClass]] <B>></B> Purpose</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3392,9 +3392,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Makes reference to any data being measured.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Makes reference to any data being measured.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3411,12 +3410,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Type">Term name: Type</A></TH></TR>
+<TR><TH colspan="2"><A name="Dispersal-Type">Term name: Type</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Type</TD>
+    <TD>purl.org/pliniancore/terms/Dispersal-Type</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal|Dispersal]] <B>></B> [[DispersalAtomized|DIspersalAtomized]] <B>></B> Type</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal|DispersalClass]] <B>></B> [[DispersalAtomized|DispersalAtomizedClass]] <B>></B> Type</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3452,10 +3451,10 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="StructureDispersed">Term name: StructureDispersed</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/StructureDispersed</TD>
+    <TD>pi</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal|Dispersal]] <B>></B> [[DispersalAtomized|DIspersalAtomized]] <B>></B> StructureDispersed</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal|DispersalClass]] <B>></B> [[DispersalAtomized|DispersalAtomizedClass]] <B>></B> StructureDispersed</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3470,9 +3469,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>A controlled vocabulary is recommended. e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals
-</TD>
-    <TD></TD>
+    <TD>Definition: </TD>
+    <TD>A controlled vocabulary is recommended. e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3494,7 +3492,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Distance</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal|Dispersal]] <B>></B> [[DispersalAtomized|DIspersalAtomized]] <B>></B> Distance</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal|DispersalClass]] <B>></B> [[DispersalAtomized|DispersalAtomizedClass]] <B>></B> Distance</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3509,9 +3507,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Dispersal distance. e.g. 450 m
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Dispersal distance. e.g. 450 m</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -3533,7 +3530,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/DispersalUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal| Dispersal]] <B>></B> DispersalUnstructured </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Dispersal| DispersalClass]] <B>></B> DispersalUnstructured </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -3548,9 +3545,9 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Dispersal element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Dispersal element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
