@@ -3153,9 +3153,9 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
     </TD>
 </TR>
 <TR>
-    <TD>Definition: AnnualCycles element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>AnnualCycles element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
