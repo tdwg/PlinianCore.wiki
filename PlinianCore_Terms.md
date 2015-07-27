@@ -608,7 +608,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="http://www.w3.org/TR/xmlschema-2/#string">xs:string</a>
+    <a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -799,7 +799,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="http://www.w3.org/TR/xmlschema-2/#string">xs:string</a>
+    <a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -875,7 +875,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="http://www.w3.org/TR/xmlschema-2/#string">xs:string</a>
+    <a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -913,7 +913,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="http://www.w3.org/TR/xmlschema-2/#string">xs:string</a>
+    <a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -1029,7 +1029,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="http://www.w3.org/TR/xmlschema-2/#string">xs:string</a>
+    <a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -1067,7 +1067,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="http://www.w3.org/TR/xmlschema-2/#string">xs:string</a>
+    <a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -7799,3 +7799,5 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
+
+
