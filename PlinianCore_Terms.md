@@ -2437,7 +2437,7 @@
     <TD>purl.org/pliniancore/terms/DetailUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B> MiscDetails <B>></B>  DetailUnstructured </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B> [MiscDetails|MiscDetailsClass] <B>></B>  DetailUnstructured </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -2452,9 +2452,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: MiscDetail element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>MiscDetail element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2490,9 +2490,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: NomenclatureAndClassification element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>NomenclatureAndClassification element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2529,9 +2529,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Brief description, presented in a simple technical language, to distinguish the species from other close or similar ones.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Brief description, presented in a simple technical language, to distinguish the species from other close or similar ones.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2606,9 +2606,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: FullDescription element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>FullDescription element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2644,9 +2644,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Tool for the identification of organisms, comprising a series of steps, each of which represents a question about one or more characters of the organism. Each step offers multiple alternatives, choosing one of them will lead us to the next step until reaching, finally, the name of the organism. Most of the keys only offer two alternatives, the so called dichotomous keys. A taxon can include an identification key for the subordinate taxa. e.g. The register of a genre will include the keys of the species shown in this genre, and the register of a species will include the keys of infraspecific ranks (in the case of plants: subspecies, variety, forms...).
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Tool for the identification of organisms, comprising a series of steps, each of which represents a question about one or more characters of the organism. Each step offers multiple alternatives, choosing one of them will lead us to the next step until reaching, finally, the name of the organism. Most of the keys only offer two alternatives, the so called dichotomous keys. A taxon can include an identification key for the subordinate taxa. e.g. The register of a genre will include the keys of the species shown in this genre, and the register of a species will include the keys of infraspecific ranks (in the case of plants: subspecies, variety, forms...).</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2668,7 +2668,7 @@
     <TD>purl.org/pliniancore/terms/Keys</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[TaxonomicDescription|TaxonomicDescription]]  <B>></B> IdentificationKeys  <B>></B> Keys </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[TaxonomicDescription|TaxonomicDescription]]  <B>></B> [[IdentificationKeys | IdentificationKeysClass]] <B>></B> Keys </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -2683,9 +2683,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Dichotomic or multi-entrance keys. e.g. In plants: subspecies, varieties, forms
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Dichotomic or multi-entrance keys. e.g. In plants: subspecies, varieties, forms</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2721,9 +2721,9 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: TaxonomicDescription element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>TaxonomicDescription element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -2745,7 +2745,7 @@
     <TD>purl.org/pliniancore/terms/LifeForm</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B>LifeForm</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> LifeForm</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
