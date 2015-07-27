@@ -689,7 +689,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A single citation for use when citing the dataset.</TD>
+    <TD>A single citation for use when citing the dataset. e.g. http://www.researchgate.net/publication/28271701_Sobre_la_presencia_de_Callithamnion_sepositum_%28Ceramiales_Rhodophyta%29_en_las_costas_de_la_Pennsula_Ibrica</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -765,7 +765,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The URI of an icon/logo symbolizing the project.</TD>
+    <TD>The URI of an icon/logo symbolizing the project. e.g. http://www.unex.es/theme/nuevo_tema/common/images/logo_60.png</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -804,7 +804,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A unique identifier inside the database, for the species record. e.g: 1254</TD>
+    <TD>A unique identifier inside the database, for the species record. e.g: "8fa58e08-08de-4ac1-b69c-1235340b7001", "32567", "http://species.gbif.org/abies_alba_1753", "urn:lsid:gbif.org:usages:32567"</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -952,7 +952,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://www.loc.gov/standards/iso639-2/php/code_list.php">ISO 639-2</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
@@ -1132,7 +1132,7 @@
     <TD>purl.org/pliniancore/terms/Major </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|Version]] <B>></B> Major </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[RecordMetadata|RecordMetadata]] <B>></B>  [[Version|VersionClass]] <B>></B> Major </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
