@@ -3217,7 +3217,7 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
     <TD>purl.org/pliniancore/terms/Strategy</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|Feeding]] <B>></B> [[FeedingAtomized|FeedingAtomized]] <B>></B> Strategy</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> Strategy</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3232,19 +3232,18 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Tactic used to obtain energy or nutrients. A controlled vocabulary is recommended. e.g. Chemosynthetic organisms,Photosynthetic organisms,Parasites,Decomposers,Suspension feeders,Substrate feeders, Grazers,Fluid-feeders,Predators...
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Tactic used to obtain energy or nutrients. A controlled vocabulary is recommended. e.g. Chemosynthetic organisms,Photosynthetic organisms,Parasites,Decomposers,Suspension feeders,Substrate feeders, Grazers,Fluid-feeders,Predators...</TD>
 </TR>
 <TR>
-    <TD>Comment: References::
-
+    <TD>Comment: </TD>
+    <TD>References:
 Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA. 
 Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: http://dicciomed.eusal.es. Fecha de consulta 15/08/2012.
 Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.
 Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión Nacional para el Conocimiento y Uso de la Biodiversidad.
 Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.</TD>
-    <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -3259,10 +3258,10 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="StrategyRemarks">Term name: StrategyRemarks</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/StrategyRemarks </TD>
+    <TD>purl.org/pliniancore/terms/StrategyRemarks</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|Feeding]] <B>></B> [[FeedingAtomized|FeedingAtomized]] <B>></B> StrategyRemarks </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> StrategyRemarks </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3277,9 +3276,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Information notes about specific feeding strategies.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Information notes about specific feeding strategies.</TD>
 </TR>
 <TR>
     <TD></TD>
@@ -3298,10 +3296,10 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="FeedingUnstructured">Term name: FeedingUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/FeedingUnstructured </TD>
+    <TD>purl.org/pliniancore/terms/FeedingUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|Feeding]] <B>></B> FeedingUnstructured </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> FeedingUnstructured </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -3316,9 +3314,9 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Feeding element in text block format.
+    <TD>Definition: 
 </TD>
-    <TD></TD>
+    <TD>Feeding element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
