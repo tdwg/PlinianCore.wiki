@@ -1569,12 +1569,12 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: NULL</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Scientific name of the synonym.</TD>
 </TR>
 <TR>
-    <TD>Comment: <a href="http://www.tdwg.org/schemas/tcs/1.01">http://www.tdwg.org/schemas/tcs/1.01</a></TD>
-    <TD></TD>
+    <TD>Comment:</TD>
+    <TD><a href="http://www.tdwg.org/schemas/tcs/1.01">http://www.tdwg.org/schemas/tcs/1.01</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
