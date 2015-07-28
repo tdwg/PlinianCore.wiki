@@ -49,7 +49,7 @@
 
 
   <h3><a href="#Invasiveness">Invasiveness</a></h3>
-  > <a href="#gisin-origin">origin</a> | <a href=“#gisin:presence">presence</a> | <a href="#gisin:persistence">persistence</a> | <a href="#gisin:distribution">distribution</a> | <a href="#gisin:harmful">harmful</a> | <a href="#gisin:modified">modified</a> | <a href="#gisin:startValidDate">startValidDate</a> | <a href="#gisin:endValidDate">endValidDate</a> | <a href="#gisin:countryCode">countryCode</a> | <a href="#gisin:stateProvince">stateProvince</a> | <a href="#gisin:county">county</a> | <a href="#gisin:localityName">localityName</a> | <a href="#gisin:language">language</a> | <a href="#gisin:citation">citation</a> | <a href="#gisin:abundance">abundance</a> | <a href="#gisin:trend">trend</a> | <a href="#gisin:rateOfSpread">rateOfSpread</a> | <a href="#gisin:localityType">regulatoryListing</a> | <a href="#gisin:memo">memo</a> | <a href="#gisin:publicationDate">publicationDate</a> | <a href="#gisin:localityType">localityType</a> | <a href="#WhatImpact">WhatImpact</a> | <a href="#vector">vector</a> | <a href="#Route">Route</a> | <a href="#impactTarget">impactTarget</a> | <a href="#impactMechanism">impactMechanism</a><br>
+  > <a href="#gisin-origin">origin</a> | <a href=“#gisin-presence">presence</a> | <a href="#gisin-persistence">persistence</a> | <a href="#gisin-distribution">distribution</a> | <a href="#gisin-harmful">harmful</a> | <a href="#gisin-modified">modified</a> | <a href="#gisin-startValidDate">startValidDate</a> | <a href="#gisin-endValidDate">endValidDate</a> | <a href="#gisin-countryCode">countryCode</a> | <a href="#gisin-stateProvince">stateProvince</a> | <a href="#gisin-county">county</a> | <a href="#gisin-localityName">localityName</a> | <a href="#gisin-language">language</a> | <a href="#gisin-citation">citation</a> | <a href="#gisin-abundance">abundance</a> | <a href="#gisin-trend">trend</a> | <a href="#gisin-rateOfSpread">rateOfSpread</a> | <a href="#gisin-regulatoryListing">regulatoryListing</a> | <a href="#gisin-memo">memo</a> | <a href="#gisin-publicationDate">publicationDate</a> | <a href="#gisin-localityType">localityType</a> | <a href="#WhatImpact">WhatImpact</a> | <a href="#vector">vector</a> | <a href="#Route">Route</a> | <a href="#impactTarget">impactTarget</a> | <a href="#impactMechanism">impactMechanism</a><br>
  > <a href="#InvasivenessUnstructured">InvasivenessUnstructured</a><br>
 
   <h3><a href="#HabitatAndDistribution">Habitat and Distribution</a></h3>
@@ -4339,7 +4339,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:presence">presence</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-presence">presence</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:presence</TD>
 </TR>
@@ -4378,7 +4378,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:persistence">persistence</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-persistence">persistence</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:persistence</TD>
 </TR>
@@ -4417,7 +4417,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:distribution">distribution</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-distribution">distribution</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:distribution</TD>
 </TR>
@@ -4456,7 +4456,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:harmful">harmful</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-harmful">harmful</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:harmful</TD>
 </TR>
@@ -4494,7 +4494,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:modified">modified</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-modified">modified</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:modified</TD>
 </TR>
@@ -4533,7 +4533,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:startValidDate">startValidDate</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-startValidDate">startValidDate</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:startValidDate</TD>
 </TR>
@@ -4571,7 +4571,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:endValidDate">endValidDate</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-endValidDate">endValidDate</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:endValidDate</TD>
 </TR>
@@ -4610,7 +4610,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:countryCode">countryCode</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-countryCode">countryCode</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:countryCode</TD>
 </TR>
@@ -4650,7 +4650,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:stateProvince">stateProvince</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-stateProvince">stateProvince</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:stateProvince</TD>
 </TR>
@@ -4688,7 +4688,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:county">county</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-county">county</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:county</TD>
 </TR>
@@ -4727,7 +4727,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:localityName">localityName</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-localityName">localityName</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:localityName</TD>
 </TR>
@@ -4766,7 +4766,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:language">language</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-language">language</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:language</TD>
 </TR>
@@ -4805,7 +4805,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:citation">citation</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-citation">citation</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:citation</TD>
 </TR>
@@ -4843,7 +4843,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:abundance">abundance</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-abundance">abundance</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:abundance</TD>
 </TR>
@@ -4882,7 +4882,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:trend">trend</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-trend">trend</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:trend</TD>
 </TR>
@@ -4920,7 +4920,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:rateOfSpread">rateOfSpread</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-rateOfSpread">rateOfSpread</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:rateOfSpread</TD>
 </TR>
@@ -4958,7 +4958,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:regulatoryListing">regulatoryListing</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-regulatoryListing">regulatoryListing</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:regulatoryListing</TD>
 </TR>
@@ -4997,7 +4997,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:memo">memo</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-memo">memo</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:memo</TD>
 </TR>
@@ -5035,7 +5035,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:publicationDate">publicationDate</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-publicationDate">publicationDate</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:publicationDate</TD>
 </TR>
@@ -5077,7 +5077,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:localityType">localityType</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-localityType">localityType</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:localityType</TD>
 </TR>
@@ -5115,7 +5115,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:locationValue">locationValue</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-locationValue">locationValue</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:locationValue</TD>
 </TR>
@@ -5154,7 +5154,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="gisin:publicationDatePrecision">publicationDatePrecision</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin-publicationDatePrecision">publicationDatePrecision</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/gisin:publicationDatePrecision</TD>
 </TR>
