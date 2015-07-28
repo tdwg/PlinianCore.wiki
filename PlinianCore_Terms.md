@@ -5538,7 +5538,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/DistributionScope</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|Distribution]] <B>></B> DistributionScope</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|DistributionClass]] <B>></B> DistributionScope</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -5573,12 +5573,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="TemporalCoverage">Term name: TemporalCoverage</A></TH></TR>
+<TR><TH colspan="2"><A name=“temporalCoverage">Term name: temporalCoverage</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/TemporalCoverage </TD>
+    <TD>purl.org/pliniancore/terms/temporalCoverage </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|Distribution]] <B>></B> TemporalCoverage</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|DistributionClass]] <B>></B> temporalCoverage</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -5603,7 +5603,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#temporalcoverage">TemporalCoverage</a></TD>
+    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#temporalcoverage">temporalCoverage</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5614,10 +5614,10 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="GeographicEntity">Term name: GeographicEntity</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/GeographicEntity </TD>
+    <TD>purl.org/pliniancore/terms/GeographicEntity</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|Distribution]] <B>></B> [[DistributionAtomized|DistributionAtomized]] <B>></B> GeographicEntity</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|DistributionClass]] <B>></B> [[DistributionAtomized|DistributionAtomizedClass]] <B>></B> GeographicEntity</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -5633,8 +5633,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Name of the geographic entity.
-</TD>
+    <TD>Name of the geographic entity.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
@@ -5657,7 +5656,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/country </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|Distribution]] <B>></B> [[DistributionAtomized|DistributionAtomized]] <B>></B> country</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|DistributionClass]] <B>></B> [[DistributionAtomized|DistributionAtomizedClass]] <B>></B> country</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -5673,8 +5672,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The name of the country or major administrative unit in which the Location occurs. It is recommended to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names.
-</TD>
+    <TD>The name of the country or major administrative unit in which the Location occurs. It is recommended to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names.</TD>
 </TR>
 <TR>
     <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/country">dwc:country</a></TD>
@@ -5682,7 +5680,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#geographicentity">GeographicEntity</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#country">country</a></TD>
 </TR>
 </tbody>
 </table>
@@ -5697,7 +5695,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/stateProvince</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|Distribution]] <B>></B> [[DistributionAtomized|DistributionAtomized]] <B>></B> stateProvince</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|DistributionClass]] <B>></B> [[DistributionAtomized|DistributionAtomizedClass]] <B>></B> stateProvince</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -5713,8 +5711,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The name of the next smaller administrative region than country (state, province, canton, department, region, etc.) in which the Location occurs.
-</TD>
+    <TD>The name of the next smaller administrative region than country (state, province, canton, department, region, etc.) in which the Location occurs.</TD>
 </TR>
 <TR>
     <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/stateProvince">dwc:stateProvince</a></TD>
@@ -5737,7 +5734,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/county</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|Distribution]] <B>></B> [[DistributionAtomized|DistributionAtomized]] <B>></B> county</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|DistributionClass]] <B>></B> [[DistributionAtomized|DistributionAtomizedClass]] <B>></B> county</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -5753,8 +5750,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The full, unabbreviated name of the next smaller administrative region than stateProvince (county, shire, department, etc.) in which the Location occurs.
-</TD>
+    <TD>The full, unabbreviated name of the next smaller administrative region than stateProvince (county, shire, department, etc.) in which the Location occurs.</TD>
 </TR>
 <TR>
     <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/county">dwc:county</a></TD>
@@ -5773,10 +5769,10 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="municipality">Term name: municipality</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/county</TD>
+    <TD>purl.org/pliniancore/terms/municipality</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|Distribution]] <B>></B> [[DistributionAtomized|DistributionAtomized]] <B>></B> municipality </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|DistributionClass]] <B>></B> [[DistributionAtomized|DistributionAtomizedClass]] <B>></B> municipality </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -5792,8 +5788,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The full, unabbreviated name of the next smaller administrative region than county (city, municipality, etc.) in which the Location occurs. Do not use this term for a nearby named place that does not contain the actual location.
-</TD>
+    <TD>The full, unabbreviated name of the next smaller administrative region than county (city, municipality, etc.) in which the Location occurs. Do not use this term for a nearby named place that does not contain the actual location.</TD>
 </TR>
 <TR>
     <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/municipality">dwc:municipality</a></TD>
@@ -5832,8 +5827,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The specific description of the place. Less specific geographic information can be provided in other geographic terms (higherGeography, continent, country, stateProvince, county, municipality, waterBody, island, islandGroup). This term may contain information modified from the original to correct perceived errors or standardize the description.
-</TD>
+    <TD>The specific description of the place. Less specific geographic information can be provided in other geographic terms (higherGeography, continent, country, stateProvince, county, municipality, waterBody, island, islandGroup). This term may contain information modified from the original to correct perceived errors or standardize the description.</TD>
 </TR>
 <TR>
     <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/locality">dwc:locality</a></TD>
@@ -5855,7 +5849,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/DistributionUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|Distribution]] <B>></B> DistributionUnstructured</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|DistributionClass]] <B>></B> DistributionUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -5871,8 +5865,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Distribution element in text block format.
-</TD>
+    <TD>Distribution element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
@@ -8628,3 +8621,4 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
+
