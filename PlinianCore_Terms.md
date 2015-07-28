@@ -6072,6 +6072,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <BR>
 
+
 <table cellspacing="0" class="border">
 <tbody>
 <TR><TH colspan="2"><A name="Territory">Term name: Territory</A></TH></TR>
@@ -6146,7 +6147,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 
-<BR>
+
 
 <table cellspacing="0" class="border">
 <tbody>
@@ -8610,4 +8611,5 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
+
 
