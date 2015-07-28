@@ -54,7 +54,7 @@
 
   <h3><a href="#HabitatAndDistribution">Habitat and Distribution</a></h3>
   > (<a href="#Habitats">Habitats</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#HabitatUnstructured">HabitatUnstructured</a><br>
-  > (<a href="#Distribution">Distribution</a>) > <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateprovince">stateprovince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
+  > (<a href="#Distribution">Distribution</a>) > <a href="#DistributionScope">DistributionScope</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateprovince">stateprovince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
   > (<a href="#Endemic">Endemic</a>) > <a href="#EndemicTo">EndemicTo</a> | <a href="#EndemicIn">EndemicIn</a> | <a href="#EndemicUnstructured">EndemicUnstructured</a></br>
   > <a href="#HabitatAndDistributionUnstructured">HabitatAndDistributionUnstructured</a></br>
 
@@ -5197,7 +5197,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/WhatImpact</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomized]] <B>></B> WhatImpact </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> WhatImpact</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -5212,9 +5212,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>An indication of the actual impact as a free text string. e.g. destroys riparian vegetation, destroys irrigation systems, displaces Arvicola sapidus
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>An indication of the actual impact as a free text string. e.g. destroys riparian vegetation, destroys irrigation systems, displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -5236,7 +5235,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/vector </TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomized]] <B>></B> vector </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> vector</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -5251,12 +5250,11 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>By which means a species occupies a new territoriy. e.g. fishing boats; dirty boots, cars (Aedes albopictus)
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>By which means a species occupies a new territory. e.g. fishing boats; dirty boots, cars (Aedes albopictus)</TD>
 </TR>
 <TR>
-    <TD>Comment: </TD>
+    <TD>Comment:</TD>
     <TD></TD>
 </TR>
 <TR>
@@ -5271,10 +5269,10 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="Route">Term name: Route</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Route </TD>
+    <TD>purl.org/pliniancore/terms/Route</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomized]] <B>></B> Route </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomized]] <B>></B> Route</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -5289,9 +5287,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>This is equivalent and probably replaceable by <a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7">gisin:route</a>
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>This is equivalent and probably replaceable by <a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7">gisin:route</a></TD>
 </TR>
 <TR>
     <TD>Comment: <a href="">gisin:route</a></TD>
@@ -5310,10 +5307,10 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="impactTarget">Term name: impactTarget</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/impactTarget </TD>
+    <TD>purl.org/pliniancore/terms/impactTarget</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomized]] <B>></B> impactTarget </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> impactTarget</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -5328,9 +5325,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>This is equivalent and probably replaceable by <a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5">gisin:route</a>
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>This is equivalent and probably replaceable by <a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5">gisin:impactTarget</a></TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -5352,7 +5348,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/impactMechanism</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomized]] <B>></B> impactMechanism</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> impactMechanism</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -5367,9 +5363,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Mechanism of introduction or impact to a new location.</a>
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Mechanism of introduction or impact to a new location.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -5405,9 +5400,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Invasiveness element in block text format</a>
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Invasiveness element in block text format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -5444,8 +5438,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>General description of the sites where the species is found (ecosystem, environment or microhabitat).
-</TD>
+    <TD>General description of the sites where the species is found (ecosystem, environment or microhabitat).</TD>
 </TR>
 <TR>
     <TD>Comments</TD>
@@ -5467,7 +5460,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/HabitatUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Habitats|Habitats]] <B>></B> HabitatUnstructured</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Habitats|HabitatsClass]] <B>></B> HabitatUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -5483,8 +5476,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Habitat element in text block format.
-</TD>
+    <TD>Habitat element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
@@ -5504,7 +5496,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="Distribution">Term name: Distribution</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Distribution </TD>
+    <TD>purl.org/pliniancore/terms/Distribution</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> Distribution</TD>
@@ -5523,8 +5515,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Geographical distribution of the species.
-</TD>
+    <TD>Information about the distribution of the species based on the studied specimens collection sites data.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
@@ -8637,5 +8628,3 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
-
-
