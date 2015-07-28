@@ -5904,8 +5904,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Organism that lives exclusively in a particular territory and can not be found anywhere else.
-</TD>
+    <TD>Organism that lives exclusively in a particular territory and can not be found anywhere else.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
@@ -5928,7 +5927,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/EndemicTo</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Endemic|Endemic]] <B>></B> [[EndemicAtomized|EndemicAtomized]] <B>></B> EndemicTo</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Endemic|EndemicClass]] <B>></B> [[EndemicAtomized|EndemicAtomizedClass]] <B>></B> EndemicTo</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -5944,8 +5943,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The concept is applied to one or several countries. e.g. Giant panda (Ailuropoda melanoleuca (David, 1869) endemic to China. Quetzal Resplendent (Pharomachrus mocinno de la Llave, 1832) endemic to Mexico, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama.
-</TD>
+    <TD>The concept is applied to one or several countries. e.g. Giant panda (Ailuropoda melanoleuca (David, 1869) endemic to China. Quetzal Resplendent (Pharomachrus mocinno de la Llave, 1832) endemic to Mexico, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
@@ -5967,7 +5965,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/EndemicIn</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Endemic|Endemic]] <B>></B> [[EndemicAtomized|EndemicAtomized]] <B>></B> EndemicIn</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Endemic|EndemicClass]] <B>></B> [[EndemicAtomized|EndemicAtomizedClass]] <B>></B> EndemicIn</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -5983,8 +5981,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The concept is applied to an area either multinational or local. e.g.: Vicuña (Vicugna vicugna Molina, 1782) endemic to the Andean region. Manzanilla Real (Artemisia granatensis Boiss.) endemic to the peaks of Sierra Nevada (Spain)
-</TD>
+    <TD>The concept is applied to an area either multinational or local. e.g.: Vicuña (Vicugna vicugna Molina, 1782) endemic to the Andean region. Manzanilla Real (Artemisia granatensis Boiss.) endemic to the peaks of Sierra Nevada (Spain).</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
@@ -6006,7 +6003,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/EndemicUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Endemic|Endemic]] <B>></B> EndemicUnstructured</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Endemic|EndemicClass]] <B>></B> EndemicUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -6022,8 +6019,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Endemic element in text block format.
-</TD>
+    <TD>Endemic element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
@@ -6062,9 +6058,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: HabitatAndDistribution element in text block format.
-</TD>
-    <TD></TD>
+    <TD>Definition: </TD>
+    <TD>HabitatAndDistribution element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
