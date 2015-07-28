@@ -6265,7 +6265,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/AbundanceData</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> AbundanceData</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> AbundanceData</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6303,7 +6303,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/DensityData</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> DensityData</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> DensityData</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6341,7 +6341,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/PatternDistribution</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> PatternDistribution</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> PatternDistribution</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6379,7 +6379,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Size</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> Size</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> Size</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6417,7 +6417,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/SexRatio</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> SexRatio</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> SexRatio</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6455,7 +6455,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Fecundity</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> Fecundity</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> Fecundity</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6493,7 +6493,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/MortalityRate</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> MortalityRate</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> MortalityRate</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6533,7 +6533,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/BirthRate</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> BirthRate</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> BirthRate</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6572,7 +6572,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/NumberIndividualsPerObservation</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> NumberIndividualsPerObservation</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> NumberIndividualsPerObservation</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6611,7 +6611,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/AverageDensity</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> AverageDensity</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> AverageDensity</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6649,7 +6649,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/PopulationTrend</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> PopulationTrend</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> PopulationTrend</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6687,7 +6687,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Recruitment</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> Recruitment</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> Recruitment</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6726,7 +6726,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/PopulationGrowthRate</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> PopulationGrowthRate</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> PopulationGrowthRate</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6764,7 +6764,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Emigration</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> Emigration</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> Emigration</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6802,7 +6802,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Immigration</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> Immigration</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> Immigration</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6840,7 +6840,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/DescriptionLifeStages</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> DescriptionLifeStages</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> DescriptionLifeStages</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6879,7 +6879,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/ProportionIndividualsPerStageLife</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> ProportionIndividualsPerStageLife</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> ProportionIndividualsPerStageLife</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6918,7 +6918,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/CarryingCapacity</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiology]] <B>></B> [[PopulationBiologyAtomized|PopulationBiologyAtomized]] <B>></B> CarryingCapacity</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[PopulationBiology|PopulationBiologyClass]] <B>></B>[[PopulationBiologyAtomized|PopulationBiologyAtomizedClass]] <B>></B> CarryingCapacity</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6957,7 +6957,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/PopulationBiologyUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B>  [[PopulationBiology|PopulationBiology]]  <B>></B> PopulationBiologyUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B>  [[PopulationBiology|PopulationBiologyClass]]  <B>></B> PopulationBiologyUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -6972,9 +6972,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: PopulationBiology element in text block format.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>PopulationBiology element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -8606,4 +8605,5 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
+
 
