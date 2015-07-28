@@ -6069,15 +6069,13 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 
-
 <BR>
-
 
 <table cellspacing="0" class="border">
 <tbody>
 <TR><TH colspan="2"><A name="Territory">Term name: Territory</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Territory </TD>
+    <TD>purl.org/pliniancore/terms/Territory</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> Territory </TD>
@@ -6113,12 +6111,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="ExtentOfOccurrence">Term name: ExtentOfOccurrence </A></TH></TR>
+<TR><TH colspan="2"><A name="ExtentOfOccurrence">Term name: ExtentOfOccurrence</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ExtentOfOccurrence</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B>  [[Territory|Territory]]  <B>></B> [[TerritoryAtomized|TerritoryAtomized]]  <B>></B> ExtentOfOccurrence</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B>  [[Territory|TerritoryClass]]  <B>></B> [[TerritoryAtomized|TerritoryAtomizedClass]]  <B>></B> ExtentOfOccurrence</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6133,9 +6131,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Area contained within the shortest continuous imaginary boundary which can be drawn to encompass all the known, inferred or projected sites of present occurrence of a taxon, excluding cases of vagrancy.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Area contained within the shortest continuous imaginary boundary which can be drawn to encompass all the known, inferred or projected sites of present occurrence of a taxon, excluding cases of vagrancy.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -6151,12 +6148,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="AreaOfOccupancy">Term name: AreaOfOccupancy </A></TH></TR>
+<TR><TH colspan="2"><A name="AreaOfOccupancy">Term name: AreaOfOccupancy</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/AreaOfOccupancy </TD>
+    <TD>purl.org/pliniancore/terms/AreaOfOccupancy</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B>  [[Territory|Territory]]  <B>></B> [[TerritoryAtomized|TerritoryAtomized]]  <B>></B> AreaOfOccupancy </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B>  [[Territory|TerritoryClass]]  <B>></B> [[TerritoryAtomized|TerritoryAtomizedClass]]  <B>></B> AreaOfOccupancy</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -6171,9 +6168,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Area within its 'extent of occurrence' (see EOO) which is occupied by a taxon, excluding cases of vagrancy. The measure reflects the fact that a taxon will not usually occur throughout the area of its extent of occurrence, which may contain unsuitable or unoccupied habitats.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Area within its 'extent of occurrence' (see EOO) which is occupied by a taxon, excluding cases of vagrancy. The measure reflects the fact that a taxon will not usually occur throughout the area of its extent of occurrence, which may contain unsuitable or unoccupied habitats.</TD>
 </TR>
 <TR>
     <TD>Comment: <a href="http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions">http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions</a></TD>
@@ -6194,7 +6190,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/TerritoryUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B>  [[Territory| Territory]]  <B>></B> TerritoyUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B>  [[Territory| TerritoryClass]]  <B>></B> TerritoryUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
@@ -6209,9 +6205,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>Definition: Territory element in text block format.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Territory element in text block format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -8611,5 +8606,3 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
-
-
