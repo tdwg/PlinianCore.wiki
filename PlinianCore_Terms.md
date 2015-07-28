@@ -6032,8 +6032,6 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </tbody>
 </table>
 
-
-
 <BR>
 
 <table cellspacing="0" class="border">
@@ -6109,7 +6107,6 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
-
 
 <BR>
 
@@ -6187,7 +6184,6 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 
-
 <BR>
 
 <table cellspacing="0" class="border">
@@ -6226,7 +6222,6 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 
-
 <BR>
 
 <table cellspacing="0" class="border">
@@ -6264,7 +6259,6 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
-
 
 <BR>
 
@@ -8616,3 +8610,4 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
+
