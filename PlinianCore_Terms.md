@@ -6172,8 +6172,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>Area within its 'extent of occurrence' (see EOO) which is occupied by a taxon, excluding cases of vagrancy. The measure reflects the fact that a taxon will not usually occur throughout the area of its extent of occurrence, which may contain unsuitable or unoccupied habitats.</TD>
 </TR>
 <TR>
-    <TD>Comment: <a href="http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions">http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions</a></TD>
-    <TD></TD>
+    <TD>Comment:</TD>
+    <TD><a href="http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions">http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -8606,3 +8606,4 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
+
