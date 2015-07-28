@@ -61,9 +61,9 @@
   <h3><a href="#DemographyAndThreat">Demography and Threat</a></h3>
   > (<a href="#Territory">Territory</a>) > <a href="#ExtentOfOccurrence">ExtentOfOccurrence</a> | <a href="#AreaOfOccupancy">AreaOfOccupancy</a> | <a href="#TerritoryUnstructured">TerritoryUnstructured</a><br>
   > (<a href="#PopulationBiology">PopulationBiology</a>) > <a href="#AbundanceData">AbundanceData</a> | <a href="#DensityData">DensityData</a> | <a href="#PatternDistribution">PatternDistribution</a> | <a href="#Size">Size</a> | <a href="#SexRatio">SexRatio</a> | <a href="#Fecundity">Fecundity</a> | <a href="#MortalityRate">MortalityRate</a> | <a href="#BirthRate">BirthRate</a> | <a href="#NumberIndividualsPerObservation">NumberIndividualsPerObservation</a> | <a href="#AverageDensity">AverageDensity</a> | <a href="#PopulationTrend">PopulationTrend</a> | <a href="#Recruitment">Recruitment</a> | <a href="#PopulationGrowthRate">PopulationGrowthRate</a> | <a href="#Emigration">Emigration</a> | <a href="#Immigration">Immigration</a> | <a href="#DescriptionLifeStages">DescriptionLifeStages</a> | <a href="#ProportionIndividualsPerStageLife">ProportionIndividualsPerStageLife</a> | <a href="#CarryingCapacity">CarryingCapacity</a> | <a href="#PopulationBiologyUnstructured">PopulationBiologyUnstructured</a><br>
-  > (<a href="#ThreatStatus">ThreatStatus</a>) > <a href="#ThreatCategory">ThreatCategory</a> | <a href="#Authority">Authority</a> | <a href=“#ThreatStatus-AppliesTo">AppliesTo</a> | <a href="#ThreatStatusUnstructured">ThreatStatusUnstructured</a></br>
+  > (<a href="#ThreatStatus">ThreatStatus</a>) > <a href="#ThreatCategory">ThreatCategory</a> | <a href="#Authority">Authority</a> | <a href="#ThreatStatus-AppliesTo">AppliesTo</a> | <a href="#ThreatStatusUnstructured">ThreatStatusUnstructured</a></br>
   > (<a href="#DirectThreats">DirectThreats</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#DirectThreatUnstructured">DirectThreatUnstructured</a><br />
-  > (<a href="#Legislation">Legislation</a>) > <a href="#LegislationName">LegislationName</a> | <a href="#ProtectionLegalStatus">ProtectionLegalStatus</a> | <a href="#LegislationRead">LegislationRead</a> | <a href="#Status">Status</a> | <a href="#Legislation-Type">Type</a> | <a href="#Norm">Norm</a> | <a href=“#Legislation-AppliesTo">AppliesTo</a>| <a href="#LegislationUnstructured">LegislationUnstructured</a><br />
+  > (<a href="#Legislation">Legislation</a>) > <a href="#LegislationName">LegislationName</a> | <a href="#ProtectionLegalStatus">ProtectionLegalStatus</a> | <a href="#LegislationRead">LegislationRead</a> | <a href="#Status">Status</a> | <a href="#Legislation-Type">Type</a> | <a href="#Norm">Norm</a> | <a href="#Legislation-AppliesTo">AppliesTo</a>| <a href="#LegislationUnstructured">LegislationUnstructured</a><br />
   > <a href="#DemographyAndThreatUnstructured">DemographyAndThreatUnstructured</a></br>
 
  <h3><a href="#UsesManagementAndConservation">Uses, Management and Conservation</a></h3>
@@ -7104,7 +7104,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name=“ThreatStatus-AppliesTo">Term name: AppliesTo</A></TH></TR>
+<TR><TH colspan="2"><A name="ThreatStatus-AppliesTo">Term name: AppliesTo</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ThreatStatus-AppliesTo</TD>
 </TR>
@@ -7529,7 +7529,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name=“Legislation-AppliesTo">Term name: AppliesTo</A></TH></TR>
+<TR><TH colspan="2"><A name="Legislation-AppliesTo">Term name: AppliesTo</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Legislation-AppliesTo</TD>
 </TR>
