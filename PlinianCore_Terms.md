@@ -5729,7 +5729,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="stateProvince">Term name: county</A></TH></TR>
+<TR><TH colspan="2"><A name="county">Term name: county</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/county</TD>
 </TR>
@@ -5811,7 +5811,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/locality</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|Distribution]] <B>></B> [[DistributionAtomized|DistributionAtomized]] <B>></B> locality</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> [[Distribution|DistributionClass]] <B>></B> [[DistributionAtomized|DistributionAtomizedClass]] <B>></B> locality</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
