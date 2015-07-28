@@ -54,7 +54,7 @@
 
   <h3><a href="#HabitatAndDistribution">Habitat and Distribution</a></h3>
   > (<a href="#Habitats">Habitats</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#HabitatUnstructured">HabitatUnstructured</a><br>
-  > (<a href="#Distribution">Distribution</a>) > <a href="#DistributionScope">DistributionScope</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateprovince">stateprovince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
+  > (<a href="#Distribution">Distribution</a>) > <a href="#DistributionScope">DistributionScope</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateProvince">stateProvince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
   > (<a href="#Endemic">Endemic</a>) > <a href="#EndemicTo">EndemicTo</a> | <a href="#EndemicIn">EndemicIn</a> | <a href="#EndemicUnstructured">EndemicUnstructured</a></br>
   > <a href="#HabitatAndDistributionUnstructured">HabitatAndDistributionUnstructured</a></br>
 
