@@ -49,7 +49,7 @@
 
 
   <h3><a href="#Invasiveness">Invasiveness</a></h3>
-  > <a href="#GISIN">origin</a> | <a href="#GISIN">presence</a> | <a href="#GISIN">persistence</a> | <a href="#GISIN">distribution</a> | <a href="#GISIN">harmful</a> | <a href="#GISIN">modified</a> | <a href="#GISIN">startValidDate</a> | <a href="#GISIN">endValidDate</a> | <a href="#GISIN">countryCode</a> | <a href="#GISIN">stateProvince</a> | <a href="#GISIN">county</a> | <a href="#GISIN">localityName</a> | <a href="#GISIN">language</a> | <a href="#GISIN">citation</a> | <a href="#GISIN">abundance</a> | <a href="#trend">trend</a> | <a href="#GISIN">rateOfSpread</a> | <a href="#GISIN">regulatoryListing</a> | <a href="#GISIN">memo</a> | <a href="#GISIN">publicationDate</a> | <a href="#GISIN">localityType</a> | <a href="#WhatImpact">WhatImpact</a> | <a href="#vector">vector</a> | <a href="#Route">Route</a> | <a href="#impactTarget">impactTarget</a> | <a href="#impactMechanism">impactMechanism</a><br>
+  > <a href=“#gisin:origin">origin</a> | <a href=“#gisin:presence">presence</a> | <a href="#gisin:persistence">persistence</a> | <a href="#gisin:distribution">distribution</a> | <a href="#gisin:harmful">harmful</a> | <a href="#gisin:modified">modified</a> | <a href="#gisin:startValidDate">startValidDate</a> | <a href="#gisin:endValidDate">endValidDate</a> | <a href="#gisin:countryCode">countryCode</a> | <a href="#gisin:stateProvince">stateProvince</a> | <a href="#gisin:county">county</a> | <a href="#gisin:localityName">localityName</a> | <a href="#gisin:language">language</a> | <a href="#gisin:citation">citation</a> | <a href="#gisin:abundance">abundance</a> | <a href="#gisin:trend">trend</a> | <a href="#gisin:rateOfSpread">rateOfSpread</a> | <a href="#gisin:localityType">regulatoryListing</a> | <a href="#gisin:memo">memo</a> | <a href="#gisin:publicationDate">publicationDate</a> | <a href="#gisin:localityType">localityType</a> | <a href="#WhatImpact">WhatImpact</a> | <a href="#vector">vector</a> | <a href="#Route">Route</a> | <a href="#impactTarget">impactTarget</a> | <a href="#impactMechanism">impactMechanism</a><br>
  > <a href="#InvasivenessUnstructured">InvasivenessUnstructured</a><br>
 
   <h3><a href="#HabitatAndDistribution">Habitat and Distribution</a></h3>
@@ -4301,12 +4301,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="GISIN">Term name: GISIN terms</A></TH></TR>
+<TR><TH colspan="2"><A name="gisin:origin">origin</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/GISIN</TD>
+    <TD>purl.org/pliniancore/terms/gisin:origin</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomized]] <B>></B> GISIN terms</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> origin</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -4317,23 +4317,875 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/SpeciesStatus">purl.org/pliniancore/classes/SpeciesStatus</a>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
 <TR>
-    <TD>Information about invasive exotic species that could threaten native species, their habitats, and negatively impact human health, the economy (i.e. tourism, agriculture), and native ecosystems.
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Indigenous, Exotic, Unknown.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>From GISIN: SpeciesStatus</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#gisin-terms">GISIN terms</a></TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=1&CallingPage=Model_Info.php?ModelID=1">gisin:origin</a></TD>
 </TR>
 </tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:presence">presence</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:presence</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> presence</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Absent, SometimesPresent, Present, Unknown, Reported.</TD>
+</TR>
+<TR>
+    <TD>Comment: </TD>
+    <TD>From GISIN: SpeciesStatus</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=2&CallingPage=Model_Info.php?ModelID=1">gisin:presence</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:persistence">persistence</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:persistence</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> persistence</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Persistent, Temporary, Transient, DiedOut, Unknown.</TD>
+</TR>
+<TR>
+    <TD>Comment: </TD>
+    <TD>From GISIN: SpeciesStatus</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=3&CallingPage=Model_Info.php?ModelID=1">gisin:persistence</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:distribution">distribution</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:distribution</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> distribution</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>unbounded</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Widespread, Moderate, Localized, Unknown.</TD>
+</TR>
+<TR>
+    <TD>Comment: </TD>
+    <TD>From GISIN: SpeciesStatus</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=4&CallingPage=Model_Info.php?ModelID=1">gisin:distribution</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:harmful">harmful</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:harmful</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> harmful</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Yes, No, Potentially, Unknown.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> From GISIN: SpeciesStatus</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=8&CallingPage=Model_Info.php?ModelID=1">gisin:harmful</a></TD>
+</TR>
+</tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:modified">modified</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:modified</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> modified</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="http://www.w3.org/TR/xmlschema-2/#date">xs:date</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus. http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/ProtocolSpecification.php#4.4.1.1</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=52&CallingPage=Model_Info.php?ModelID=1">gisin:modified</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:startValidDate">startValidDate</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:startValidDate</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> startValidDate</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="http://www.w3.org/TR/xmlschema-2/#date">xs:date</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus. http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/ProtocolSpecification.php#4.4.1.1</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=10&CallingPage=Model_Info.php?ModelID=1">gisin:startValidDate</a></TD>
+</TR>
+</tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:endValidDate">endValidDate</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:endValidDate</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> endValidDate</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="http://www.w3.org/TR/xmlschema-2/#date">xs:date</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus. http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/ProtocolSpecification.php#4.4.1.1</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=11&CallingPage=Model_Info.php?ModelID=1">gisin:endValidDate</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:countryCode">countryCode</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:countryCode</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> countryCode</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>The standard code for the country in which the Location occurs. Recommended best practice is to use ISO 3166-1-alpha-2 country codes.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD> From GISIN: SpeciesStatus</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://rs.tdwg.org/dwc/terms/#countryCode">dwc:countryCode</a></TD>
+</TR>
+</tbody>
+
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:stateProvince">stateProvince</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:stateProvince</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> stateProvince</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>The name of the next smaller administrative region than country (state, province, canton, department, region, etc.) in which the Location occurs.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://rs.tdwg.org/dwc/terms/stateProvince">dwc:stateProvince</a></TD>
+</TR>
+</tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:county">county</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:county</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> county</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>The full, unabbreviated name of the next smaller administrative region than stateProvince (county, shire, department, etc.) in which the Location occurs.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://rs.tdwg.org/dwc/terms/county">dwc:county</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:localityName">localityName</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:localityName</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> localityName</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/ProtocolSpecification.php#4.4.1.3">Protocol Specification on Locations</a></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=16&CallingPage=Model_Info.php?ModelID=1">gisin:localityName</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:language">language</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:language</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> language</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=42&CallingPage=Model_Info.php?ModelID=1">dc:language</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:citation">citation</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:citation</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> citation</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=68&CallingPage=Model_Info.php?ModelID=1">gisin:citation</a></TD>
+</TR>
+</tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:abundance">abundance</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:abundance</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> abundance</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Dominant, Common, Rare, Zero, Unknown, Monoculture.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=5&CallingPage=Model_Info.php?ModelID=1">gisin:abundance</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:trend">trend</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:trend</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> trend</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Stable, Declining, Unknown, Expanding.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=6&CallingPage=Model_Info.php?ModelID=1">gisin:trend</a></TD>
+</TR>
+</tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:rateOfSpread">rateOfSpread</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:rateOfSpread</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> rateOfSpread</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Rapid, Moderate, Slow, Unknown.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=7&CallingPage=Model_Info.php?ModelID=1">gisin:rateOfSpread</a></TD>
+</TR>
+</tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:regulatoryListing">regulatoryListing</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:regulatoryListing</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> regulatoryListing</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Prohibited, Restricted, NotConsidered, Unknown.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=9&CallingPage=Model_Info.php?ModelID=1">gisin:regulatoryListing</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:memo">memo</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:memo</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> memo</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=92&CallingPage=Model_Info.php?ModelID=1">gisin:memo</a></TD>
+</TR>
+</tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:publicationDate">publicationDate</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:publicationDate</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> publicationDate</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="http://www.w3.org/TR/xmlschema-2/#date">xs:date</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus. http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/ProtocolSpecification.php#4.4.1.1</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=93&CallingPage=Model_Info.php?ModelID=1">gisin:publicationDate</a></TD>
+</TR>
+</tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:localityType">localityType</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:localityType</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> localityType</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: State/Province, County, Postal code, Watershed, Unknown.</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=96&CallingPage=Model_Info.php?ModelID=1">gisin: localityType</a></TD>
+</TR>
+</tbody>
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:locationValue">locationValue</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:locationValue</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> locationValue</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=98&CallingPage=Model_Info.php?ModelID=1">gisin: locationValue</a></TD>
+</TR>
+</tbody>
+
+
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="gisin:publicationDatePrecision">publicationDatePrecision</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/gisin:publicationDatePrecision</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> publicationDatePrecision</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>Controlled vocabulary: Unknown, Day, Month, Year</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>From GISIN: SpeciesStatus.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=115&CallingPage=Model_Info.php?ModelID=1">gisin: publicationDatePrecision</a></TD>
+</TR>
+
 
 
 <BR>
