@@ -547,7 +547,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/associatedParty">MeasurementOrFact</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MeasurementOrFact">MeasurementOrFact</a></TD>
 </TR>
 </tbody>
 </table>
