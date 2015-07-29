@@ -8376,13 +8376,13 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <BR>
 
-
+<table cellspacing="0" class="border">
 <TR><TH colspan="2"><A name="Objectives">Term name: Objectives</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Objectives</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[ManagementAndConservationAtomized|ManagementAndConservationAtomized]] <B>></B> Objectives</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B>  [[ManagementAndConservation|ManagementAndConservationClass]] <B>></B> [[ManagementAndConservationAtomized|ManagementAndConservationAtomizedClass]] <B>></B> Objectives</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8414,13 +8414,13 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <BR>
 
-
+<table cellspacing="0" class="border">
 <TR><TH colspan="2"><A name="ManagementPlan">Term name: ManagementPlan</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/ManagementPlan</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[ManagementAndConservationAtomized|ManagementAndConservationAtomized]] <B>></B> ManagementPlan</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B>  [[ManagementAndConservation|ManagementAndConservationClass]] <B>></B> [[ManagementAndConservationAtomized|ManagementAndConservationAtomizedClass]] <B>></B> ManagementPlan</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8451,13 +8451,13 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <BR>
 
-
+<table cellspacing="0" class="border">
 <TR><TH colspan="2"><A name="Actions">Term name: Actions</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Actions</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[ManagementAndConservationAtomized|ManagementAndConservationAtomized]] <B>></B> Actions</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B>  [[ManagementAndConservation|ManagementAndConservationClass]] <B>></B> [[ManagementAndConservationAtomized|ManagementAndConservationAtomizedClass]] <B>></B> Actions</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8488,13 +8488,13 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <BR>
 
-
+<table cellspacing="0" class="border">
 <TR><TH colspan="2"><A name="HumanAndEnvironmentalrelevance">Term name: HumanAndEnvironmentalrelevance</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/HumanAndEnvironmentalrelevance</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[ManagementAndConservationAtomized|ManagementAndConservationAtomized]] <B>></B> HumanAndEnvironmentalrelevance</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B>  [[ManagementAndConservation|ManagementAndConservationClass]] <B>></B> [[ManagementAndConservationAtomized|ManagementAndConservationAtomizedClass]] <B>></B> HumanAndEnvironmentalrelevance</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8533,7 +8533,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/ManagementAndConservationUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[ManagementAndConservation|ManagementAndConservation]] <B>></B> ManagementAndConservationUnstructured</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[ManagementAndConservation|ManagementAndConservationClass]] <B>></B> ManagementAndConservationUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
