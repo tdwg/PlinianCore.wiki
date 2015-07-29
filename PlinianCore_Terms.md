@@ -1,3 +1,5 @@
+(Created by Santiago Martinez de la Riva, GBIF Spain)
+
 # Term index #
 
 >This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core elements that are classes (elements that have other elements to describe them). The elements that describe a given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index.
@@ -8638,5 +8640,4 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 </tbody>
 </table>
-
 
