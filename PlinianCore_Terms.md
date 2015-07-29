@@ -7608,7 +7608,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="DemographyAndThreatUnstructured">Term name: ThreatStatusUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/DemographyAndThreatUnstructured </TD>
+    <TD>purl.org/pliniancore/terms/DemographyAndThreatUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> DemographyAndThreatUnstructured</TD>
@@ -7635,7 +7635,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#demographyandthreatunstructured">ThreatStatusUnstructured</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#demographyandthreatunstructured"> DemographyAndThreatUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -7647,7 +7647,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="Uses">Term name: Uses</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Uses </TD>
+    <TD>purl.org/pliniancore/terms/Uses</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> Uses</TD>
@@ -7689,7 +7689,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/SourceOfInformation</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> SourceOfInformation</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> SourceOfInformation</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -7727,7 +7727,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Use-Value</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> Use-Value</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> Use-Value</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -7766,7 +7766,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/PartUsed</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> PartUsed</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> PartUsed</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -7804,7 +7804,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Users</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> Users</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> Users</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -7842,7 +7842,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Organisms</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> Organisms</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> Organisms</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -7880,7 +7880,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/VernacularNameUseAnnotations</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> VernacularNameUseAnnotations</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> VernacularNameUseAnnotations</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -7919,7 +7919,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/ProductionDetails</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> ProductionDetails</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> ProductionDetails</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -7958,7 +7958,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/MeansOfApplication-Administration</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> MeansOfApplication-Administration</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> MeansOfApplication-Administration</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -7997,7 +7997,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/SeasonOfAvailability-Use</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[SeasonOfAvailability-Use|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> ProductionDetails</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[SeasonOfAvailability-Use|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> ProductionDetails</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8035,7 +8035,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Conservation-ExplotationData</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> Conservation-ExplotationData</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> Conservation-ExplotationData</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8074,7 +8074,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/UseTypeAtomized</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> UseTypeAtomized</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> UseTypeAtomized</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8113,7 +8113,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Economics</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> Economics</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> Economics</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8151,7 +8151,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/RatingPopularity</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> RatingPopularity</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> RatingPopularity</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8188,7 +8188,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Properties</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> Properties</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> Properties</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8226,7 +8226,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Potential</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> Potential</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> Potential</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8264,7 +8264,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/UseNotes</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[UsesAtomized|UsesAtomized]] <B>></B> UseNotes</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> [[UsesAtomized|UsesAtomizedClass]] <B>></B> UseNotes</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -8303,7 +8303,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/UsesUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|Uses]] <B>></B> UsesUnstructured</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B> [[Uses|UsesClass]] <B>></B> UsesUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
