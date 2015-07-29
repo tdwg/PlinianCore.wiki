@@ -3978,9 +3978,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>A controlled vocabulary is recommended. e.g. Seasonal climatic variation, Resource availability and Reproduction
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>A controlled vocabulary is recommended. e.g. Seasonal climatic variation, Resource availability and Reproduction.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -4017,9 +4016,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     </TD>
 </TR>
 <TR>
-    <TD>A controlled vocabulary is recommended. e.g. Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant
-</TD>
-    <TD></TD>
+    <TD>Definition:</TD>
+    <TD>A controlled vocabulary is recommended. e.g. Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
@@ -4252,8 +4250,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TD>
 </TR>
 <TR>
-    <TD>Comment: Reference: Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.</TD>
-    <TD></TD>
+    <TD>Comment:</TD>
+    <TD>Reference: Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -5332,7 +5330,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>This is equivalent and probably replaceable by <a href="http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7">gisin:route</a></TD>
 </TR>
 <TR>
-    <TD>Comment: <a href="">gisin:route</a></TD>
+    <TD>Comment:</TD>
     <TD></TD>
 </TR>
 <TR>
@@ -5639,8 +5637,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TD>
 </TR>
 <TR>
-    <TD>Comments: <a href="http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage">eml:temporalCoverage</a></TD>
-    <TD></TD>
+    <TD>Comments:</TD>
+    <TD><a href="http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage">eml:temporalCoverage</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -5755,8 +5753,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>The name of the next smaller administrative region than country (state, province, canton, department, region, etc.) in which the Location occurs.</TD>
 </TR>
 <TR>
-    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/stateProvince">dwc:stateProvince</a></TD>
-    <TD></TD>
+    <TD>Comments:</TD>
+    <TD><a href="http://rs.tdwg.org/dwc/terms/stateProvince">dwc:stateProvince</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -5794,8 +5792,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>The full, unabbreviated name of the next smaller administrative region than stateProvince (county, shire, department, etc.) in which the Location occurs.</TD>
 </TR>
 <TR>
-    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/county">dwc:county</a></TD>
-    <TD></TD>
+    <TD>Comments:</TD>
+    <TD><a href="http://rs.tdwg.org/dwc/terms/county">dwc:county</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -5832,8 +5830,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>The full, unabbreviated name of the next smaller administrative region than county (city, municipality, etc.) in which the Location occurs. Do not use this term for a nearby named place that does not contain the actual location.</TD>
 </TR>
 <TR>
-    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/municipality">dwc:municipality</a></TD>
-    <TD></TD>
+    <TD>Comments:</TD>
+    <TD><a href="http://rs.tdwg.org/dwc/terms/municipality">dwc:municipality</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -5871,8 +5869,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>The specific description of the place. Less specific geographic information can be provided in other geographic terms (higherGeography, continent, country, stateProvince, county, municipality, waterBody, island, islandGroup). This term may contain information modified from the original to correct perceived errors or standardize the description.</TD>
 </TR>
 <TR>
-    <TD>Comments: <a href="http://rs.tdwg.org/dwc/terms/locality">dwc:locality</a></TD>
-    <TD></TD>
+    <TD>Comments:</TD>
+    <TD><a href="http://rs.tdwg.org/dwc/terms/locality">dwc:locality</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -7787,8 +7785,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>What is the plant used for, or what negative values does it have. e.g. weeds affecting food production, poisons, environmental uses,...</TD>
 </TR>
 <TR>
-    <TD>Comments:<a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
-    <TD></TD>
+    <TD>Comments:</TD>
+    <TD><a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -7826,8 +7824,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>Specific plant parts used. e.g. Entire plant, galls, seeds, bark,...</TD>
 </TR>
 <TR>
-    <TD>Comments:<a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
-    <TD></TD>
+    <TD>Comments:</TD>
+    <TD><a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
