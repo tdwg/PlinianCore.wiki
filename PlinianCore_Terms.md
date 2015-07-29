@@ -8377,7 +8377,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <BR>
 
 <table cellspacing="0" class="border">
-<TR><TH colspan="2"><A name="Objectives">Term name: Objectives</A></TH></TR>
+<TR><TH colspan="2"><A name="Objetives">Term name: Objetives</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Objectives</TD>
 </TR>
