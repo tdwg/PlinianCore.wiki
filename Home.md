@@ -1,5 +1,3 @@
-(Created by Santiago Martinez de la Riva, GBIF Spain)
-
 <h1><b>Plinian Core 3</b></h1> Plinian Core is a standard oriented to share species level information. Its hierarchical schema allows to develop species data sheets that can be shown in websites.
 
 
