@@ -71,7 +71,7 @@
   > (<a href="#ManagementAndConservation">ManagementAndConservation</a>) > <a href="#Objetives">Objetives</a> | <a href="#ManagementPlan">ManagementPlan</a> | <a href="#Actions">Actions</a> | <a href="#HumanAndEnvironmentalrelevance">HumanAndEnvironmentalrelevance</a> | <a href="#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></br>
   > <a href="#UsesManagementAndConservationUnstructured">UsesManagementAndConservationUnstructured</a></br>
 
-  <h3><a href="#associatedParty" target="_blank">associatedParty</a>, <a href="#References">References</a>, <a href="#AncillaryData">AncillaryData</a></h3></br>
+  <h3><a href="#associatedParty">associatedParty</a>, <a href="#MeasurementOrFact">MeasurementOrFact</a>, <a href="#References">References</a>, <a href="#AncillaryData">AncillaryData</a></h3></br>
 
 <BR />
 
@@ -497,8 +497,8 @@
     </TD>
 </TR>
 <TR>
-    <TD>Definition: A party associated with the resource. Parties have particular role.</TD>
-    <TD.</TD>
+    <TD>Definition:</TD>
+    <TD A party associated with the resource. Parties have particular role.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
@@ -507,6 +507,47 @@
 <TR>
     <TD>Details:</TD>
     <TD><a href="https://github.com/PlinianCore/Documentation/wiki/associatedParty">associatedParty</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR />
+
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="MeasurementOrFact">Term name: MeasurementOrFact</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/MeasurementOrFact</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> MeasurementOrFact</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>Unbounded</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    <a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass”>MeasurementOrFactClass</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TDThe MeasurementOrFactClass has been created to include the information to know with which element MeasurementOrFact is related ,thorugh the element called "relatedTo". The classes is used to defined in a conceptual way a ComplexType of the xsd file.
+
+Description of the morphology of the taxon (size, weight, perimeter, length, volume, life expectancy, etc.). Makes reference to any meristic data of the species (wing span/maximum/228.6/ cm).</TD>
+</TR>
+<TR>
+    <TD>Comment:</TD>
+    <TD>Information category concerning measurements, facts, characteristics, or assertions about a resource. <a href="http://rs.tdwg.org/dwc/terms/MeasurementOrFact">dwc:MeassurementOrFactClass</a></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/associatedParty">MeasurementOrFact</a></TD>
 </TR>
 </tbody>
 </table>
