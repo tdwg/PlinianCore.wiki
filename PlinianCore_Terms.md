@@ -8182,7 +8182,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <BR>
 
-
+<table cellspacing="0" class="border">
 <TR><TH colspan="2"><A name="Properties">Term name: Properties</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Properties</TD>
@@ -8220,7 +8220,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <BR>
 
-
+<table cellspacing="0" class="border">
 <TR><TH colspan="2"><A name="Potential">Term name: Potential</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Potential</TD>
@@ -8258,7 +8258,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <BR>
 
-
+<table cellspacing="0" class="border">
 <TR><TH colspan="2"><A name="UseNotes">Term name: UseNotes</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/UseNotes</TD>
