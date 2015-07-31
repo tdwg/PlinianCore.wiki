@@ -1668,9 +1668,9 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="SynonymUnstructured">Term name: SynonymUnstructured </A></TH></TR>
+<TR><TH colspan="2"><A name="SynonymsUnstructured">Term name: SynonymsUnstructured </A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/SynonymUnstructured </TD>
+    <TD>purl.org/pliniancore/terms/SynonymsUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[Synonyms|SynonymsClass]] <B>></B> SynonymUnstructured </TD>
@@ -1697,7 +1697,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/SynonymsClass#synonymsunstructured">SynonymUnstructured</a></TD>
+    <TD><a href="https://github.com/pliniancore/documentation/wiki/SynonymsClass#synonymsunstructured">SynonymsUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
