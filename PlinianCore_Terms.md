@@ -534,7 +534,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass”>MeasurementOrFactClass</a>
+    <a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass”>purl.org/pliniancore/classes/MeasurementOrFactClass</a>
     </TD>
 </TR>
 <TR>
