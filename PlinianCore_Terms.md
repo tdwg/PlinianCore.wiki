@@ -22,30 +22,30 @@
   > (<a href="#Synonyms">Synonyms</a>) > <a href="#SynonymName">SynonymName</a> | <a href="#SynonymStatus">SynonymStatus</a> | <a href="#SynonymsUnstructured">SynonymsUnstructured</a> <br>
   > (<a href="#CommonNames">CommonNames</a>) > <a href="#Name">Name</a> | <a href="#Language">Language</a> | <a href="#UsedIn">UsedIn</a> | <a href="#UsedBy">UsedBy</a> | <a href="#CommonNamesUnstructured">CommonNamesUnstructured</a><br>
   > (<a href="#Hierarchy">Hierarchy</a>) > <a href="#kingdom">kingdom</a> | <a href="#phylum">phylum</a> | <a href="#class">class</a> | <a href="#order">order</a> | <a href="#family">family</a> | <a href="#genus">genus</a> | <a href="#subgenus">subgenus</a> | <a href="#taxonRank">taxonRank</a> | <a href="#specificEpithet">specificEpithet</a> | <a href="#infraspecificEpithet">infraspecificEpithet</a> | <a href="#higherClassification">higherClassification</a> | <a href="#ParentTaxon">ParentTaxon</a><br>
-  > (<a href="#MiscDetails">MiscDetails</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#DetailUnstructured">DetailUnstructured</a><br>
+  > (<a href="#MiscDetails">MiscDetails</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#DetailUnstructured">DetailUnstructured</a><br>
   > <a href="#NomenclatureAndClassificationUnstructured">NomenclatureAndClassificationUnstructured</a>
 
   <h3><a href="#TaxonomicDescription">Taxonomic Description</a></h3>
   > <a href="#BriefDescription">BriefDescription</a><br>
-  > (<a href="#FullDescription">FullDescription</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#FullDescriptionUnstructured">FullDescriptionUnstructured</a><br>
+  > (<a href="#FullDescription">FullDescription</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#FullDescriptionUnstructured">FullDescriptionUnstructured</a><br>
   > (<a href="#IdentificationKeys">IdentificationKeys</a>) > <a href="#Keys">Keys</a><br>
   > <a href="#TaxonomicDescriptionUnstructured">TaxonomicDescriptionUnstructured</a><br>
 
 
   <h3><a href="#NaturalHistory">Natural History</a></h3>
-  > (<a href="#LifeForm">LifeForm</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#LifeFormUnstructured">LifeFormUnstructured</a><br>
-  > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#LifeCycle Unstructured">LifeCycleUnstructured</a><br>
-  > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a><br>
+  > (<a href="#LifeForm">LifeForm</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#LifeFormUnstructured">LifeFormUnstructured</a><br>
+  > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#LifeCycle Unstructured">LifeCycleUnstructured</a><br>
+  > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a><br>
   > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCyclesUnstructured">AnnualCyclesUnstructured</a> <br>
   > (<a href="#Feeding">Feeding</a>) > <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
   > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Dispersal-Type">Type</a> | <a href="#StructureDispersed"> StructureDispersed </a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
-  > (<a href="#Behavior">Behavior</a>) > <a href="#MeassurementOrFact">MeassurementOrFact </a> | <a href="#BehaviorUnstructured">BehaviorUnstructured</a> <br> 
+  > (<a href="#Behavior">Behavior</a>) > <a href="#MeasurementOrFact">MeasurementOrFact </a> | <a href="#BehaviorUnstructured">BehaviorUnstructured</a> <br> 
   > (<a href="#Interactions">Interactions</a>) > <a href="#InteractionSpecies">InteractionSpecies</a> | <a href="#InteractionSpeciesType">InteractionSpeciesType</a> | <a href="#InteractionUnstructured">InteractionUnstructured</a><br>
-  > (<a href="#MolecularData">MolecularData</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#MolecularDataUnstructured">MolecularDataUnstructured</a><br>
+  > (<a href="#MolecularData">MolecularData</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#MolecularDataUnstructured">MolecularDataUnstructured</a><br>
   > (<a href="#Migratory">Migratory</a>) > <a href="#Casues">Causes</a> | <a href="#patterns">Patterns</a> | <a href="#Routes">Routes</a> <a href="#Season">Season</a> | <a href="#MigratoryUnstructured">MigratoryUnstructured</a><br>
-  > (<a href="#EcologicalSignificance">EcologicalSignificance</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#EcologicalSignificanceUnstructured"> EcologicalSignificanceUnstructured</a><br>
+  > (<a href="#EcologicalSignificance">EcologicalSignificance</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#EcologicalSignificanceUnstructured"> EcologicalSignificanceUnstructured</a><br>
   > (<a href="#MiscDetails">MiscDetails</a>)<br>
-  > (<a href="#EnvironmentalEnvelope">EnvironmentalEnvelope</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#EnvironmentalEnvelopeUnstructured"> EnvironmentalEnvelopeUnstructured</a><br>
+  > (<a href="#EnvironmentalEnvelope">EnvironmentalEnvelope</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#EnvironmentalEnvelopeUnstructured"> EnvironmentalEnvelopeUnstructured</a><br>
   > <a href="#NaturalHistoryUnstructured">NaturalHistoryUnstructured</a><br>
 
 
@@ -55,7 +55,7 @@
  > <a href="#InvasivenessUnstructured">InvasivenessUnstructured</a><br>
 
   <h3><a href="#HabitatAndDistribution">Habitat and Distribution</a></h3>
-  > (<a href="#Habitats">Habitats</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#HabitatUnstructured">HabitatUnstructured</a><br>
+  > (<a href="#Habitats">Habitats</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#HabitatUnstructured">HabitatUnstructured</a><br>
   > (<a href="#Distribution">Distribution</a>) > <a href="#DistributionScope">DistributionScope</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateProvince">stateProvince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
   > (<a href="#Endemic">Endemic</a>) > <a href="#EndemicTo">EndemicTo</a> | <a href="#EndemicIn">EndemicIn</a> | <a href="#EndemicUnstructured">EndemicUnstructured</a></br>
   > <a href="#HabitatAndDistributionUnstructured">HabitatAndDistributionUnstructured</a></br>
@@ -64,7 +64,7 @@
   > (<a href="#Territory">Territory</a>) > <a href="#ExtentOfOccurrence">ExtentOfOccurrence</a> | <a href="#AreaOfOccupancy">AreaOfOccupancy</a> | <a href="#TerritoryUnstructured">TerritoryUnstructured</a><br>
   > (<a href="#PopulationBiology">PopulationBiology</a>) > <a href="#AbundanceData">AbundanceData</a> | <a href="#DensityData">DensityData</a> | <a href="#PatternDistribution">PatternDistribution</a> | <a href="#Size">Size</a> | <a href="#SexRatio">SexRatio</a> | <a href="#Fecundity">Fecundity</a> | <a href="#MortalityRate">MortalityRate</a> | <a href="#BirthRate">BirthRate</a> | <a href="#NumberIndividualsPerObservation">NumberIndividualsPerObservation</a> | <a href="#AverageDensity">AverageDensity</a> | <a href="#PopulationTrend">PopulationTrend</a> | <a href="#Recruitment">Recruitment</a> | <a href="#PopulationGrowthRate">PopulationGrowthRate</a> | <a href="#Emigration">Emigration</a> | <a href="#Immigration">Immigration</a> | <a href="#DescriptionLifeStages">DescriptionLifeStages</a> | <a href="#ProportionIndividualsPerStageLife">ProportionIndividualsPerStageLife</a> | <a href="#CarryingCapacity">CarryingCapacity</a> | <a href="#PopulationBiologyUnstructured">PopulationBiologyUnstructured</a><br>
   > (<a href="#ThreatStatus">ThreatStatus</a>) > <a href="#ThreatCategory">ThreatCategory</a> | <a href="#Authority">Authority</a> | <a href="#ThreatStatus-AppliesTo">AppliesTo</a> | <a href="#ThreatStatusUnstructured">ThreatStatusUnstructured</a></br>
-  > (<a href="#DirectThreats">DirectThreats</a>) > <a href="#MeassurementOrFact">MeassurementOrFact</a> | <a href="#DirectThreatUnstructured">DirectThreatUnstructured</a><br />
+  > (<a href="#DirectThreats">DirectThreats</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#DirectThreatUnstructured">DirectThreatUnstructured</a><br />
   > (<a href="#Legislation">Legislation</a>) > <a href="#LegislationName">LegislationName</a> | <a href="#ProtectionLegalStatus">ProtectionLegalStatus</a> | <a href="#LegislationRead">LegislationRead</a> | <a href="#Status">Status</a> | <a href="#Legislation-Type">Type</a> | <a href="#Norm">Norm</a> | <a href="#Legislation-AppliesTo">AppliesTo</a> | <a href="#LegislationUnstructured">LegislationUnstructured</a><br />
   > <a href="#DemographyAndThreatUnstructured">DemographyAndThreatUnstructured</a></br>
 
@@ -545,7 +545,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD>Information category concerning measurements, facts, characteristics, or assertions about a resource. <a href="http://rs.tdwg.org/dwc/terms/MeasurementOrFact">dwc:MeassurementOrFactClass</a></TD>
+    <TD>Information category concerning measurements, facts, characteristics, or assertions about a resource. <a href="http://rs.tdwg.org/dwc/terms/MeasurementOrFact">dwc:MeasurementOrFactClass</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
