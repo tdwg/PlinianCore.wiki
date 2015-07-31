@@ -7456,7 +7456,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <tbody>
 <TR><TH colspan="2"><A name="Status">Term name: Status</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/LegislationRead</TD>
+    <TD>purl.org/pliniancore/terms/Status</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[Legislation|LegislationClass]] <B>></B>  [[LegislationAtomized|LegislationAtomizedClass]] <B>></B> Status</TD>
