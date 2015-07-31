@@ -532,7 +532,7 @@
     <TD>Unbounded</TD>
 </TR>
 <TR>
-    <TD>Class:<a href="https://purl.org/pliniancore/clases/MeasurementOrFactClass">purl.org/pliniancore/clases/MeasurementOrFactClass</a></TD>
+    <TD>Class:</TD>
     <TD>
     <a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass”>MeasurementOrFactClass</a>
     </TD>
