@@ -713,7 +713,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 <tbody>
 <TR><TH colspan="2"><A name="citation">Term name: citation</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/dateStamp</TD>
+    <TD>purl.org/pliniancore/terms/citation</TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[Metadata|Metadata]] <B>></B> citation</TD>
