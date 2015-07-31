@@ -5313,7 +5313,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Route</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomized]] <B>></B> Route</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[Invasiveness|Invasiveness]] <B>></B> [[InvasivenessAtomized| InvasivenessAtomizedClass]] <B>></B> Route</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
