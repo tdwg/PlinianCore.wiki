@@ -532,7 +532,7 @@
     <TD>Unbounded</TD>
 </TR>
 <TR>
-    <TD>Class:</TD>
+    <TD>Class:<a href="https://purl.org/pliniancore/clases/MeasurementOrFactClass">purl.org/pliniancore/clases/MeasurementOrFactClass</a></TD>
     <TD>
     <a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass”>MeasurementOrFactClass</a>
     </TD>
@@ -574,9 +574,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Class:</TD>
-    <TD>
-    <a href="http://eol.org/info/148">EOL</a>
-    </TD>
+    <TD><a href="https://purl.org/pliniancore/classes/ReferencesClass">purl.org/pliniancore/classes/ReferencesClass</a></TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
@@ -584,7 +582,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD> </TD>
+    <TD><a href="http://eol.org/info/148">EOL</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
