@@ -38,9 +38,13 @@ A <b>controlled vocabulary</b> is recommended.
 
 >>> # TypeAttribute #
 
+>>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+
 >>> A <b>controlled vocabulary</b> is recommended. 
 
 >>> <b>e.g.</b> IUCN Conservation Actions Classification Scheme
+
+>>> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # HumanAndEnvironmentalrelevance #
 
