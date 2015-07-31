@@ -7647,7 +7647,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="DemographyAndThreatUnstructured">Term name: ThreatStatusUnstructured</A></TH></TR>
+<TR><TH colspan="2"><A name="DemographyAndThreatUnstructured">Term name: DemographyAndThreatUnstructured</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/DemographyAndThreatUnstructured</TD>
 </TR>
