@@ -7112,7 +7112,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/Authority</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[ThreatStatus|PThreatStatusClass]] <B>></B> [[ThreatStatusAtomized|ThreatStatusAtomizedClass]] <B>></B> Authority</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[ThreatStatus|ThreatStatusClass]] <B>></B> [[ThreatStatusAtomized|ThreatStatusAtomizedClass]] <B>></B> Authority</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
