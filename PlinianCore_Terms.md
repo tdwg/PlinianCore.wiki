@@ -20,7 +20,7 @@
   <h3><a href="#NomenclatureAndClassification">Nomenclature and Classification</a></h3>
   > (<a href="#TaxonRecordName">TaxonRecordName</a>) > <a href="#ScientificName">ScientificName</a><br>
   > (<a href="#Synonyms">Synonyms</a>) > <a href="#SynonymName">SynonymName</a> | <a href="#SynonymStatus">SynonymStatus</a> | <a href="#SynonymsUnstructured">SynonymsUnstructured</a> <br>
-  > (<a href="#CommonNames">CommonNames</a>) > <a href="#Name">Name</a> | <a href="#Language">Language</a> | <a href="#UsedIn">UsedIn</a> | <a href="#UsedBy">UsedBy</a> | <a href="#CommonNamesUnstructured">CommonNamesUnstructured</a><br>
+  > (<a href="#CommonNames">CommonNames</a>) > <a href="#Name">Name</a> | <a href="#CommonNames-Language">Language</a> | <a href="#UsedIn">UsedIn</a> | <a href="#UsedBy">UsedBy</a> | <a href="#CommonNamesUnstructured">CommonNamesUnstructured</a><br>
   > (<a href="#Hierarchy">Hierarchy</a>) > <a href="#kingdom">kingdom</a> | <a href="#phylum">phylum</a> | <a href="#class">class</a> | <a href="#order">order</a> | <a href="#family">family</a> | <a href="#genus">genus</a> | <a href="#subgenus">subgenus</a> | <a href="#taxonRank">taxonRank</a> | <a href="#specificEpithet">specificEpithet</a> | <a href="#infraspecificEpithet">infraspecificEpithet</a> | <a href="#higherClassification">higherClassification</a> | <a href="#ParentTaxon">ParentTaxon</a><br>
   > (<a href="#MiscDetails">MiscDetails</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#DetailUnstructured">DetailUnstructured</a><br>
   > <a href="#NomenclatureAndClassificationUnstructured">NomenclatureAndClassificationUnstructured</a>
@@ -1783,9 +1783,9 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Language">Term name: Language </A></TH></TR>
+<TR><TH colspan="2"><A name="CommonName-Language">Term name: Language </A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Language </TD>
+    <TD>purl.org/pliniancore/terms/CommonName-Language </TD>
 </TR>
 <TR><TD>Source:</TD>
     <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B>  [[CommonNames|CommonNamesClass]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomizedClass]] <B>></B> Language </TD>
