@@ -2051,7 +2051,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="phylum">Term name: class </A></TH></TR>
+<TR><TH colspan="2"><A name="class">Term name: class </A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/class</TD>
 </TR>
