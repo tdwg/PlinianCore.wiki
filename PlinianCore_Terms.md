@@ -42,7 +42,7 @@
   > (<a href="#Behavior">Behavior</a>) > <a href="#MeasurementOrFact">MeasurementOrFact </a> | <a href="#BehaviorUnstructured">BehaviorUnstructured</a> <br> 
   > (<a href="#Interactions">Interactions</a>) > <a href="#InteractionSpecies">InteractionSpecies</a> | <a href="#InteractionSpeciesType">InteractionSpeciesType</a> | <a href="#InteractionUnstructured">InteractionUnstructured</a><br>
   > (<a href="#MolecularData">MolecularData</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#MolecularDataUnstructured">MolecularDataUnstructured</a><br>
-  > (<a href="#Migratory">Migratory</a>) > <a href="#Causes">Causes</a> | <a href="#patterns">Patterns</a> | <a href="#Routes">Routes</a> <a href="#Season">Season</a> | <a href="#MigratoryUnstructured">MigratoryUnstructured</a><br>
+  > (<a href="#Migratory">Migratory</a>) > <a href="#Causes">Causes</a> | <a href="#Patterns">Patterns</a> | <a href="#Routes">Routes</a> <a href="#Season">Season</a> | <a href="#MigratoryUnstructured">MigratoryUnstructured</a><br>
   > (<a href="#EcologicalSignificance">EcologicalSignificance</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#EcologicalSignificanceUnstructured"> EcologicalSignificanceUnstructured</a><br>
   > (<a href="#MiscDetails">MiscDetails</a>)<br>
   > (<a href="#EnvironmentalEnvelope">EnvironmentalEnvelope</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#EnvironmentalEnvelopeUnstructured"> EnvironmentalEnvelopeUnstructured</a><br>
@@ -3998,12 +3998,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Patters">Term name: Patters</A></TH></TR>
+<TR><TH colspan="2"><A name="Patterns">Term name: Patterns</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Patters</TD>
+    <TD>purl.org/pliniancore/terms/Patterns</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|MigratoryClass]] <B>></B> [[MigratoryAtomized| MigratoryAtomizedClass]] <B>></B> Patters</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Migratory|MigratoryClass]] <B>></B> [[MigratoryAtomized| MigratoryAtomizedClass]] <B>></B> Patterns</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -4027,7 +4027,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#patters">Patters</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#patterns">Patterns</a></TD>
 </TR>
 </tbody>
 
