@@ -42,7 +42,7 @@
   > (<a href="#Behavior">Behavior</a>) > <a href="#MeasurementOrFact">MeasurementOrFact </a> | <a href="#BehaviorUnstructured">BehaviorUnstructured</a> <br> 
   > (<a href="#Interactions">Interactions</a>) > <a href="#InteractionSpecies">InteractionSpecies</a> | <a href="#InteractionSpeciesType">InteractionSpeciesType</a> | <a href="#InteractionUnstructured">InteractionUnstructured</a><br>
   > (<a href="#MolecularData">MolecularData</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#MolecularDataUnstructured">MolecularDataUnstructured</a><br>
-  > (<a href="#Migratory">Migratory</a>) > <a href="#Casues">Causes</a> | <a href="#patterns">Patterns</a> | <a href="#Routes">Routes</a> <a href="#Season">Season</a> | <a href="#MigratoryUnstructured">MigratoryUnstructured</a><br>
+  > (<a href="#Migratory">Migratory</a>) > <a href="#Causes">Causes</a> | <a href="#patterns">Patterns</a> | <a href="#Routes">Routes</a> <a href="#Season">Season</a> | <a href="#MigratoryUnstructured">MigratoryUnstructured</a><br>
   > (<a href="#EcologicalSignificance">EcologicalSignificance</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#EcologicalSignificanceUnstructured"> EcologicalSignificanceUnstructured</a><br>
   > (<a href="#MiscDetails">MiscDetails</a>)<br>
   > (<a href="#EnvironmentalEnvelope">EnvironmentalEnvelope</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#EnvironmentalEnvelopeUnstructured"> EnvironmentalEnvelopeUnstructured</a><br>
