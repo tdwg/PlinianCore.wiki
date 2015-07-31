@@ -14,7 +14,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > <b>Quick Reference:</b> <a href="http://dublincore.org/documents/dcmi-terms/#terms-identifier">dc:identifier</a>
 
-> <b>Class:</b>
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # DataType #
 
@@ -22,6 +22,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Required. Describes the nature of the resource using the DCMI Type vocabulary: http://purl.org/dc/dcmitype/MovingImage, http://purl.org/dc/dcmitype/Sound, http://purl.org/dc/dcmitype/StillImage and http://purl.org/dc/dcmitype/Text.
 
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # MimeType #
 
@@ -29,13 +30,17 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Describes the file format of the resource. Recommended for use in media resources, but not needed for text descriptions.
 
-> <b>e.g.</b> application/pdf, audio/mpeg, audio/x-ms-wma, audio/x-pn-realaudio, audio/x-realaudio, audio/x-wav, image/bmp, image/gif, image/jpeg, image/png, image/svg+xml, image/tiff, text/html, text/plain, text/richtext, text/rtf, text/xml, video/mp4, video/mpeg, video/quicktime, video/x-flv, video/x-ms-wmv.      
+> <b>e.g.</b> application/pdf, audio/mpeg, audio/x-ms-wma, audio/x-pn-realaudio, audio/x-realaudio, audio/x-wav, image/bmp, image/gif, image/jpeg, image/png, image/svg+xml, image/tiff, text/html, text/plain, text/richtext, text/rtf, text/xml, video/mp4, video/mpeg, video/quicktime, video/x-flv, video/x-ms-wmv. 
+
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)     
 
 > # agent #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
 > Examples of an agent include a person, organization, and software agent which has contributed to the creation of the resource. Strongly recommended to include the role the agent played in the creation of the resource.
+
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 > # dcterms:created #
 
