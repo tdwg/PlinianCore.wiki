@@ -34,7 +34,7 @@
 
   <h3><a href="#NaturalHistory">Natural History</a></h3>
   > (<a href="#LifeForm">LifeForm</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#LifeFormUnstructured">LifeFormUnstructured</a><br>
-  > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#LifeCycle Unstructured">LifeCycleUnstructured</a><br>
+  > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#LifeCycleUnstructured">LifeCycleUnstructured</a><br>
   > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a><br>
   > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCyclesUnstructured">AnnualCyclesUnstructured</a> <br>
   > (<a href="#Feeding">Feeding</a>) > <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
