@@ -178,7 +178,9 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> Anything can be put in here. Use only when necessary as information in this element may be ignored by consumers
+> Anything can be put in here. Use only when necessary as information in this element may be ignored by consumers.
+
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
 <h3><b>Legend:</b></h3>
 
