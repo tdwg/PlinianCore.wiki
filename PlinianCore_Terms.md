@@ -7266,7 +7266,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>purl.org/pliniancore/terms/DirectThreatUnstructured</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[DirectThreat|DirectThreatClass]] <B>></B> DirectThreatUnstructured</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[DirectThreats|DirectThreatsClass]] <B>></B> DirectThreatUnstructured</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
