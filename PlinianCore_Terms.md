@@ -533,9 +533,7 @@
 </TR>
 <TR>
     <TD>Class:</TD>
-    <TD>
-    <a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass”>purl.org/pliniancore/classes/MeasurementOrFactClass</a>
-    </TD>
+<TD><a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass">purl.org/pliniancore/classes/MeasurementOrFactClass</a></TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
