@@ -13,10 +13,10 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 > Information category concerning relations between resources (instances or records, such as Occurrences, Taxa, Locations, Events,...).
 
 > <b>e.g.</b>
-	"Apis mellifera polinates Cistus ladanifer"
-	relationshipOfResource: polinator
-	resourceID: [the id of the taxon of the record] ("Apis mellifera")
-	relatedResourceID: [identifier for a related resource] ("Cistus ladanifer")
+	* "Apis mellifera polinates Cistus ladanifer"
+	* relationshipOfResource: polinator
+	* resourceID: [the id of the taxon of the record] ("Apis mellifera")
+	* relatedResourceID: [identifier for a related resource] ("Cistus ladanifer")
 
 
 > <b> Class:</b> [ResourceRelationShipClass](https://github.com/pliniancore/documentation/wiki/ResourceRelationShipClass)
@@ -31,7 +31,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > <b>e.g.</b>
 
-InteractionSpeciesType:  "ecological role" . Others could be "food chain" and associate terms: feeds on, patasites, decomposes,…) 
+* InteractionSpeciesType:  "ecological role" . Others could be "food chain" and associate terms: feeds on, patasites, decomposes,…) 
 
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
