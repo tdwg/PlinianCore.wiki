@@ -3,8 +3,9 @@
 
 > [About Plinian Core] (https://github.com/PlinianCore/Documentation/wiki/About)
 
- <b>Abstract Model [Abstract Model v3.2.1 ] to be kept stable until Oct. 2016 
-(https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/abstract%20models/stable%20version/PlinianCore_AbstractModel_v3.2.1.xsd)<BR />
+ <b>Abstract Model [Abstract Model v3.2.1 ] to be kept stable until Oct. 2016 </b>
+
+> (https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/abstract%20models/stable%20version/PlinianCore_AbstractModel_v3.2.1.xsd)<BR />
 > If we want to validate the Abstract Model schema we are going to have to download all the files, that are located in this link: [xsd abstract-model stable-version](https://github.com/PlinianCore/Sources/tree/master/xsd/abstract%20models/stable%20version)
 
 <b>Application profiles already defined:</b>
