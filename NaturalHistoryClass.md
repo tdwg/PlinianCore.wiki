@@ -15,7 +15,7 @@ Most relevant description of the species.
 
 > General appearance. Characteristic mode of growth or occurrence associated to the environment, particularly for plants. Comprising the size, shape, texture and orientation. 
 
-> A<b> controlled vocabulary</b> is recommended ().
+> A<b> controlled vocabulary</b> is recommended.
 
 > <b>e.g.</b>  
 Raunkiær  system for categorizing plants life-form 
