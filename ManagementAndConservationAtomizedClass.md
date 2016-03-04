@@ -32,6 +32,8 @@ A <b>controlled vocabulary</b> is recommended.
 
 >> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
+> A plan guiding the overall management actions
+
 >> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
 >> # Actions #
