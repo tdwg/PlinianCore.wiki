@@ -15,7 +15,7 @@ Species geographical  distribution.
 
 > Name of the geographic entity. A controlled vocabulary --as specified in the <b>Catalogue</b> element-- is recommended.
 
-> <b>e.g. Spain; Aguascalientas; Alabama; Ambon</b>
+> <b>e.g.</b> Spain; Aguascalientas; Alabama; Ambon
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
