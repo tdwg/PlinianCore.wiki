@@ -48,7 +48,7 @@ A <b>controlled vocabulary</b> is recommended.
 
 >>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
->>> A <b>controlled vocabulary</b> defining the Action typeis recommended. 
+>>> A <b>controlled vocabulary</b> defining the Action types recommended. 
 
 
 >>> <b>e.g.</b> IUCN Conservation Actions Classification Scheme
