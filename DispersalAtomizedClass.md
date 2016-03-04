@@ -10,7 +10,7 @@ The permanent spreading of individuals away from each other not including return
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Context in which dispersed information is expressed: e.g. time or geographical scales, 
+> Context in which dispersed information is expressed: e.g. time or geographical scale. 
 
 > <b>Class:</b> [MeasurementOrFactClass](https://github.com/pliniancore/documentation/wiki/MeasurementOrFactClass)
 
