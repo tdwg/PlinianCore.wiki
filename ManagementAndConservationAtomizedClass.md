@@ -59,6 +59,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
+> Impact or value an species has either on the environment or on humans, and that justify management measures.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
