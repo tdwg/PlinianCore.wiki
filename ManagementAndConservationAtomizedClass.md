@@ -48,7 +48,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 >>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
->>> A <b>controlled vocabulary</b> defining the Action types recommended. 
+>>> A <b>controlled vocabulary</b> defining the Action types (Term Type). 
 
 
 >>> <b>e.g.</b> IUCN Conservation Actions Classification Scheme
