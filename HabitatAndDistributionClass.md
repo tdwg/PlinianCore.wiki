@@ -30,7 +30,7 @@ Habitat and distribution of the species.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Organism that lives exclusively in a particular territory and can not be found anywhere else.
+> A marker that indicates that an organism lives exclusively in a particular territory and can not be found anywhere else.
 
 > <b>Class:</b> [EndemicClass](https://github.com/pliniancore/documentation/wiki/EndemicClass)
 
