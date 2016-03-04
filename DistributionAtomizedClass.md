@@ -13,7 +13,7 @@ Species geographical  distribution.
 
 > # GeographicEntity #
 
-> Name of the geographic entity.
+> Name of the geographic entity. A controlled vocabulary --as specified in the <b>Catalogue</b> element-- is recommended.
 
 > <b>e.g. Spain; Aguascalientas; Alabama; Ambon</b>
 
@@ -27,8 +27,6 @@ Species geographical  distribution.
 
 > <b>e.g. </b>
 > Countries ccording to [ISO 3166](https://www.iso.org/obp/ui/#search); World geographical scheme for recording plant distributions (https://github.com/tdwg/prior-standards/tree/master/world-geographical-scheme-for-recording-plant-distributions)
-
-> A <b>controlled vocabulary</b> is recommended.
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
