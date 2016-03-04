@@ -32,11 +32,13 @@ A <b>controlled vocabulary</b> is recommended.
 
 >> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> A plan guiding the overall management actions
+> A plan guiding the overall management project
 
 >> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
 >> # Actions #
+
+> Individual tasks in which a management project can be atomized
 
 >> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)
 
