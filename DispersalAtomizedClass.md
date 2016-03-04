@@ -18,6 +18,7 @@ The permanent spreading of individuals away from each other not including return
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
+> Means or vector of dispersal
 > A <b>controlled vocabulary</b> is recommended.
 
 > <b>e.g.</b> Zoochory, Anemochory, Hydrochory, Barochory, Autochory
