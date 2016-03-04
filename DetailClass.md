@@ -1,5 +1,6 @@
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
+> A particular fact or item expred as a value and/or extra information as ancillary data
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p134.png)
 
