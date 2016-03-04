@@ -11,11 +11,11 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > Type of management.
 
-<b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
-A <b>controlled vocabulary</b> is recommended. 
+>A <b>controlled vocabulary</b> is recommended. 
 
-<b>e.g.</b> Conservation, management, restoration, eradication...
+> <b>e.g.</b> Conservation, management, restoration, eradication...
 
 
 > # Objectives #
@@ -32,7 +32,7 @@ A <b>controlled vocabulary</b> is recommended.
 
 >> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> A plan guiding the overall management project
+>> A plan guiding the overall management project
 
 >> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
 
