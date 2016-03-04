@@ -4,7 +4,7 @@ Uses: Ways in which species are utilized by people, including Folklore.
 
 Management: actions aimed at conserving or recovering species.
 
-Conservation: undertaken interventions designed to preserve species.
+Conservation status.
  
 > **Class:** [UsesManagementAndConservationClass] (https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass)
 
