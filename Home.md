@@ -27,29 +27,11 @@ Below, you can see a structure that can be used to look at the elements that mak
 Plinian core is made up for a group of elements that you can see below:
 
 <h2><b>- List of terms:</b></h2>
->  * [Plinian Core Terms](PlinianCore_Terms)
-    * [Dataset](DataSet)
-      * [Metadata](Metadata)
-         * [Dataset_ID](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id)
-         * [dateStamp](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dateStamp)<br/>
-         * [citation](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#citation)<br/>
-         * [dataset](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)<br/>
-         * [resourceLogoUrl](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#respurceLogoUrl)<br/>
-         * [References](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#References)<br/>
-       * [TaxonRecord](TaxonRecord)
-         * [RecordMetadata](RecordMetadata)
-         * [BaseElements](BaseElements)
-         * [NomenclatureAndClassification](NomenclatureAndClassification)
-         * [TaxonomicDescription](TaxonomicDescription)
-         * [NaturalHistory](NaturalHistory)
-         * [Invasiveness](Invasiveness)
-         * [HabitatAndDistribution](HabitatAndDistribution)
-         * [DemographyAndThreat](DemographyAndThreat)
-         * [UsesManagementAndConservation](UsesManagementAndConservation)
-         * [associatedParty](associatedParty)
-         * [References](References)
-         * [AncillaryData](AncillaryData)
-       * [AncillaryData](AncillaryData)
+
+> This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core classes (elements that have other elements to describe them). Elements describing any given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index. This list is divided in to sections:
+
+>       - [[List 1|PlinianCore_Terms_1]]
+>       - [[List 2|PlinianCore_Terms_2]]
 
 
 
