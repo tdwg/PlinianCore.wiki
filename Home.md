@@ -30,8 +30,8 @@ Plinian core is made up for a group of elements that you can see below:
 
 > This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core classes (elements that have other elements to describe them). Elements describing any given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index. This list is divided in to sections:
 
->       - [List 1](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms_1)
->       - [List 2](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms_2)
+  * [List 1](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms_1)
+  * [List 2](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms_2)
 
 
 
