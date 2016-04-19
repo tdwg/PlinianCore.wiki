@@ -2,4 +2,4 @@
 
   * [The first part contains the following terms](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms_1): Metadata, BaseElements, RecordMetadata, NomenclatureAndClassification, TaxonomicDescription and NaturalHistory.
   
-  * [The second part contains the following terms](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms_2):Invasiveness, HabitatAndDistribution, DemographyAndThreat, UsesManagementAndConservation, associatedParty, MeasurementOrFact, References and AncillaryData.
+  * [The second part contains the following terms](https://github.com/PlinianCore/Documentation/wiki/PlinianCore_Terms_2): Invasiveness, HabitatAndDistribution, DemographyAndThreat, UsesManagementAndConservation, associatedParty, MeasurementOrFact, References and AncillaryData.
