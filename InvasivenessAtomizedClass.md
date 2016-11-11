@@ -66,7 +66,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
 
-> Mechanism of introduction or impact to a new location..
+> Mechanism of introduction or impact to a new location. This is equivalent and probably replaceable by gisin:impactMechanism.
 
 > <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
