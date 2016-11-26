@@ -37,7 +37,7 @@ Information about the distribution of the species based on the studied specimens
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> This field specifies temporal coverage, and allows coverages to be a single point in time, multiple points in time, or a range of dates.
+> This field specifies temporal coverage, and allows coverages to be a single point in time, multiple points in time, or a range of dates. Dates can be expressed in terms of both calendar dates and geologic dating systems.
 
 > <b>Quick Reference:</b> http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage
 
