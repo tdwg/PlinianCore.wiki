@@ -7,7 +7,7 @@ Species geographical  distribution.
 
 ## Two ways to represent the Distribution ##
 
-**Option 1: **
+**Option 1:**
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)
 
