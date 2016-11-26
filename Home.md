@@ -21,7 +21,7 @@
 
 > <b>Documentation AM v3.2.1: </b>[Flat format] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index.html) 
 
-> <b>Poster:</b> [posterTDWG2013] (http://purl.org/pliniancore/posterTDWG2013)
+> <b>Poster:</b> [posterTDWG2013] (http://purl.org/pliniancore/posterTDWG2013)<br/>
 > <b>Poster:</b> [posterTDWG2016] ()
 
 Below, you can see a structure that can be used to look at the elements that make up Plinian Core 3.
