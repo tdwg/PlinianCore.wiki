@@ -11,9 +11,9 @@
 
 > Description of the conservation status. 
 
-> A <b>controlled vocabulary</b> is recommended.
+> A <b>controlled vocabulary</b> is recommended. e.g: IUCN Red List Categories.
 
-> <b>e.g.</b> IUCN Red List Categories.
+> <b>e.g.</b> "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
@@ -22,6 +22,8 @@
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)
 
 > Organism or institution that assess the status.
+
+> <b>e.g.</b> The International Union for Conservation of Nature (IUCN)
 
 > <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
 
