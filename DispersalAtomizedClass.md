@@ -30,7 +30,7 @@ The permanent spreading of individuals away from each other not including return
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> A <b>controlled vocabulary</b> is recommended.
+> Mechanism or structure which seeds are dispersed. A <b>controlled vocabulary</b> is recommended.
 
 > <b>e.g.</b> Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals
 

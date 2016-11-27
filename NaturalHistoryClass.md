@@ -93,7 +93,7 @@ tree, shrub, herb.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
 
-> Information on the chemical structures and biological processes at the molecular level: DNA and proteins sequences, protein structures, expression profiles of genes protein domains, families of genes,  mutations, polymorphisms, involvement in disease, ... Placeholder for connecting with standards developed by specialists, <b>e.g.</b> Standards for Data Exchange and Management from Scalalife (http://www.scalalife.eu/content/data).
+> Information on the chemical structures and biological processes at the molecular level: DNA and proteins sequences, protein structures, expression profiles of genes protein domains, families of genes,  mutations, polymorphisms, involvement in disease, ... Placeholder for connecting with standards developed by specialists, <b>e.g.</b> Standards for Data Exchange and Management from Scalalife (http://www.scalalife.eu/content/data.html).
 
 > <b>Class:</b> [MolecularDataClass](https://github.com/pliniancore/documentation/wiki/MolecularDataClass)
 

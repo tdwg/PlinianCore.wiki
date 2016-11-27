@@ -34,7 +34,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> By which means a species occupies a new territoriy
+> By which means a species occupies a new territory
 
 > <b>e.g.</b> fishing boats; dirty boots, cars (Aedes albopictus)
 
