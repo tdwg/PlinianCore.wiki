@@ -29,7 +29,7 @@ National and/or regional law or group of laws.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
-> The oficial document in which the user can read the legislation.
+> The official document in which the user can read the legislation.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -57,7 +57,11 @@ National and/or regional law or group of laws.
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
+> Norms are general legal principles that are widely accepted. This acceptance is evidenced in a number of ways, such as international agreements, national legislation, domestic and international judicial decisions, and scholarly writings.
+
 > A <b>controlled vocabulary</b> is recommended.
+
+> <b>e.g.</b> Law 243 of 1995, International Convention for the Protection of Plants Varieties.
 
 > <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
 
@@ -66,6 +70,8 @@ National and/or regional law or group of laws.
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
 
 > Location where the legislation is used.
+
+> Please see the individual sub fields in DistributionClass for specific examples.
 
 > <b>Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
 
