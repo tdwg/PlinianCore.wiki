@@ -34,7 +34,7 @@
   > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#LifeCycleUnstructured">LifeCycleUnstructured</a><br>
   > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a><br>
   > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCyclesUnstructured">AnnualCyclesUnstructured</a> <br>
-  > (<a href="#Feeding">Feeding</a>) > <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
+  > (<a href="#Feeding">Feeding</a>) > <a href="#Type">Type</a> | <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
   > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Dispersal-Type">Type</a> | <a href="#StructureDispersed"> StructureDispersed </a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
   > (<a href="#Behavior">Behavior</a>) > <a href="#MeasurementOrFact">MeasurementOrFact </a> | <a href="#BehaviorUnstructured">BehaviorUnstructured</a> <br> 
   > (<a href="#Interactions">Interactions</a>) > <a href="#InteractionSpecies">InteractionSpecies</a> | <a href="#InteractionSpeciesType">InteractionSpeciesType</a> | <a href="#InteractionUnstructured">InteractionUnstructured</a><br>
@@ -3220,6 +3220,48 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
 <BR>
 
 <table cellspacing="0" class="border">
+
+<tbody>
+<TR><TH colspan="2"><A name="Strategy">Term name: Type</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/Strategy</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> Type</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:
+</TD>
+    <TD>Primary diet source. A controlled vocabulary is recommended.</TD>
+</TR>
+<TR>
+    <TD>Comment: </TD>
+    <TD>References:
+Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA.
+Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: http://dicciomed.eusal.es. Fecha de consulta 15/08/2012.
+Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.
+Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión ¬¬Nacional para el Conocimiento y Uso de la Biodiversidad.
+Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.</TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategy">Type</a></TD>
+</TR>
+</tbody>
+
+
 <tbody>
 <TR><TH colspan="2"><A name="Strategy">Term name: Strategy</A></TH></TR>
 <TR><TD>Identifier:</TD>
