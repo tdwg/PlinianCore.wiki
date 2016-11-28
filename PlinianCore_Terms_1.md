@@ -3224,7 +3224,7 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
 <tbody>
 <TR><TH colspan="2"><A name="FeedingType">Term name: FeedingType</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/FeedingType</TD>
+    <TD>purl.org/pliniancore/terms/FeedingType </TD>
 </TR>
 <TR><TD>Source:</TD>
         <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> Type</TD>
