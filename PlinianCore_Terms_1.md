@@ -34,7 +34,7 @@
   > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#LifeCycleUnstructured">LifeCycleUnstructured</a><br>
   > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a><br>
   > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCyclesUnstructured">AnnualCyclesUnstructured</a> <br>
-  > (<a href="#Feeding">Feeding</a>) > <a href="#Type">Type</a> | <a href="#Strategy">Strategy</a> | <a href="#StrategyRemarks">StrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
+  > (<a href="#Feeding">Feeding</a>) > <a href="#Type">Type</a> | <a href="#TrophicStrategy">TrophicStrategy</a> | <a href="#TrophicStrategyRemarks">TrophicStrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
   > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Dispersal-Type">Type</a> | <a href="#StructureDispersed"> StructureDispersed </a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
   > (<a href="#Behavior">Behavior</a>) > <a href="#MeasurementOrFact">MeasurementOrFact </a> | <a href="#BehaviorUnstructured">BehaviorUnstructured</a> <br> 
   > (<a href="#Interactions">Interactions</a>) > <a href="#InteractionSpecies">InteractionSpecies</a> | <a href="#InteractionSpeciesType">InteractionSpeciesType</a> | <a href="#InteractionUnstructured">InteractionUnstructured</a><br>
@@ -3222,9 +3222,9 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
 <table cellspacing="0" class="border">
 
 <tbody>
-<TR><TH colspan="2"><A name="Type">Term name: Type</A></TH></TR>
+<TR><TH colspan="2"><A name="FeedingType">Term name: FeedingType</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Type</TD>
+    <TD>purl.org/pliniancore/terms/FeedingType</TD>
 </TR>
 <TR><TD>Source:</TD>
         <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> Type</TD>
@@ -3257,18 +3257,18 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategy">Type</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#type">FeedingType</a></TD>
 </TR>
 </tbody>
 
 
 <tbody>
-<TR><TH colspan="2"><A name="Strategy">Term name: Strategy</A></TH></TR>
+<TR><TH colspan="2"><A name="TrophicStrategy">Term name: TrophicStrategy</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Strategy</TD>
+    <TD>purl.org/pliniancore/terms/FeedingTrophicStrategy</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> Strategy</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> TrophicStrategy</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3298,7 +3298,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategy">Strategy</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategy">TrophicStrategy</a></TD>
 </TR>
 </tbody>
 
@@ -3307,12 +3307,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="StrategyRemarks">Term name: StrategyRemarks</A></TH></TR>
+<TR><TH colspan="2"><A name="TrophicStrategyRemarks">Term name: TrophicStrategyRemarks</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/StrategyRemarks</TD>
+    <TD>purl.org/pliniancore/terms/TrophicStrategyRemarks</TD>
 </TR>
 <TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> StrategyRemarks </TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> TrophicStrategyRemarks </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -3336,7 +3336,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategyremarks">StrategyRemarks</a></TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategyremarks">TrophicStrategyRemarks</a></TD>
 </TR>
 </tbody>
 
