@@ -3222,9 +3222,9 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
 <table cellspacing="0" class="border">
 
 <tbody>
-<TR><TH colspan="2"><A name="Strategy">Term name: Type</A></TH></TR>
+<TR><TH colspan="2"><A name="Type">Term name: Type</A></TH></TR>
 <TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/Strategy</TD>
+    <TD>purl.org/pliniancore/terms/Type</TD>
 </TR>
 <TR><TD>Source:</TD>
         <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NaturalHistory| NaturalHistory]] <B>></B> [[Feeding|FeedingClass]] <B>></B> [[FeedingAtomized|FeedingAtomizedClass]] <B>></B> Type</TD>
