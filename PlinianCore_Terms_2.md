@@ -22,7 +22,7 @@
 
  <h3><a href="#UsesManagementAndConservation">Uses, Management and Conservation</a></h3>
   > (<a href="#Uses">Uses</a>) > <a href="#SourceOfInformation">SourceOfInformation</a> | <a href="#Use-Value">Use-Value</a> | <a href="#PartUsed">PartUsed</a> | <a href="#Users">Users</a> | <a href="#Organisms">Organisms</a> | <a href="#VernacularNameUseAnnotations">VernacularNameUseAnnotations</a> | <a href="#ProductionDetails">ProductionDetails</a> | <a href="#MeansOfApplication-Administration">MeansOfApplication-Administration</a> | <a href="#SeasonOfAvailability-Use">SeasonOfAvailability-Use</a> | <a href="#Conservation-ExplotationData">Conservation-ExplotationData</a> | <a href="#UseTypeAtomized">UseTypeAtomized</a> | <a href="#Economics">Economics</a> | <a href="#RatingPopularity">RatingPopularity</a> | <a href="#Properties">Properties</a> | <a href="#Potential">Potential</a> | <a href="#UseNotes">UseNotes</a> | <a href="#UsesUnstructured">UsesUnstructured</a><br>
-  > (<a href="#ManagementAndConservation">ManagementAndConservation</a>) > <a href="#ManagementAndConservationType">ManagementAndConservationType</a> | <a href="#Objetives">Objetives</a> | <a href="#ManagementPlan">ManagementPlan</a> | <a href="#Actions">Actions</a> | <a href="#HumanAndEnvironmentalrelevance">HumanAndEnvironmentalrelevance</a> | <a href="#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></br>
+  > (<a href="#ManagementAndConservation">ManagementAndConservation</a>) > <a href="#ManagementAndConservationType">ManagementAndConservationType</a> | <a href="#Objetives">Objetives</a> | <a href="#ManagementPlan">ManagementPlan</a> | <a href="#Actions">Actions</a> | <a href="#ActionsType">ActionsType</a> | <a href="#HumanAndEnvironmentalrelevance">HumanAndEnvironmentalrelevance</a> | <a href="#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></br>
   > <a href="#UsesManagementAndConservationUnstructured">UsesManagementAndConservationUnstructured</a></br>
 
   <h3><a href="#associatedParty">associatedParty</a>, <a href="#MeasurementOrFact">MeasurementOrFact</a>, <a href="#References">References</a>, <a href="#AncillaryData">AncillaryData</a></h3></br>
@@ -4388,6 +4388,43 @@
 <TR>
     <TD>Details:</TD>
     <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#actions">Actions</a></TD>
+</TR>
+</tbody>
+</table>
+
+<BR>
+
+<table cellspacing="0" class="border">
+<TR><TH colspan="2"><A name="ActionsType">Term name: ActionsType</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/ActionsType</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[UsesManagementAndConservation|UsesManagementAndConservation]] <B>></B>  [[ManagementAndConservation|ManagementAndConservationClass]] <B>></B> [[ManagementAndConservationAtomized|ManagementAndConservationAtomizedClass]] <B>></B> ActionsType</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>unbounded</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>A controlled vocabulary defining the Action types (Term Type). Each action must have one type. In the case that one action doesn't have type then put blank. e.g: IUCN Conservation Actions Classification Scheme. Each level must be separated by '-' and each type must be separated by ';'. e.g. 5 Law and policy - 5.4 Compliance and enforcement - 5.4.2 National level; 4 Education and awareness-4.1 Formal education</TD>
+</TR>
+<TR>
+    <TD>Comments:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationAtomizedClass#actionstypeattribute">ActionsType</a></TD>
 </TR>
 </tbody>
 </table>
