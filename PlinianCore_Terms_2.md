@@ -8,7 +8,7 @@
 
   <h3><a href="#HabitatAndDistribution">Habitat and Distribution</a></h3>
   > (<a href="#Habitats">Habitats</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#HabitatUnstructured">HabitatUnstructured</a><br>
-  > (<a href="#Distribution">Distribution</a>) > <a href="#DistributionScope">DistributionScope</a> | <a href="#DistributionScopeType">DistributionScopeType</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateProvince">stateProvince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
+  > (<a href="#Distribution">Distribution</a>) > <a href="#DistributionType">DistributionType</a> | <a href="#DistributionScope">DistributionScope</a> | <a href="#DistributionScopeType">DistributionScopeType</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateProvince">stateProvince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
   > (<a href="#Endemic">Endemic</a>) > <a href="#EndemicTo">EndemicTo</a> | <a href="#EndemicIn">EndemicIn</a> | <a href="#EndemicUnstructured">EndemicUnstructured</a></br>
   > <a href="#HabitatAndDistributionUnstructured">HabitatAndDistributionUnstructured</a></br>
 
@@ -1280,6 +1280,45 @@
 
 
 <BR>
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="DistributionType">Term name: DistributionType</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/plic/terms/DistributionType</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD> Only It's used for the implementation of IP Application Profile.
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>With this term we can identify, e.g: in the IPT, if the Distribution is related with Species Distribution, ThreatStatus Distribution or Legislation Distribution. A controlled vocabulary is recommended: SD, THD, LED.
+</TD>
+</TR>
+<TR>
+    <TD>Comments: </TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD></TD>
+</TR>
+</tbody>
+</table>
 
 <table cellspacing="0" class="border">
 <tbody>
