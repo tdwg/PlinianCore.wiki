@@ -17,7 +17,7 @@
   > (<a href="#PopulationBiology">PopulationBiology</a>) > <a href="#AbundanceData">AbundanceData</a> | <a href="#DensityData">DensityData</a> | <a href="#PatternDistribution">PatternDistribution</a> | <a href="#Size">Size</a> | <a href="#SexRatio">SexRatio</a> | <a href="#Fecundity">Fecundity</a> | <a href="#MortalityRate">MortalityRate</a> | <a href="#BirthRate">BirthRate</a> | <a href="#NumberIndividualsPerObservation">NumberIndividualsPerObservation</a> | <a href="#AverageDensity">AverageDensity</a> | <a href="#PopulationTrend">PopulationTrend</a> | <a href="#Recruitment">Recruitment</a> | <a href="#PopulationGrowthRate">PopulationGrowthRate</a> | <a href="#Emigration">Emigration</a> | <a href="#Immigration">Immigration</a> | <a href="#DescriptionLifeStages">DescriptionLifeStages</a> | <a href="#ProportionIndividualsPerStageLife">ProportionIndividualsPerStageLife</a> | <a href="#CarryingCapacity">CarryingCapacity</a> | <a href="#PopulationBiologyUnstructured">PopulationBiologyUnstructured</a><br>
   > (<a href="#ThreatStatus">ThreatStatus</a>) > <a href="#ThreatCategory">ThreatCategory</a> | <a href="#Authority">Authority</a> | <a href="#ThreatStatus-AppliesTo">AppliesTo</a> | <a href="#ThreatStatusUnstructured">ThreatStatusUnstructured</a></br>
   > (<a href="#DirectThreats">DirectThreats</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#DirectThreatUnstructured">DirectThreatUnstructured</a><br />
-  > (<a href="#Legislation">Legislation</a>) > <a href="#LegislationName">LegislationName</a> | <a href="#ProtectionLegalStatus">ProtectionLegalStatus</a> | <a href="#LegislationRead">LegislationRead</a> | <a href="#Status">Status</a> | <a href="#Legislation-Type">Type</a> | <a href="#Norm">Norm</a> | <a href="#Legislation-AppliesTo">AppliesTo</a> | <a href="#LegislationUnstructured">LegislationUnstructured</a><br />
+  > (<a href="#Legislation">Legislation</a>) > <a href="#LegislationType">LegislationType</a> | <a href="#LegislationName">LegislationName</a> | <a href="#ProtectionLegalStatus">ProtectionLegalStatus</a> | <a href="#LegislationRead">LegislationRead</a> | <a href="#Status">Status</a> | <a href="#Legislation-Type">Type</a> | <a href="#Norm">Norm</a> | <a href="#Legislation-AppliesTo">AppliesTo</a> | <a href="#LegislationUnstructured">LegislationUnstructured</a><br />
   > <a href="#DemographyAndThreatUnstructured">DemographyAndThreatUnstructured</a></br>
 
  <h3><a href="#UsesManagementAndConservation">Uses, Management and Conservation</a></h3>
@@ -3119,6 +3119,45 @@
 </TR>
 </tbody>
 </table>
+
+<BR>
+
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="LegislationType">Term name: LegislationType</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/LegislationType</TD>
+</TR>
+<TR><TD>Source:</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[Legislation|LegislationClass]] <B>></B>  [[LegislationAtomized|LegislationAtomizedClass]] <B>></B> LegislationType</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>0</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition:</TD>
+    <TD>A controlled vocabulary is recommended. e.g. Included, not included.</TD>
+</TR>
+<TR>
+    <TD>Comments:</TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#type">LegislationType</a></TD>
+</TR>
+</tbody>
+</table>
+
 
 <BR>
 
