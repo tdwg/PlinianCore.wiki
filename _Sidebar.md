@@ -20,7 +20,6 @@
           * [[AncillaryData|AncillaryData]]
        - [[AncillaryData|AncillaryData]]
 * [[Plinian Core Classes|PlinianCore_Classes]]
-   - [[Generic|PlinianCore_Classes#generic-classes]]
    - [[Complex|PlinianCore_Classes#complex-classes]]
    - [[Simple|PlinianCore_Classes#simple-classes]]
 * [[About|About]]
