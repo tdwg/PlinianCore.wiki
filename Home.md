@@ -22,7 +22,7 @@
 > <b>Documentation AM v3.2.1: </b>[Flat format] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index.html) 
 
 > <b>Poster:</b> [posterTDWG2013] (http://purl.org/pliniancore/posterTDWG2013) - Florence <br/>
-> <b>Poster:</b> Coming soon posterTDWG2016  - Costa Rica
+> <b>Poster:</b> [posterTDWG2016] (http://www.gbif.es/pliniancore/PosterPlinianCore3-TDWGCostaRica16.pdf)  - Costa Rica
 
 Below, you can see a structure that can be used to look at the elements that make up Plinian Core 3.
 Plinian core is made up for a group of elements that you can see below:
