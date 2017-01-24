@@ -12,7 +12,7 @@
 
 > <b>e.g.</b> Polar Bear
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # Language #
@@ -31,7 +31,7 @@
 
 > Location where de common name is used.
 
-> <b>Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
+> <b>Class:</b> [DistributionClass](https://github.com/tdwg/PlinianCore/wiki/DistributionClass)
 
 > # UsedBy #
 
@@ -39,7 +39,7 @@
 
 > Sometimes names used by one group of people are adopted by another.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -47,7 +47,7 @@
 
 > Ancillary information for each CommonNamesAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

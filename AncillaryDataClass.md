@@ -14,7 +14,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > <b>Quick Reference:</b> <a href="http://dublincore.org/documents/dcmi-terms/#terms-identifier">dc:identifier</a>
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # DataType #
 
@@ -22,7 +22,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Required. Describes the nature of the resource using the DCMI Type vocabulary: http://purl.org/dc/dcmitype/MovingImage, http://purl.org/dc/dcmitype/Sound, http://purl.org/dc/dcmitype/StillImage and http://purl.org/dc/dcmitype/Text.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # MimeType #
 
@@ -32,7 +32,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > <b>e.g.</b> application/pdf, audio/mpeg, audio/x-ms-wma, audio/x-pn-realaudio, audio/x-realaudio, audio/x-wav, image/bmp, image/gif, image/jpeg, image/png, image/svg+xml, image/tiff, text/html, text/plain, text/richtext, text/rtf, text/xml, video/mp4, video/mpeg, video/quicktime, video/x-flv, video/x-ms-wmv. 
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)     
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)     
 
 > # agent #
 
@@ -40,7 +40,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Examples of an agent include a person, organization, and software agent which has contributed to the creation of the resource. Strongly recommended to include the role the agent played in the creation of the resource.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # dcterms:created #
 
@@ -72,7 +72,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > License under which the resource is provided. To the greatest extent possible, the Encyclopedia of Life promotes an open-source, open-access approach.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # dc:rights #
 
@@ -106,7 +106,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > A class of entity for whom the resource is intended or useful. Controlled vocabulary: Expert users, General public and Children.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # dc:source #
 
@@ -154,7 +154,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Natural language description of the locality where the resource was collected or created. Not recommended for use int text descriptions.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # geo:Point #
 
@@ -172,7 +172,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > <b>e.g.</b> bici, coden, doi, eissn, handle, isbn, issn, lsid, oclc, sici, url and urn. 
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # additionalInformation #
 
@@ -180,7 +180,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > Anything can be put in here. Use only when necessary as information in this element may be ignored by consumers.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 <h3><b>Legend:</b></h3>
 

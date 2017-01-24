@@ -15,7 +15,7 @@
 
 > <b>e.g.</b> "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > <h2>Authority</h2>
 
@@ -25,7 +25,7 @@
 
 > <b>e.g.</b> The International Union for Conservation of Nature (IUCN)
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > <h2>AppliesTo</h2>
@@ -34,7 +34,7 @@
 
 > Location where the status is used.
 
-> <b>Class:</b> [DistributionClass] (https://github.com/PlinianCore/Documentation/wiki/DistributionClass) 
+> <b>Class:</b> [DistributionClass] (https://github.com/tdwg/PlinianCore/wiki/DistributionClass) 
 
 
 

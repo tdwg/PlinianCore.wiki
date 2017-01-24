@@ -4,7 +4,7 @@ It represents the references that an element could have, in different formats.
 
 ><b>Quick reference:</b> [eol:referenceType] (http://eol.org/info/148).
 
-> **Class:** [ReferencesClass](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass)
+> **Class:** [ReferencesClass](https://github.com/tdwg/PlinianCore/wiki/ReferencesClass)
 
 ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p89.png)
 

@@ -11,7 +11,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > Type of management.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 >A <b>controlled vocabulary</b> is recommended. 
 
@@ -26,7 +26,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > <b>e.g.</b> (a) Within the framework of the National Environmental Management Act, to provide for;(i) The management and conservation of biological diversity within the Republic and of the components of such biological diversity;(iA) the need to protect the ecosystem as a whole, including species which are not targeted for exploitation.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
 
@@ -38,7 +38,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 >> <b>e.g.</b> Bioregional plan contains measures for the effective management of biodiversity and the components of biodiversity in the region...
 
->> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
+>> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString) 
 
 >> # Actions #
 
@@ -48,7 +48,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 >> <b>e.g.</b> The Minister may determine a region as a bioregion and publish a bioregional plan for that region either.; The MEC for environmental affairs may determine a region as a bioregion and publish a bioregional plan for that region only with the concurrence of the Minister.
 
->> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
+>> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString) 
 
 >>> # ActionsTypeAttribute #
 
@@ -58,7 +58,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 >>> <b>e.g.</b> 5 Law and policy - 5.4 Compliance and enforcement - 5.4.2 National level; 4 Education and awareness-4.1 Formal education
 
->>> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+>>> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # HumanAndEnvironmentalrelevance #
 
@@ -66,7 +66,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > Impact or value an species has either on the environment or on humans, and that justify management measures.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # AncillaryData #
@@ -75,7 +75,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > Ancillary information for each ManagementAndConservationAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

@@ -15,7 +15,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > Information, mostly associated to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.).
 
-> <b>Class:</b> [TerritoryClass](https://github.com/pliniancore/documentation/wiki/TerritoryClass)
+> <b>Class:</b> [TerritoryClass](https://github.com/tdwg/PlinianCore/wiki/TerritoryClass)
 
 
 > # PopulationBiology #
@@ -24,7 +24,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > Study of the variations in time and space, as well as in the size and density of populations, and the factors that cause such variations. 
 
-> <b>Class:</b> [PopulationBiologyClass](https://github.com/pliniancore/documentation/wiki/PopulationBiologyClass)
+> <b>Class:</b> [PopulationBiologyClass](https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyClass)
 
 > # ThreatStatus #
 
@@ -32,7 +32,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > Information about the conservation status of the taxon.
 
-><B>Class:</B> [ThreatStatusClass](https://github.com/PlinianCore/Documentation/wiki/ThreatStatusClass)
+><B>Class:</B> [ThreatStatusClass](https://github.com/tdwg/PlinianCore/wiki/ThreatStatusClass)
 
 
 > # DirectThreats #
@@ -43,7 +43,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > A <b>controlled vocabulary</b>  is recommended.
 
-> <b>Class:</b> [DirectThreatsClass](https://github.com/pliniancore/documentation/wiki/DirectThreatsClass)
+> <b>Class:</b> [DirectThreatsClass](https://github.com/tdwg/PlinianCore/wiki/DirectThreatsClass)
 
 > # Legislation #
 
@@ -51,7 +51,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > National and/or regional proposed law or group of laws.
 
-> <b>Class:</b> [LegislationClass](https://github.com/pliniancore/documentation/wiki/LegislationClass)
+> <b>Class:</b> [LegislationClass](https://github.com/tdwg/PlinianCore/wiki/LegislationClass)
 
 <BR />
 
@@ -66,7 +66,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > DemographyAndThreat element in text block format.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -74,7 +74,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > Ancillary information of DemographyAndThreatUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 
 <br>

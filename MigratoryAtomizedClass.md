@@ -14,7 +14,7 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > <b>e.g.</b> Seasonal climatic variation, Resource availability and Reproduction
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # Patters #
 
@@ -24,7 +24,7 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > <b>e.g.</b> Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString) 
 
 > # Routes #
 
@@ -32,7 +32,7 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > Trajectory followed by the species.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString) 
 
 
 > # Season #
@@ -41,7 +41,7 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > Time of year in which a species migrates.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # AncillaryData #
@@ -50,7 +50,7 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > Ancillary information for each MigratoryAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

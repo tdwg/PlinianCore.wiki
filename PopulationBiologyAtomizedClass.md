@@ -11,7 +11,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > A <b>controlled vocabulary</b> is recommended.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 <br>
 
@@ -21,7 +21,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Total number of individuals of a population.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass) 
 
 
 > # DensityData #
@@ -30,7 +30,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Population size in relation to a defined space unit.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass) 
 
 > # PatternDistribution #
 
@@ -40,7 +40,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > <b>e.g.</b> Clumped, Uniform and  Random. 
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass) 
 
 > # Size #
 
@@ -50,7 +50,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > <b>e.g.</b> total population size is estimated between 200,000 to 400,000 ducks in its distribution area.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass) 
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass) 
  
 > # SexRatio #
 
@@ -58,7 +58,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Relative number of males to females in a population.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # Fecundity #
@@ -67,7 +67,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Potential ability of an organism to produce eggs or young; rate of production of young by a female.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # MortalityRate #
@@ -76,7 +76,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Probability of dying; the ratio between the number of deaths in a given time interval to the number of subjects alive at the start of this interval.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # BirthRate #
@@ -85,7 +85,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Production of new individuals in a population.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # NumberIndividualsPerObservation #
 
@@ -93,7 +93,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > In case of having census data.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # AverageDensity #
 
@@ -101,7 +101,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Average of the densities obtained for a population.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # PopulationTrend #
@@ -112,7 +112,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > <b>e.g:</b> Stable, Increasing and Decreasing.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # Recruitment #
@@ -121,7 +121,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Proportion of plants or animals that reach a size or age when they become less vulnerable to a change in their environment. Stage in which plants or animals can be consumed and can survive, as well as reproduce.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # PopulationGrowthRate #
@@ -130,7 +130,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Rate that estimates the annual growth rate of a population based on the births, deaths, emigration and immigration.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # Emigration #
@@ -139,7 +139,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Movement of individuals outside a population, or from one area to another.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # Immigration #
@@ -148,7 +148,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Individuals entering a population.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # DescriptionLifeStages #
@@ -157,7 +157,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Sex/age categories or life stages of a species; can be size in the case of plants.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # ProportionIndividualsPerStageLife #
@@ -166,7 +166,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Percentage of individuals that belong to each life stage.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # CarryingCapacity #
 
@@ -174,7 +174,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Maximum population density defined by resources in the absence of predators and parasites.
 
-> <b>Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # AncillaryData #
@@ -183,7 +183,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Ancillary information for each PopulationBiologyAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

@@ -14,7 +14,7 @@ Different names for the taxon.
 
 > Synonyms element in structured format.
 
-> <b>Class:</b> [SynonymsAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/SynonymsAtomizedClass)
+> <b>Class:</b> [SynonymsAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/SynonymsAtomizedClass)
 
 > # AncillaryData #
 
@@ -22,7 +22,7 @@ Different names for the taxon.
 
 > Ancillary information of the SynonymsAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -36,7 +36,7 @@ Different names for the taxon.
 
 > Synonyms element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -44,7 +44,7 @@ Different names for the taxon.
 
 > Ancillary information of the SynonymsUnstructured element .
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

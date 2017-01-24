@@ -21,7 +21,7 @@ Information about the distribution of the species based on the studied specimens
 
 >> <b>e.g.</b> Historical, Current, Restricted and Wide.
 
->> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+>> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 >> <h2>Ancillary Data</h2>
 
@@ -29,7 +29,7 @@ Information about the distribution of the species based on the studied specimens
 
 >> Ancillary information.
 
->> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+>> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 
 
@@ -52,7 +52,7 @@ Information about the distribution of the species based on the studied specimens
 
 > Distribution element in structured format.
 
-> <b>Class:</b> [DistributionAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass)
+> <b>Class:</b> [DistributionAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedClass)
 
 > # AncillaryData #
 
@@ -60,7 +60,7 @@ Information about the distribution of the species based on the studied specimens
 
 > Ancillary information of the DistributionAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -74,7 +74,7 @@ Information about the distribution of the species based on the studied specimens
 
 > Distribution element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -82,7 +82,7 @@ Information about the distribution of the species based on the studied specimens
 
 > Ancillary information of the DistributionUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

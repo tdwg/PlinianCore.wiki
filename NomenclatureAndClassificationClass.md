@@ -15,7 +15,7 @@ Standard information for every known taxon.
 
 > Complete information about the name of the taxon.
 
-> **Class:** [TaxonRecordNameClass](https://github.com/pliniancore/documentation/wiki/TaxonRecordNameClass)
+> **Class:** [TaxonRecordNameClass](https://github.com/tdwg/PlinianCore/wiki/TaxonRecordNameClass)
 
 > # Synonyms #
 
@@ -23,7 +23,7 @@ Standard information for every known taxon.
 
 > Different names for this taxon.
 
-> <b>Class:</b> [SynonymsClass](https://github.com/pliniancore/documentation/wiki/SynonymsClass)
+> <b>Class:</b> [SynonymsClass](https://github.com/tdwg/PlinianCore/wiki/SynonymsClass)
 
 
 > # CommonNames #
@@ -34,7 +34,7 @@ Standard information for every known taxon.
 
 > <b>e.g.</b> name1 (language, region), name2 (language, region). 
 
-> <b>Class:</b> [CommonNamesClass](https://github.com/pliniancore/documentation/wiki/CommonNamesClass)
+> <b>Class:</b> [CommonNamesClass](https://github.com/tdwg/PlinianCore/wiki/CommonNamesClass)
 
 > # Hierarchy #
 
@@ -42,7 +42,7 @@ Standard information for every known taxon.
 
 > Hierarchical categories. Modified from Linnean Core. Option: fill all or principal ranks and optionally provide keys.
 
-> <b>Class:</b> [HierarchyClass](https://github.com/pliniancore/documentation/wiki/HierarchyClass)
+> <b>Class:</b> [HierarchyClass](https://github.com/tdwg/PlinianCore/wiki/HierarchyClass)
 
 
 > # MiscDetails #
@@ -53,7 +53,7 @@ Standard information for every known taxon.
 
 > <b>e.g.</b> Pronunciation, etymology, ...
 
-> <b>Class:</b> [MiscDetailsClass](https://github.com/pliniancore/documentation/wiki/MiscDetailClass) <BR />
+> <b>Class:</b> [MiscDetailsClass](https://github.com/tdwg/PlinianCore/wiki/MiscDetailClass) <BR />
 
 ##Unstructured branch##
 
@@ -65,7 +65,7 @@ Standard information for every known taxon.
 
 > NomenclatureAndClassification element in text block format.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -73,7 +73,7 @@ Standard information for every known taxon.
 
 > Ancillary information of the NomenclatureAndClassificationUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 
 <h3><b>Legend:</b></h3>

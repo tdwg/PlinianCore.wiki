@@ -22,7 +22,7 @@ Set of environmental conditions within which it is believed that the species can
 
 > <b>e.g.</b> Environmental range in which the organism lives (e.g. annual precipitation/average/450/mm)
 
-> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass] (https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > <b>References:</b>
 
@@ -35,7 +35,7 @@ Set of environmental conditions within which it is believed that the species can
 
 > Ancillary information of the LifeFormAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -45,7 +45,7 @@ Set of environmental conditions within which it is believed that the species can
 
 > EnvironmetalEnvelope element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -53,7 +53,7 @@ Set of environmental conditions within which it is believed that the species can
 
 > Ancillary information of the LifeFormUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

@@ -37,7 +37,7 @@ List of areas structured and categorized the degree of safety.
 
 >> <b>e.g.</b> Chemosynthetic organisms,Photosynthetic organisms,Parasites,Decomposers,Suspension feeders,Substrate feeders, Grazers,Fluid-feeders,Predators...
 
->><b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+>><b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 >> <b>References:</b>:<br>
 - Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA. <br>
@@ -52,7 +52,7 @@ List of areas structured and categorized the degree of safety.
 
 >> Information notes about specific feeding strategies.
 
->> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+>> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -60,7 +60,7 @@ List of areas structured and categorized the degree of safety.
 
 > Ancillary information for each FeedingAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

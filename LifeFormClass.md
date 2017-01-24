@@ -21,7 +21,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > <b>Reference:</b> http://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form.
 
-> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass] (https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # AncillaryData #
 
@@ -29,7 +29,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > Ancillary information of the LifeFormAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -43,7 +43,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > LifeForm element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -51,7 +51,7 @@ General appearance. Characteristic mode of growth or occurrence associated to it
 
 > Ancillary information of the LifeFormUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

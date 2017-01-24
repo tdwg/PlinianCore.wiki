@@ -17,7 +17,7 @@ Ways in which species are used by people, including Folklore
 
 > A <b>controlled vocabulary</b> is recommended.
 
-> <b>Class:</b> [UsesAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/UsesAtomizedClass)
+> <b>Class:</b> [UsesAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/UsesAtomizedClass)
 
 > # AncillaryData #
 
@@ -25,7 +25,7 @@ Ways in which species are used by people, including Folklore
 
 > Ancillary information of the UsesAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -39,7 +39,7 @@ Ways in which species are used by people, including Folklore
 
 > Uses element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -47,7 +47,7 @@ Ways in which species are used by people, including Folklore
 
 > Ancillary information of the UsesUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

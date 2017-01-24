@@ -20,4 +20,4 @@ Canonical name enforcing strict inclusion of only nomenclatural information - <i
 
 Additional information of scientific name.
 
-<b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+<b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)

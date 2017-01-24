@@ -14,7 +14,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 > Brief description, presented in a simple technical language, to distinguish the species from other close or similar ones.
 
-> <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # FullDescription #
 
@@ -22,7 +22,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 > Complete and detailed account of the taxonomic and systematic characters, i.e. those that define and allow to recognize an organism.
 
-> <b>Class:</b> [FullDescriptionClass] (https://github.com/pliniancore/documentation/wiki/FullDescriptionClass)
+> <b>Class:</b> [FullDescriptionClass] (https://github.com/tdwg/PlinianCore/wiki/FullDescriptionClass)
 
 > # IdentificationKeys #
 
@@ -32,7 +32,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 > <b>e.g.</b> The register of a genre will include the keys of the species shown in this genre, and the register of a species will include the keys of infraspecific ranks (in the case of plants: subspecies, variety, forms...).
 
-> <b>Class:</b> [IdentificationKeysClass](https://github.com/pliniancore/documentation/wiki/IdentificationKeysClass)
+> <b>Class:</b> [IdentificationKeysClass](https://github.com/tdwg/PlinianCore/wiki/IdentificationKeysClass)
 
 ##Unstructured branch##
 
@@ -44,7 +44,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 > TaxonomicDescription element in text block format.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 
@@ -54,7 +54,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 > Ancillary information of the TaxonomicDescriptionUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 
 <h3><b>Legend:</b></h3>

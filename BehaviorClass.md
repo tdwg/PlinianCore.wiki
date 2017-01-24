@@ -15,7 +15,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Behavior element in structured format.
 
-> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass] (https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Ancillary information of the BehaviorAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -37,7 +37,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Behavior element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Ancillary information of the BehaviorUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

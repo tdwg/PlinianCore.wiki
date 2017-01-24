@@ -21,7 +21,7 @@ Different names for this taxon.
 
 > This is equivalent and probably replaceable by dc:nomenclaturalStatus http://rs.tdwg.org/dwc/terms/index.htm#nomenclaturalStatus
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -29,7 +29,7 @@ Different names for this taxon.
 
 > Ancillary information for each SynonymsAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

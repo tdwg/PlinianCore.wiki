@@ -15,7 +15,7 @@ Habitat and distribution of the species.
 
 > General description of the enviroments where the species is found (landscape, ecosystem, macro or microhabitat). 
 
-> <b>Class:</b> [HabitatsClass](https://github.com/pliniancore/documentation/wiki/HabitatsClass)
+> <b>Class:</b> [HabitatsClass](https://github.com/tdwg/PlinianCore/wiki/HabitatsClass)
 
 > # Distribution #
 
@@ -23,7 +23,7 @@ Habitat and distribution of the species.
 
 > Geographical distribution of the species.
 
-> <b>Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
+> <b>Class:</b> [DistributionClass](https://github.com/tdwg/PlinianCore/wiki/DistributionClass)
 
 
 > # Endemic #
@@ -32,7 +32,7 @@ Habitat and distribution of the species.
 
 > A marker that indicates that an organism lives exclusively in a particular territory and can not be found anywhere else.
 
-> <b>Class:</b> [EndemicClass](https://github.com/pliniancore/documentation/wiki/EndemicClass)
+> <b>Class:</b> [EndemicClass](https://github.com/tdwg/PlinianCore/wiki/EndemicClass)
 
 <BR />
 
@@ -46,7 +46,7 @@ Habitat and distribution of the species.
 
 > HabitatAndDistribution element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # AncillaryData #
@@ -55,7 +55,7 @@ Habitat and distribution of the species.
 
 > Ancillary information of HabitatAndDistributionUnstructured element.
  
-> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 
 <br>

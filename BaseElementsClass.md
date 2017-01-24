@@ -14,7 +14,7 @@ Basic information to identify the record.
 
 > <b>e.g.</b> "8fa58e08-08de-4ac1-b69c-1235340b7001", "32567", "http://species.gbif.org/abies_alba_1753", "urn:lsid:gbif.org:usages:32567"
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # taxonConceptID #
 
@@ -34,7 +34,7 @@ Basic information to identify the record.
 
 > <b>e.g.</b> urn:lsid:ubio.org:namebank:11815
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # Abstract #
 
@@ -45,7 +45,7 @@ Basic information to identify the record.
 > <b>e.g.</b>
 > A mottled bluish-grey rorqual which is the largest living animal and reaches lengths of up to 27 m [Balaenoptera musculus]
 >
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 <h3><b>Legend:</b></h3>
 

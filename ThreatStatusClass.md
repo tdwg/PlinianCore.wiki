@@ -13,7 +13,7 @@
 
 > ThreatStatus element in structured format.
 
-> <b>Class:</b> [ThreatStatusAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/ThreatStatusAtomizedClass)
+> <b>Class:</b> [ThreatStatusAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/ThreatStatusAtomizedClass)
 
 > # AncillaryData #
 
@@ -21,7 +21,7 @@
 
 > Ancillary information of the ThreatStatusAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 
 ##Unstructured branch##
@@ -34,7 +34,7 @@
 
 > ThreatStatus element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -42,7 +42,7 @@
 
 > Ancillary information of the ThreatStatusUnstructured element .
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 
 <br>

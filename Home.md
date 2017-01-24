@@ -1,7 +1,7 @@
 <h1><b>Plinian Core 3</b></h1> Plinian Core is a standard oriented to share species level information. Its hierarchical schema allows to develop species data sheets that can be shown in websites.
 
 
-> [About Plinian Core] (https://github.com/PlinianCore/Documentation/wiki/About)
+> [About Plinian Core] (https://github.com/tdwg/PlinianCore/wiki/About)
 
  <b>Abstract Model [Abstract Model v3.2.1 ] to be kept stable until Oct. 2016 </b>
 
@@ -32,12 +32,12 @@ Plinian core is made up for a group of elements that you can see below:
 >  * [Plinian Core Terms](PlinianCore_Terms)
     * [Dataset](DataSet)
       * [Metadata](Metadata)
-         * [Dataset_ID](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id)
-         * [dateStamp](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dateStamp)<br/>
-         * [citation](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#citation)<br/>
-         * [dataset](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset)<br/>
-         * [resourceLogoUrl](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#respurceLogoUrl)<br/>
-         * [References](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#References)<br/>
+         * [Dataset_ID](https://github.com/tdwg/PlinianCore/wiki/MetadataClass#dataset_id)
+         * [dateStamp](https://github.com/tdwg/PlinianCore/wiki/MetadataClass#dateStamp)<br/>
+         * [citation](https://github.com/tdwg/PlinianCore/wiki/MetadataClass#citation)<br/>
+         * [dataset](https://github.com/tdwg/PlinianCore/wiki/MetadataClass#dataset)<br/>
+         * [resourceLogoUrl](https://github.com/tdwg/PlinianCore/wiki/MetadataClass#respurceLogoUrl)<br/>
+         * [References](https://github.com/tdwg/PlinianCore/wiki/MetadataClass#References)<br/>
        * [TaxonRecord](TaxonRecord)
          * [RecordMetadata](RecordMetadata)
          * [BaseElements](BaseElements)
@@ -61,7 +61,7 @@ Each term is of a kind of data or Class.
 
 >  * [Plinian Core Classes](PlinianCore_Classes)
     * [Metadata Class](MetadataClass)
-       * [eml-dataset](https://github.com/PlinianCore/Documentation/wiki/MetadataClass#eml-dataset)
+       * [eml-dataset](https://github.com/tdwg/PlinianCore/wiki/MetadataClass#eml-dataset)
     * [TaxonRecordClass](TaxonRecordClass)
        * [BaseElementsClass](BaseElementsClass)
        * [RecordMetadataClass](RecordMetadataClass)
@@ -131,7 +131,7 @@ Each term is of a kind of data or Class.
           * [ManagementAndConservation Class](ManagementAndConservationClass)
               * [ManagementAndConservationAtomized Class](ManagementAndConservationAtomizedClass)
        * [associatedParty Class](associatedPartyClass)
-       * [References Class](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass)
+       * [References Class](https://github.com/tdwg/PlinianCore/wiki/ReferencesClass)
        * [AncillaryData Class](AncillaryDataClass)
 
 <BR />

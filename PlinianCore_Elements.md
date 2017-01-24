@@ -107,7 +107,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/Metadata">Metadata</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/Metadata">Metadata</a></TD>
 </TR>
 </tbody>
 </table>
@@ -145,7 +145,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElements">BaseElements</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/BaseElements">BaseElements</a></TD>
 </TR>
 </tbody>
 </table>
@@ -183,7 +183,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/RecordMetadata">RecordMetadata</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/RecordMetadata">RecordMetadata</a></TD>
 </TR>
 </tbody>
 </table>
@@ -221,7 +221,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassification">NomenclatureAndClassification</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassification">NomenclatureAndClassification</a></TD>
 </TR>
 </tbody>
 </table>
@@ -259,7 +259,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonomicDescription">TaxonomicDescription</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TaxonomicDescription">TaxonomicDescription</a></TD>
 </TR>
 </tbody>
 </table>
@@ -297,7 +297,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistory">NaturalHistory</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistory">NaturalHistory</a></TD>
 </TR>
 </tbody>
 </table>
@@ -335,7 +335,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/Invasiveness">Invasiveness</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/Invasiveness">Invasiveness</a></TD>
 </TR>
 </tbody>
 </table>
@@ -373,7 +373,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistribution">HabitatAndDistribution</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistribution">HabitatAndDistribution</a></TD>
 </TR>
 </tbody>
 </table>
@@ -411,7 +411,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreat">DemographyAndThreat</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreat">DemographyAndThreat</a></TD>
 </TR>
 </tbody>
 </table>
@@ -449,7 +449,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservation">UsesManagementAndConservation</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesManagementAndConservation">UsesManagementAndConservation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -487,7 +487,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/References">References</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/References">References</a></TD>
 </TR>
 </tbody>
 </table>
@@ -525,7 +525,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/AncillaryData">AncillaryData</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/AncillaryData">AncillaryData</a></TD>
 </TR>
 </tbody>
 </table>

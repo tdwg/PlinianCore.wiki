@@ -19,7 +19,7 @@ Conservation: undertaken interventions designed to preserve species.
 
 > Ways in which species are utilized by people, including Folklore.
 
-> <b>Class:</b> [UsesClass](https://github.com/pliniancore/documentation/wiki/UsesClass)
+> <b>Class:</b> [UsesClass](https://github.com/tdwg/PlinianCore/wiki/UsesClass)
 
 > # ManagementAndConservation #
 
@@ -27,7 +27,7 @@ Conservation: undertaken interventions designed to preserve species.
 
 > Management: actions aimed at conserving or recovering species / Conservation: undertaken interventions designed to preserve species.
 
-> <b>Class:</b> [ManagementAndConservationClass](https://github.com/pliniancore/documentation/wiki/ManagementAndConservationClass)
+> <b>Class:</b> [ManagementAndConservationClass](https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationClass)
 
 <BR />
 
@@ -41,7 +41,7 @@ Conservation: undertaken interventions designed to preserve species.
 
 > UsesManagementAndConservation element in text block format.
 
-> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 > # AncillaryData #
 
@@ -49,7 +49,7 @@ Conservation: undertaken interventions designed to preserve species.
 
 > Ancillary information of the UsesManagementAndConservationUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 
 <br>

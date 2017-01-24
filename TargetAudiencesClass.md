@@ -14,7 +14,7 @@ Users to which the information is addressed. The defined audiences are: Biodiver
 
 > The recommended <b>controlled vocabulary</b> list includes: Expert, Knowledgeable and General.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > ## AudiencesUnstructured ##
 
@@ -22,7 +22,7 @@ Users to which the information is addressed. The defined audiences are: Biodiver
 
 > Audience codes list separated by commas or /.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 <h3><b>Legend:</b></h3>
 

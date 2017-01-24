@@ -12,7 +12,7 @@ Information, mostly associated to vertebrates, referring to the territorial exte
 
 > Area contained within the shortest continuous imaginary boundary which can be drawn to encompass all the known, inferred or projected sites of present occurrence of a taxon, excluding cases of  vagrancy.
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b> Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 
 > # AreaOfOccupancy #
@@ -23,7 +23,7 @@ Information, mostly associated to vertebrates, referring to the territorial exte
 
 > <b>Reference:</b> http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions
 
-> <b> Class:</b> [DetailClass](https://github.com/pliniancore/documentation/wiki/DetailClass)
+> <b> Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # AncillaryData #
 
@@ -31,7 +31,7 @@ Information, mostly associated to vertebrates, referring to the territorial exte
 
 > Ancillary information for each TerritoryAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

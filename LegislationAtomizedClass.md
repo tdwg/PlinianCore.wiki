@@ -12,7 +12,7 @@ National and/or regional law or group of laws.
 
 > Word or phrase to designate the law or group of laws.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # ProtectionLegalStatus #
 
@@ -22,7 +22,7 @@ National and/or regional law or group of laws.
 
 > A <b>controlled vocabulary</b> is recommended
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # LegislationRead #
@@ -31,7 +31,7 @@ National and/or regional law or group of laws.
 
 > The official document in which the user can read the legislation.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # Status #
 
@@ -41,7 +41,7 @@ National and/or regional law or group of laws.
 
 > <b>e.g.</b> Consolidated, Repealed.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # Type #
 
@@ -51,7 +51,7 @@ National and/or regional law or group of laws.
 
 > <b>e.g.</b> Included, not included.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # Norm #
 
@@ -63,7 +63,7 @@ National and/or regional law or group of laws.
 
 > <b>e.g.</b> Law 243 of 1995, International Convention for the Protection of Plants Varieties.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AppliesTo #
 
@@ -73,7 +73,7 @@ National and/or regional law or group of laws.
 
 > Please see the individual sub fields in DistributionClass for specific examples.
 
-> <b>Class:</b> [DistributionClass](https://github.com/pliniancore/documentation/wiki/DistributionClass)
+> <b>Class:</b> [DistributionClass](https://github.com/tdwg/PlinianCore/wiki/DistributionClass)
 
 
 > # AncillaryData #
@@ -82,7 +82,7 @@ National and/or regional law or group of laws.
 
 > Ancillary information for each LegislationAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

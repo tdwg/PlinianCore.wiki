@@ -17,7 +17,7 @@ Information about invasive exotic species that could threaten native species, th
 
 > Invasiveness information in structured format.
 
-> <b>Class:</b> [InvasivenessAtomizedClass](https://github.com/pliniancore/documentation/wiki/InvasivenessAtomizedClass)
+> <b>Class:</b> [InvasivenessAtomizedClass](https://github.com/tdwg/PlinianCore/wiki/InvasivenessAtomizedClass)
 
 > # AncillaryData #
 
@@ -25,7 +25,7 @@ Information about invasive exotic species that could threaten native species, th
 
 > Ancillary information of InvasivenessAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -39,7 +39,7 @@ Information about invasive exotic species that could threaten native species, th
 
 > Invasiveness information in text block format.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -47,7 +47,7 @@ Information about invasive exotic species that could threaten native species, th
 
 > Ancillary information of InvasivenessUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 
 <br>

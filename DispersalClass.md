@@ -15,7 +15,7 @@ The permanent spreading of individuals away from each other not including return
 
 > Dispersal element in structured format.
 
-> <b>Class:</b> [DispersalAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass)
+> <b>Class:</b> [DispersalAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/DispersalAtomizedClass)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ The permanent spreading of individuals away from each other not including return
 
 > Ancillary information of the DispersalAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -37,7 +37,7 @@ The permanent spreading of individuals away from each other not including return
 
 > Dispersal element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ The permanent spreading of individuals away from each other not including return
 
 > Ancillary information of the DispersalUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

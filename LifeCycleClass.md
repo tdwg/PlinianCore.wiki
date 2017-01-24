@@ -27,7 +27,7 @@ The sequence of life stages that an organisms undergoes from  birth to reproduct
 |Stage|Fruit Body|spore formation process, meiosis occurs; stage 4|
 
 
-> <b>Class:</b> [DetailClass] (https://github.com/PlinianCore/Documentation/wiki/DetailClass)
+> <b>Class:</b> [DetailClass] (https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # AncillaryData #
 
@@ -35,7 +35,7 @@ The sequence of life stages that an organisms undergoes from  birth to reproduct
 
 > Ancillary information of the LifeCycleAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -51,7 +51,7 @@ The sequence of life stages that an organisms undergoes from  birth to reproduct
 
 > <b>e.g.</b> "The fungus fruit body is the spore-producing stage of the life cycle. The spores produced by fruit bodies are usually the result of sexual reproduction. The fruit body is supported by and develops from an extensive network of thread-like filaments called hyphae. Hyphae are often collectively termed the mycelium; the food-absorbing part of the fungus. When conditions are favorable, and the mycelium is at the proper stage of development, fruit bodies are produced by the fungus. The spores produced by a fruit body are released  initiate the life cycle anew."
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -59,7 +59,7 @@ The sequence of life stages that an organisms undergoes from  birth to reproduct
 
 > Ancillary information of the LifeCycleUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

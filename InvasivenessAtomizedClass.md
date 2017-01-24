@@ -26,7 +26,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 *  displaces Arvicola sapidus
 
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 
@@ -38,7 +38,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > <b>e.g.</b> fishing boats; dirty boots, cars (Aedes albopictus)
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString) 
 
 > # Route #
 
@@ -48,7 +48,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 >  <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString) 
 
 
 > # impactTarget #
@@ -59,7 +59,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # impactMechanism #
@@ -68,7 +68,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > Mechanism of introduction or impact to a new location. This is equivalent and probably replaceable by gisin:impactMechanism.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -76,7 +76,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > Ancillary information for each InvasivenessAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

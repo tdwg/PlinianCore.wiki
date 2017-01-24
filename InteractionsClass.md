@@ -15,7 +15,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 >Interactions element in structured format.
 
-> <b>Class:</b> [InteractionAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/InteractionAtomizedClass)
+> <b>Class:</b> [InteractionAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/InteractionAtomizedClass)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > Ancillary information of the InteractionAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -37,7 +37,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > Interactions element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > Ancillary information of the InteractionUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

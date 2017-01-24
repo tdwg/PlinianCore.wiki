@@ -971,7 +971,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#whatimpact">WhatImpact</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/InvasivenessAtomizedClass#whatimpact">WhatImpact</a></TD>
 </TR>
 </tbody>
 
@@ -1009,7 +1009,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#vector">vector</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/InvasivenessAtomizedClass#vector">vector</a></TD>
 </TR>
 </tbody>
 
@@ -1046,7 +1046,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#route">Route</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/InvasivenessAtomizedClass#route">Route</a></TD>
 </TR>
 </tbody>
 
@@ -1084,7 +1084,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#impacttarget">impactTarget</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/InvasivenessAtomizedClass#impacttarget">impactTarget</a></TD>
 </TR>
 </tbody>
 
@@ -1122,7 +1122,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessAtomizedClass#impactmechanism">impactMechanism</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/InvasivenessAtomizedClass#impactmechanism">impactMechanism</a></TD>
 </TR>
 </tbody>
 
@@ -1159,7 +1159,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InvasivenessClass#InvasivenessUnstructured">InvasivenessUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/InvasivenessClass#InvasivenessUnstructured">InvasivenessUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -1196,7 +1196,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#habitats">Habitats</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistributionClass#habitats">Habitats</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1234,7 +1234,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/HabitatsClass#habitatunstructured">HabitatUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HabitatsClass#habitatunstructured">HabitatUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1273,7 +1273,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#distribution">Distribution</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistributionClass#distribution">Distribution</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1352,7 +1352,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#distributionscope">DistributionScope</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionClass#distributionscope">DistributionScope</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1391,7 +1391,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#type">DistributionScopeType</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionClass#type">DistributionScopeType</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1431,7 +1431,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#temporalcoverage">temporalCoverage</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionClass#temporalcoverage">temporalCoverage</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1469,7 +1469,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#geographicentity">GeographicEntity</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedClass#geographicentity">GeographicEntity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1508,7 +1508,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#country">country</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedClass#country">country</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1547,7 +1547,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#stateprovince">stateProvince</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedClass#stateprovince">stateProvince</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1586,7 +1586,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#county">county</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedClass#county">county</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1624,7 +1624,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#municipality">municipality</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedClass#municipality">municipality</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1663,7 +1663,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DistributionAtomizedClass#locality">locality</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedClass#locality">locality</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1701,7 +1701,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DistributionClass#distributionunstructured">DistributionUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DistributionClass#distributionunstructured">DistributionUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1740,7 +1740,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#endemic">Endemic</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistributionClass#endemic">Endemic</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1779,7 +1779,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/EndemicAtomizedClass#endemicto">EndemicTo</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/EndemicAtomizedClass#endemicto">EndemicTo</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1817,7 +1817,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/EndemicAtomizedClass#endemicin">EndemicIn</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/EndemicAtomizedClass#endemicin">EndemicIn</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1855,7 +1855,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/EndemicClass#endemicunstructured">EndemicUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/EndemicClass#endemicunstructured">EndemicUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1893,7 +1893,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistributionClass#habitatanddistributionunstructured">HabitatAndDistributionUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistributionClass#habitatanddistributionunstructured">HabitatAndDistributionUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -1930,7 +1930,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#territory">Territory</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreatClass#territory">Territory</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1968,7 +1968,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TerritoryAtomizedClass#extentofoccurrence">ExtentOfOccurrence</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TerritoryAtomizedClass#extentofoccurrence">ExtentOfOccurrence</a></TD>
 </TR>
 </tbody>
 
@@ -2005,7 +2005,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TerritoryAtomizedClass#areaofoccupancy">AreaOfOccupancy</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TerritoryAtomizedClass#areaofoccupancy">AreaOfOccupancy</a></TD>
 </TR>
 </tbody>
 
@@ -2042,7 +2042,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/TerritoryClass#territoryunstructured">TerritoryUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TerritoryClass#territoryunstructured">TerritoryUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -2079,7 +2079,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#populationbiology">PopulationBiology</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreatClass#populationbiology">PopulationBiology</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2117,7 +2117,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#abundancedata">AbundanceData</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#abundancedata">AbundanceData</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2155,7 +2155,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#densitydata">DensityData</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#densitydata">DensityData</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2193,7 +2193,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#patterndistribution">PatternDistribution</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#patterndistribution">PatternDistribution</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2231,7 +2231,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#size">Size</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#size">Size</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2269,7 +2269,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#sexratio">SexRatio</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#sexratio">SexRatio</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2307,7 +2307,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#fecundity">Fecundity</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#fecundity">Fecundity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2345,7 +2345,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#mortalityrate">MortalityRate</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#mortalityrate">MortalityRate</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2385,7 +2385,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#birthrate">BirthRate</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#birthrate">BirthRate</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2424,7 +2424,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#numberindividualsperobservation">NumberIndividualsPerObservation</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#numberindividualsperobservation">NumberIndividualsPerObservation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2463,7 +2463,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#averagedensity">AverageDensity</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#averagedensity">AverageDensity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2501,7 +2501,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#populationtrend">PopulationTrend</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#populationtrend">PopulationTrend</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2539,7 +2539,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#recruitment">Recruitment</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#recruitment">Recruitment</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2578,7 +2578,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#populationgrowthrate">PopulationGrowthRate</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#populationgrowthrate">PopulationGrowthRate</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2616,7 +2616,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#emigration">Emigration</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#emigration">Emigration</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2654,7 +2654,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#immigration">Immigration</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#immigration">Immigration</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2692,7 +2692,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#descriptionlifestages">DescriptionLifeStages</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#descriptionlifestages">DescriptionLifeStages</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2731,7 +2731,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#proportionindividualsperstagelife">ProportionIndividualsPerStageLife</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#proportionindividualsperstagelife">ProportionIndividualsPerStageLife</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2770,7 +2770,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass#carryingcapacity">CarryingCapacity</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass#carryingcapacity">CarryingCapacity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2809,7 +2809,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/TerritoryClass#territoryunstructured">PopulationBiologyUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TerritoryClass#territoryunstructured">PopulationBiologyUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -2846,7 +2846,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#threatstatus">ThreatStatus</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreatClass#threatstatus">ThreatStatus</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2885,7 +2885,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/ThreatStatusAtomizedClass#threatcategory">ThreatCategory</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ThreatStatusAtomizedClass#threatcategory">ThreatCategory</a></TD>
 </TR>
 </tbody>
 
@@ -2923,7 +2923,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/ThreatStatusAtomizedClass#authority">Authority</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ThreatStatusAtomizedClass#authority">Authority</a></TD>
 </TR>
 </tbody>
 
@@ -2961,7 +2961,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ThreatStatusAtomizedClass#appliesto">AppliesTo</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ThreatStatusAtomizedClass#appliesto">AppliesTo</a></TD>
 </TR>
 </tbody>
 
@@ -2999,7 +2999,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/ThreatStatusClass#threatstatusunstructured">ThreatStatusUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ThreatStatusClass#threatstatusunstructured">ThreatStatusUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3038,7 +3038,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#directthreats">DirectThreats</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreatClass#directthreats">DirectThreats</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3077,7 +3077,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DirectThreatClass#directthreatUnstructured">DirectThreatUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DirectThreatClass#directthreatUnstructured">DirectThreatUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3115,7 +3115,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#legislation">Legislation</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreatClass#legislation">Legislation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3153,7 +3153,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#type">LegislationType</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#type">LegislationType</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3192,7 +3192,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#legislationname">LegislationName</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#legislationname">LegislationName</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3231,7 +3231,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#protectionlegalstatus">ProtectionLegalStatus</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#protectionlegalstatus">ProtectionLegalStatus</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3270,7 +3270,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#legislationread">LegislationRead</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#legislationread">LegislationRead</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3309,7 +3309,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#status">Status</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#status">Status</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3348,7 +3348,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#type">Type</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#type">Type</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3387,7 +3387,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#norm">Norm</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#norm">Norm</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3425,7 +3425,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass#appliesto">AppliesTo</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#appliesto">AppliesTo</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3464,7 +3464,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/LegislationClass#legislationunstructured">LegislationUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationClass#legislationunstructured">LegislationUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3502,7 +3502,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreatClass#demographyandthreatunstructured"> DemographyAndThreatUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreatClass#demographyandthreatunstructured"> DemographyAndThreatUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3541,7 +3541,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass#uses">Uses</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesManagementAndConservationClass#uses">Uses</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3580,7 +3580,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#SourceOfInformation">SourceOfInformation</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#SourceOfInformation">SourceOfInformation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3618,7 +3618,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#use-value">Use-Value</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#use-value">Use-Value</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3657,7 +3657,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#partused">PartUsed</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#partused">PartUsed</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3695,7 +3695,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#users">Users</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#users">Users</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3733,7 +3733,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#organisms">Organisms</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#organisms">Organisms</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3771,7 +3771,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#vernacularnameuseannotations">VernacularNameUseAnnotations</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#vernacularnameuseannotations">VernacularNameUseAnnotations</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3810,7 +3810,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#productiondetails">ProductionDetails</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#productiondetails">ProductionDetails</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3849,7 +3849,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#meansofapplication-administration">MeansOfApplication-Administration</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#meansofapplication-administration">MeansOfApplication-Administration</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3888,7 +3888,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#seasonofavailability-use">SeasonOfAvailability-Use</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#seasonofavailability-use">SeasonOfAvailability-Use</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3926,7 +3926,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#conservation-explotationData">Conservation-ExplotationData</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#conservation-explotationData">Conservation-ExplotationData</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3965,7 +3965,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#usetypeatomized">UseTypeAtomized</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#usetypeatomized">UseTypeAtomized</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4004,7 +4004,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#economics">Economics</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#economics">Economics</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4042,7 +4042,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#ratingpopularity">RatingPopularity</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#ratingpopularity">RatingPopularity</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4079,7 +4079,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#properties">Properties</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#properties">Properties</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4117,7 +4117,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#potential">Potential</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#potential">Potential</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4155,7 +4155,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesClass#usenotes">UseNotes</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#usenotes">UseNotes</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4194,7 +4194,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/UsesClass#usesunstructured">UsesUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesClass#usesunstructured">UsesUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4235,7 +4235,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass#managementandconservation">ManagementAndConservation</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesManagementAndConservationClass#managementandconservation">ManagementAndConservation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4273,7 +4273,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#objectives">ManagementAndConservationType</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationClass#objectives">ManagementAndConservationType</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4312,7 +4312,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#objectives">Objectives</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationClass#objectives">Objectives</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4350,7 +4350,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#managementplan">ManagementPlan</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationClass#managementplan">ManagementPlan</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4387,7 +4387,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#actions">Actions</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationClass#actions">Actions</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4424,7 +4424,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationAtomizedClass#actionstypeattribute">ActionsType</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationAtomizedClass#actionstypeattribute">ActionsType</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4461,7 +4461,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationClass#HumanAndEnvironmentalrelevance">humanandenvironmentalrelevance</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationClass#HumanAndEnvironmentalrelevance">humanandenvironmentalrelevance</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4500,7 +4500,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/ManagementAndConservationClass#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationClass#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4538,7 +4538,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservationClass#usesmanagementandconservationunstructured">UsesManagementAndConservationUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesManagementAndConservationClass#usesmanagementandconservationunstructured">UsesManagementAndConservationUnstructured</a></TD>
 </TR>
 </tbody>
 </table>

@@ -13,7 +13,7 @@ This element includes the information about the Version, Revision,the language a
 
 > <b>e.g.</b> spa, eng,.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # TargetAudiences #
 
@@ -21,7 +21,7 @@ This element includes the information about the Version, Revision,the language a
 
 > Users to which the information is addressed. The defined audiences are: Biodiversity researchers, teachers and students, decision makers, professionals from another areas and general public.
 
-> **Class:** [TargetAudiencesClass](https://github.com/PlinianCore/Documentation/wiki/TargetAudiencesClass)
+> **Class:** [TargetAudiencesClass](https://github.com/tdwg/PlinianCore/wiki/TargetAudiencesClass)
 
 
 > # Version #
@@ -30,7 +30,7 @@ This element includes the information about the Version, Revision,the language a
 
 > Number and date of the current version.
 
-> <b>Class:</b> [VersionClass] (https://github.com/PlinianCore/Documentation/wiki/VersionClass)
+> <b>Class:</b> [VersionClass] (https://github.com/tdwg/PlinianCore/wiki/VersionClass)
 
 > # Revision #
 
@@ -39,7 +39,7 @@ This element includes the information about the Version, Revision,the language a
 >  Creators, revision status and dates of the entire data collection.
 
 
-> <b>Class:</b> [RevisionClass](https://github.com/PlinianCore/Documentation/wiki/RevisionClass)
+> <b>Class:</b> [RevisionClass](https://github.com/tdwg/PlinianCore/wiki/RevisionClass)
 
 
 <h3><b>Legend:</b></h3>

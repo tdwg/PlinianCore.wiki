@@ -16,7 +16,7 @@ The regular, usually seasonal, movement of all or part of an animal population o
 > Migratory element in structured format. 
 > A <b>controlled vocabulary</b> is recommended.
 
-> <b>Class:</b> [MigratoryAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass)
+> <b>Class:</b> [MigratoryAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/MigratoryAtomizedClass)
 
 > # AncillaryData #
 
@@ -24,7 +24,7 @@ The regular, usually seasonal, movement of all or part of an animal population o
 
 > Ancillary information of the MigratoryAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -38,7 +38,7 @@ The regular, usually seasonal, movement of all or part of an animal population o
 
 > Migratory element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -46,7 +46,7 @@ The regular, usually seasonal, movement of all or part of an animal population o
 
 > Ancillary information of the MigratoryUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

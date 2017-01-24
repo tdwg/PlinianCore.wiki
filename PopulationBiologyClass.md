@@ -17,7 +17,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > A <b>controlled vocabulary</b> is recommended.
 
-> <b>Class:</b> [PopulationBiologyAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/PopulationBiologyAtomizedClass)
+> <b>Class:</b> [PopulationBiologyAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyAtomizedClass)
 
 > # AncillaryData #
 
@@ -25,7 +25,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Ancillary information of the PopulationBiologyAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -39,7 +39,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > PopulationBiology element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -47,7 +47,7 @@ Study of the variations in time and space, as well as in the size and density of
 
 > Ancillary information of the PopulationBiologyUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

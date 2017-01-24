@@ -19,7 +19,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 	* relatedResourceID: [identifier for a related resource] ("Cistus ladanifer")
 
 
-> <b> Class:</b> [ResourceRelationShipClass](https://github.com/pliniancore/documentation/wiki/ResourceRelationShipClass)
+> <b> Class:</b> [ResourceRelationShipClass](https://github.com/tdwg/PlinianCore/wiki/ResourceRelationShipClass)
 
 > # InteractionSpeciesType #
 
@@ -34,7 +34,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 * InteractionSpeciesType:  "ecological role" . Others could be "food chain" and associate terms: feeds on, patasites, decomposes,…) 
 >
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -42,7 +42,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > Ancillary information for each InteractionAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

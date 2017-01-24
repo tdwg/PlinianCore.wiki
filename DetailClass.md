@@ -10,7 +10,7 @@
 
 > A measurement of or fact about an rdfs:Resource (http://www.w3.org/2000/01/rdf-schema#Resource).
 
-> <b>Class:</b> [MeassurementOrFactClass](https://github.com/pliniancore/documentation/wiki/MeasurementOrFactClass)
+> <b>Class:</b> [MeassurementOrFactClass](https://github.com/tdwg/PlinianCore/wiki/MeasurementOrFactClass)
 
 > # AncillaryData #
 
@@ -18,7 +18,7 @@
 
 > Ancillary information for each DetailAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

@@ -15,7 +15,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > ManagementAndConservation element in structured format.
 
-> <b>Class:</b> [ManagementAndConservationAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/ManagementAndConservationAtomizedClass)
+> <b>Class:</b> [ManagementAndConservationAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationAtomizedClass)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > Ancillary information of the ManagementAndConservationAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -37,7 +37,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > ManagementAndConservation element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > Ancillary information of the ManagementAndConservationUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

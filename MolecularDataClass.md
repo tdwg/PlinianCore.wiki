@@ -15,7 +15,7 @@ Information about the chemical structures and biological processes at the molecu
 
 > MolecularData element in structured format.
 
-> <b>Class:</b> [MolecularDataAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/MolecularDataAtomizedClass)
+> <b>Class:</b> [MolecularDataAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/MolecularDataAtomizedClass)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ Information about the chemical structures and biological processes at the molecu
 
 > Ancillary information of the MolecularDataAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -37,7 +37,7 @@ Information about the chemical structures and biological processes at the molecu
 
 > MolecularData element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ Information about the chemical structures and biological processes at the molecu
 
 > Ancillary information of the MolecularDataUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

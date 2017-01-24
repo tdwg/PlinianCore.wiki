@@ -13,7 +13,7 @@ Information about the collections of records.
 
 > <b>e.g.</b> 1, 8fa58e08-08de-4ac1-b69c-1235340b7001
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # dateStamp #
 
@@ -65,7 +65,7 @@ Information about the collections of records.
 
 > This element is from the EOL standard.
 
-> <b>Class:</b> [ReferencesClass](https://github.com/PlinianCore/Documentation/wiki/ReferencesClass) EOL.
+> <b>Class:</b> [ReferencesClass](https://github.com/tdwg/PlinianCore/wiki/ReferencesClass) EOL.
 
 
 <h3><b>Legend:</b></h3>

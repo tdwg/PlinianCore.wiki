@@ -22,7 +22,7 @@ Raunkiær  system for categorizing plants life-form
 (https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form)
 tree, shrub, herb.
 
-> <b>Class:</b>  [LifeFormClass](https://github.com/pliniancore/documentation/wiki/LifeFormClass)
+> <b>Class:</b>  [LifeFormClass](https://github.com/tdwg/PlinianCore/wiki/LifeFormClass)
 
 > # LifeCycle #
 
@@ -30,7 +30,7 @@ tree, shrub, herb.
 
 > Life history of a living organism: The sequence of life stages that an organisms undergoes from the fertilized zygote to reproduction ending with the generation of the offspring, or stages through which an organism passes.
 
-> <b>Class:</b>  [LifeCycleClass](https://github.com/pliniancore/documentation/wiki/LifeCycleClass)
+> <b>Class:</b>  [LifeCycleClass](https://github.com/tdwg/PlinianCore/wiki/LifeCycleClass)
 
 
 > # Reproduction #
@@ -41,7 +41,7 @@ tree, shrub, herb.
 
 > A<b> controlled vocabulary</b> is recommended.
 
-> <b>Class:</b> [ReproductionClass](https://github.com/pliniancore/documentation/wiki/ReproductionClass)
+> <b>Class:</b> [ReproductionClass](https://github.com/tdwg/PlinianCore/wiki/ReproductionClass)
 
 
 > # AnnualCycles #
@@ -51,7 +51,7 @@ tree, shrub, herb.
 
 > Set of changes or events that recurrently take place at the same time of year and are influenced by seasonal and interannual climate variations. For example: reproduction, flowering, fruiting, emergence of insects, etc. Also called phenology, mainly in plants. In the case of migration,  it only makes reference to the timing; other data about this are gathered in MigratoryData.
 
-> <b>Class:</b> [AnnualCyclesClass](https://github.com/pliniancore/documentation/wiki/AnnualCyclesClass)
+> <b>Class:</b> [AnnualCyclesClass](https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesClass)
 
 
 > # Feeding #
@@ -62,7 +62,7 @@ tree, shrub, herb.
 > Information related to the food supply for the development and sustenance of the individual and/or its offspring.
 
 
-> <b>Class:</b> [FeedingClass](https://github.com/pliniancore/documentation/wiki/FeedingClass)
+> <b>Class:</b> [FeedingClass](https://github.com/tdwg/PlinianCore/wiki/FeedingClass)
 
 
 > # Dispersal #
@@ -71,7 +71,7 @@ tree, shrub, herb.
 
 > The permanent spreading of individuals away from each other not including return. Dispersal determines the range over which genetic mixing occurs, and thus, the degree of homogeneity and inbreeding in a population.
 
-> <b>Class:</b> [DispersalClass](https://github.com/pliniancore/documentation/wiki/DispersalClass)
+> <b>Class:</b> [DispersalClass](https://github.com/tdwg/PlinianCore/wiki/DispersalClass)
 
 > # Behavior #
 
@@ -79,7 +79,7 @@ tree, shrub, herb.
 
 > Responses, reactions or movements made by an organism in a particular situation.
 
-> <b>Class:</b>  [BehaviorClass](https://github.com/pliniancore/documentation/wiki/BehaviorClass)
+> <b>Class:</b>  [BehaviorClass](https://github.com/tdwg/PlinianCore/wiki/BehaviorClass)
 
 > # Interactions #
 
@@ -87,7 +87,7 @@ tree, shrub, herb.
 
 > Mutual or reciprocal actions or influences.  For example, predation, parasitism, mutualism, etc.  Relations with products grown and stored by man (plagues) are also included.
 
-> <b>Class:</b> [InteractionsClass](https://github.com/pliniancore/documentation/wiki/InteractionsClass)
+> <b>Class:</b> [InteractionsClass](https://github.com/tdwg/PlinianCore/wiki/InteractionsClass)
 
 > # MolecularData #
 
@@ -95,7 +95,7 @@ tree, shrub, herb.
 
 > Information on the chemical structures and biological processes at the molecular level: DNA and proteins sequences, protein structures, expression profiles of genes protein domains, families of genes,  mutations, polymorphisms, involvement in disease, ... Placeholder for connecting with standards developed by specialists, <b>e.g.</b> Standards for Data Exchange and Management from Scalalife (http://www.scalalife.eu/content/data.html).
 
-> <b>Class:</b> [MolecularDataClass](https://github.com/pliniancore/documentation/wiki/MolecularDataClass)
+> <b>Class:</b> [MolecularDataClass](https://github.com/tdwg/PlinianCore/wiki/MolecularDataClass)
 
 > # Migratory #
 
@@ -103,7 +103,7 @@ tree, shrub, herb.
 
 > The regular, usually seasonal, movement of all or part of an animal population to and from a given area, which can occur in variable periods of time and even involve more than one generation.
 
-> <b>Class:</b> [MigratoryClass](https://github.com/pliniancore/documentation/wiki/MigratoryClass)
+> <b>Class:</b> [MigratoryClass](https://github.com/tdwg/PlinianCore/wiki/MigratoryClass)
 
 > # EcologicalSignificance #
 
@@ -112,7 +112,7 @@ tree, shrub, herb.
 
 > Ecological importance of the taxon. (Placeholder)
 
-> <b>Class:</b> [EcologicalSignificanceClass](https://github.com/pliniancore/documentation/wiki/EcologicalSignificanceClass)
+> <b>Class:</b> [EcologicalSignificanceClass](https://github.com/tdwg/PlinianCore/wiki/EcologicalSignificanceClass)
 
 > # MiscDetails #
 
@@ -121,7 +121,7 @@ tree, shrub, herb.
 
 > Miscellaneous: notes attached to the natural history information of the taxon.
 
-> <b>Class:</b> [MiscDetailClass] (https://github.com/pliniancore/documentation/wiki/MiscDetailClass)
+> <b>Class:</b> [MiscDetailClass] (https://github.com/tdwg/PlinianCore/wiki/MiscDetailClass)
 
 > # EnvironmentalEnvelope #
 
@@ -129,7 +129,7 @@ tree, shrub, herb.
 
 > Set of environmental conditions within which it is believed that the species can persist; i.e. where its environmental requirements can be satisfied.
 
-> <b>Class:</b> [EnvironmentalEnvelopeClass] (https://github.com/pliniancore/documentation/wiki/EnvironmentalEnvelopeClass)
+> <b>Class:</b> [EnvironmentalEnvelopeClass] (https://github.com/tdwg/PlinianCore/wiki/EnvironmentalEnvelopeClass)
 
 > <b>Quick Reference:</b> Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.
 
@@ -143,7 +143,7 @@ tree, shrub, herb.
 
 > NaturalHistory element in text block format.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # AncillaryData #
@@ -152,7 +152,7 @@ tree, shrub, herb.
 
 > Ancillary information of the unstructured NaturalHistory element.
 
-> <b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <br>
 

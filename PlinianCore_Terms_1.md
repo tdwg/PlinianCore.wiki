@@ -98,7 +98,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/Metadata">Metadata</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/Metadata">Metadata</a></TD>
 </TR>
 </tbody>
 </table>
@@ -136,7 +136,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElements">BaseElements</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/BaseElements">BaseElements</a></TD>
 </TR>
 </tbody>
 </table>
@@ -174,7 +174,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/RecordMetadata">RecordMetadata</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/RecordMetadata">RecordMetadata</a></TD>
 </TR>
 </tbody>
 </table>
@@ -212,7 +212,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassification">NomenclatureAndClassification</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassification">NomenclatureAndClassification</a></TD>
 </TR>
 </tbody>
 </table>
@@ -250,7 +250,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonomicDescription">TaxonomicDescription</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TaxonomicDescription">TaxonomicDescription</a></TD>
 </TR>
 </tbody>
 </table>
@@ -288,7 +288,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistory">NaturalHistory</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistory">NaturalHistory</a></TD>
 </TR>
 </tbody>
 </table>
@@ -326,7 +326,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/Invasiveness">Invasiveness</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/Invasiveness">Invasiveness</a></TD>
 </TR>
 </tbody>
 </table>
@@ -364,7 +364,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HabitatAndDistribution">HabitatAndDistribution</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistribution">HabitatAndDistribution</a></TD>
 </TR>
 </tbody>
 </table>
@@ -402,7 +402,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DemographyAndThreat">DemographyAndThreat</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreat">DemographyAndThreat</a></TD>
 </TR>
 </tbody>
 </table>
@@ -440,7 +440,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/UsesManagementAndConservation">UsesManagementAndConservation</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/UsesManagementAndConservation">UsesManagementAndConservation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -465,7 +465,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://github.com/Pliniancore/documentation/wiki/associatedPartyClass">associatedPartyClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/associatedPartyClass">associatedPartyClass</a>
     </TD>
 </TR>
 <TR>
@@ -478,7 +478,7 @@
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/associatedParty">associatedParty</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/associatedParty">associatedParty</a></TD>
 </TR>
 </tbody>
 </table>
@@ -517,7 +517,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MeasurementOrFact">MeasurementOrFact</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MeasurementOrFact">MeasurementOrFact</a></TD>
 </TR>
 </tbody>
 </table>
@@ -554,7 +554,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/References">References</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/References">References</a></TD>
 </TR>
 </tbody>
 </table>
@@ -592,7 +592,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/AncillaryData">AncillaryData</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/AncillaryData">AncillaryData</a></TD>
 </TR>
 </tbody>
 </table>
@@ -630,7 +630,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#dataset_id">Dataset_ID</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MetadataClass#dataset_id">Dataset_ID</a></TD>
 </TR>
 </tbody>
 </table>
@@ -668,7 +668,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#datestamp">datestamp</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MetadataClass#datestamp">datestamp</a></TD>
 </TR>
 </tbody>
 </table>
@@ -706,7 +706,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#citation">citation</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MetadataClass#citation">citation</a></TD>
 </TR>
 </tbody>
 </table>
@@ -744,7 +744,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#eml-dataset"> eml-dataset</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MetadataClass#eml-dataset"> eml-dataset</a></TD>
 </TR>
 </tbody>
 </table>
@@ -782,7 +782,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MetadataClass#resourceLogoUrl"> resourceLogoUrl</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MetadataClass#resourceLogoUrl"> resourceLogoUrl</a></TD>
 </TR>
 </tbody>
 </table>
@@ -821,7 +821,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#taxonrecordid">TaxonRecordID</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/BaseElementsClass#taxonrecordid">TaxonRecordID</a></TD>
 </TR>
 </tbody>
 </table>
@@ -859,7 +859,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#taxonconceptid">taxonConceptID</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/BaseElementsClass#taxonconceptid">taxonConceptID</a></TD>
 </TR>
 </tbody>
 </table>
@@ -897,7 +897,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#globaluniqueidentifier">GlobalUniqueIdentifier</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/BaseElementsClass#globaluniqueidentifier">GlobalUniqueIdentifier</a></TD>
 </TR>
 </tbody>
 </table>
@@ -935,7 +935,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/BaseElementsClass#abstract">Abstract</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/BaseElementsClass#abstract">Abstract</a></TD>
 </TR>
 </tbody>
 </table>
@@ -974,7 +974,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/RecordMetadataClass#language">Language</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/RecordMetadataClass#language">Language</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1013,7 +1013,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TargetAudiences">TargetAudiences</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TargetAudiences">TargetAudiences</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1051,7 +1051,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TargetAudiencesClass#audience">Audience</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TargetAudiencesClass#audience">Audience</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1089,7 +1089,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TargetAudiencesClass#audiencesunstructured"> AudiencesUnstructured </a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TargetAudiencesClass#audiencesunstructured"> AudiencesUnstructured </a></TD>
 </TR>
 </tbody>
 </table>
@@ -1127,7 +1127,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/Version">Version</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/Version">Version</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1165,7 +1165,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/VersionClass#major">Major</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/VersionClass#major">Major</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1203,7 +1203,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/VersionClass#minor">Minor</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/VersionClass#minor">Minor</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1241,7 +1241,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/VersionClass#modifier"> Modifier </a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/VersionClass#modifier"> Modifier </a></TD>
 </TR>
 </tbody>
 </table>
@@ -1279,7 +1279,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/VersionClass#dateissued">DateIssued</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/VersionClass#dateissued">DateIssued</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1318,7 +1318,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/VersionClass#preferredflag"> PreferredFlag </a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/VersionClass#preferredflag"> PreferredFlag </a></TD>
 </TR>
 </tbody>
 </table>
@@ -1356,7 +1356,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/Revision"> Revision </a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/Revision"> Revision </a></TD>
 </TR>
 </tbody>
 </table>
@@ -1394,7 +1394,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/RevisionClass#pubdate"> pubDate </a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/RevisionClass#pubdate"> pubDate </a></TD>
 </TR>
 </tbody>
 </table>
@@ -1432,7 +1432,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/RevisionClass#created">created</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/RevisionClass#created">created</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1471,7 +1471,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass#taxonrecordname">TaxonRecordName</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassificationClass#taxonrecordname">TaxonRecordName</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1510,7 +1510,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonRecordNameClass#scientificname">ScientificName</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TaxonRecordNameClass#scientificname">ScientificName</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1549,7 +1549,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass#synonyms">Synonyms</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassificationClass#synonyms">Synonyms</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1587,7 +1587,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/SynonymsAtomizedClass#synonymname">SynonymName</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/SynonymsAtomizedClass#synonymname">SynonymName</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1625,7 +1625,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/SynonymsAtomizedClass#synonymstatus">SynonymStatus</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/SynonymsAtomizedClass#synonymstatus">SynonymStatus</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1663,7 +1663,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/SynonymsClass#synonymsunstructured">SynonymsUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/SynonymsClass#synonymsunstructured">SynonymsUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1701,7 +1701,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass#commonnames">CommonNames</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassificationClass#commonnames">CommonNames</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1740,7 +1740,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/CommonNamesAtomizedClass#name">Name</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/CommonNamesAtomizedClass#name">Name</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1778,7 +1778,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/CommonNamesAtomizedClass#language">Language</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/CommonNamesAtomizedClass#language">Language</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1817,7 +1817,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/CommonNamesAtomizedClass#usedin">UsedIn</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/CommonNamesAtomizedClass#usedin">UsedIn</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1856,7 +1856,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/CommonNamesAtomizedClass#usedby">UsedBy</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/CommonNamesAtomizedClass#usedby">UsedBy</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1894,7 +1894,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/CommonNamesClass#commonnamesunstructured">CommonNamesUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/CommonNamesClass#commonnamesunstructured">CommonNamesUnstructured</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1932,7 +1932,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass#hierarchy">Hierarchy</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassificationClass#hierarchy">Hierarchy</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2395,7 +2395,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/HierarchyClass">ParentTaxon</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HierarchyClass">ParentTaxon</a></TD>
 </TR>
 </tbody>
 
@@ -2432,7 +2432,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass#MiscDetails">MiscDetails</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassificationClass#MiscDetails">MiscDetails</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2471,7 +2471,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/MiscDetailClass#detailunstructured">DetailUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MiscDetailClass#detailunstructured">DetailUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -2509,7 +2509,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NomenclatureAndClassificationClass#nomenclatureandclassificationunstructured">NomenclatureAndClassificationUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassificationClass#nomenclatureandclassificationunstructured">NomenclatureAndClassificationUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -2548,7 +2548,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonomicDescriptionClass#briefdescription">BriefDescription</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TaxonomicDescriptionClass#briefdescription">BriefDescription</a></TD>
 </TR>
 </tbody>
 
@@ -2585,7 +2585,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonomicDescriptionClass#fulldescription">FullDescription</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TaxonomicDescriptionClass#fulldescription">FullDescription</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2625,7 +2625,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/FullDescriptionClass#fulldescriptionunstructured">FullDescriptionUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/FullDescriptionClass#fulldescriptionunstructured">FullDescriptionUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -2663,7 +2663,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonomicDescriptionClass#identificationkeys"> IdentificationKeys </a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TaxonomicDescriptionClass#identificationkeys"> IdentificationKeys </a></TD>
 </TR>
 </tbody>
 
@@ -2702,7 +2702,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/IdentificationKeysClass#keys">Keys</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/IdentificationKeysClass#keys">Keys</a></TD>
 </TR>
 </tbody>
 
@@ -2740,7 +2740,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/TaxonomicDescriptionClass#taxonomicdescriptionunstructured">TaxonomicDescriptionUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/TaxonomicDescriptionClass#taxonomicdescriptionunstructured">TaxonomicDescriptionUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -2778,7 +2778,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#lifeform">LifeForm</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#lifeform">LifeForm</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2818,7 +2818,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/LifeFormClass#lifeformunstructured">LifeFormUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LifeFormClass#lifeformunstructured">LifeFormUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -2856,7 +2856,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#lifecycle">LifeCycle</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#lifecycle">LifeCycle</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2896,7 +2896,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/LifeCycleClass#lifecycleunstructured">LifeCycleUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LifeCycleClass#lifecycleunstructured">LifeCycleUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -2934,7 +2934,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#reproduction">Reproduction</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#reproduction">Reproduction</a></TD>
 </TR>
 </tbody>
 </table>
@@ -2974,7 +2974,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/ReproductionClass#reproductionunstructured">ReproductionUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/ReproductionClass#reproductionunstructured">ReproductionUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3013,7 +3013,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#annualcycles">AnnualCycles</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#annualcycles">AnnualCycles</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3053,7 +3053,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/AnnualCyclesAtomizedClass#event">Event</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesAtomizedClass#event">Event</a></TD>
 </TR>
 </tbody>
 
@@ -3093,7 +3093,7 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/AnnualCyclesAtomizedClass#startTimeInterval">startTimeInterval</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesAtomizedClass#startTimeInterval">startTimeInterval</a></TD>
 </TR>
 </tbody>
 
@@ -3133,7 +3133,7 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/AnnualCyclesAtomizedClass#endTimeInterval">endTimeInterval</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesAtomizedClass#endTimeInterval">endTimeInterval</a></TD>
 </TR>
 </tbody>
 
@@ -3172,7 +3172,7 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/AnnualCyclesClass#annualcyclesunstructured">AnnualCyclesUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesClass#annualcyclesunstructured">AnnualCyclesUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3211,7 +3211,7 @@ e.g. "1963-03-08T14:07-0600" is 8 Mar 1963 2:07pm in the time zone six hours ear
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#feeding">Feeding</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#feeding">Feeding</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3257,7 +3257,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#type">FeedingType</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/FeedingAtomizedClass#type">FeedingType</a></TD>
 </TR>
 </tbody>
 
@@ -3298,7 +3298,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategy">TrophicStrategy</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/FeedingAtomizedClass#strategy">TrophicStrategy</a></TD>
 </TR>
 </tbody>
 
@@ -3336,7 +3336,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass#strategyremarks">TrophicStrategyRemarks</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/FeedingAtomizedClass#strategyremarks">TrophicStrategyRemarks</a></TD>
 </TR>
 </tbody>
 
@@ -3375,7 +3375,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/FeedingClass#feedingunstructured">FeedingUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/FeedingClass#feedingunstructured">FeedingUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3413,7 +3413,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#dispersal">Dispersal</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#dispersal">Dispersal</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3452,7 +3452,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#purpose">Purpose</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DispersalAtomizedClass#purpose">Purpose</a></TD>
 </TR>
 </tbody>
 
@@ -3490,7 +3490,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#type">Type</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DispersalAtomizedClass#type">Type</a></TD>
 </TR>
 </tbody>
 
@@ -3528,7 +3528,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#structuredispersed">StructureDispersed</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DispersalAtomizedClass#structuredispersed">StructureDispersed</a></TD>
 </TR>
 </tbody>
 
@@ -3566,7 +3566,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/DispersalAtomizedClass#distance">Distance</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DispersalAtomizedClass#distance">Distance</a></TD>
 </TR>
 </tbody>
 
@@ -3605,7 +3605,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/DispersalClass#dispersalunstructured">DispersalUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/DispersalClass#dispersalunstructured">DispersalUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3643,7 +3643,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#behavior">Behavior</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#behavior">Behavior</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3683,7 +3683,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/behaviorClass#behaviorunstructured"> BehaviorUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/behaviorClass#behaviorunstructured"> BehaviorUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3722,7 +3722,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#interactions">Interactions</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#interactions">Interactions</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3762,7 +3762,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InteractionAtomizedClass#interactionspecies">InteractionSpecies</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/InteractionAtomizedClass#interactionspecies">InteractionSpecies</a></TD>
 </TR>
 </tbody>
 
@@ -3800,7 +3800,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/InteractionAtomizedClass#interactionspeciestype">InteractionSpeciesType</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/InteractionAtomizedClass#interactionspeciestype">InteractionSpeciesType</a></TD>
 </TR>
 </tbody>
 
@@ -3839,7 +3839,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/InteractionsClass#interactionunstructured"> InteractionUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/InteractionsClass#interactionunstructured"> InteractionUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3878,7 +3878,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#moleculardata">MolecularData</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#moleculardata">MolecularData</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3918,7 +3918,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/MolecularDataClass#moleculardataunstructured">MolecularDataUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MolecularDataClass#moleculardataunstructured">MolecularDataUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -3957,7 +3957,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#mirgatory">Migratory</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#mirgatory">Migratory</a></TD>
 </TR>
 </tbody>
 </table>
@@ -3997,7 +3997,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#casues">Casues</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MigratoryAtomizedClass#casues">Casues</a></TD>
 </TR>
 </tbody>
 
@@ -4035,7 +4035,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#patterns">Patterns</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MigratoryAtomizedClass#patterns">Patterns</a></TD>
 </TR>
 </tbody>
 
@@ -4072,7 +4072,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#routes">Routes</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MigratoryAtomizedClass#routes">Routes</a></TD>
 </TR>
 </tbody>
 
@@ -4110,7 +4110,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/MigratoryAtomizedClass#season">Season</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MigratoryAtomizedClass#season">Season</a></TD>
 </TR>
 </tbody>
 
@@ -4149,7 +4149,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/MigratoryClass#migratoryunstructured">MigratoryUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/MigratoryClass#migratoryunstructured">MigratoryUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -4187,7 +4187,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#ecologicalsignificance">EcologicalSignificance</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#ecologicalsignificance">EcologicalSignificance</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4226,7 +4226,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/EcologicalSignificanceClass#ecologicalsignificanceunstructured">EcologicalSignificanceUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/EcologicalSignificanceClass#ecologicalsignificanceunstructured">EcologicalSignificanceUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -4265,7 +4265,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/PlinianCore/Documentation/wiki/NaturalHistoryClass#environmentalenvelope">EnvironmentalEnvelope</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#environmentalenvelope">EnvironmentalEnvelope</a></TD>
 </TR>
 </tbody>
 </table>
@@ -4303,7 +4303,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/EnvironmetalEnvelopeClass#environmentalenvelopeunstructured">EnvironmentalEnvelopeUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/EnvironmetalEnvelopeClass#environmentalenvelopeunstructured">EnvironmentalEnvelopeUnstructured</a></TD>
 </TR>
 </tbody>
 
@@ -4341,7 +4341,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/pliniancore/documentation/wiki/NaturalHistoryClass#naturalhistoryunstructured">NaturalHistoryUnstructured</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass#naturalhistoryunstructured">NaturalHistoryUnstructured</a></TD>
 </TR>
 </tbody>
 

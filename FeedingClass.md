@@ -17,7 +17,7 @@ Information related to the food supply for the development and sustenance of the
 
 > A <b>controlled vocabulary</b> is recommended.
 
-> <b>Class:</b> [FeedingAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/FeedingAtomizedClass)
+> <b>Class:</b> [FeedingAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/FeedingAtomizedClass)
 
 > # AncillaryData #
 
@@ -25,7 +25,7 @@ Information related to the food supply for the development and sustenance of the
 
 > Ancillary information of the FeedingAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -39,7 +39,7 @@ Information related to the food supply for the development and sustenance of the
 
 > Feeding element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -47,7 +47,7 @@ Information related to the food supply for the development and sustenance of the
 
 > Ancillary information of the FeedingUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

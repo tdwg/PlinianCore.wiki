@@ -18,7 +18,7 @@ Information about the chemical structures and biological processes at the molecu
 
 > Specifies to which PlinianCore term the information contained under MolecularDataAtomized refers to. The controlled vocabulary is list of content-bearing PlinianCore elements.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString) 
 
 
 > # AncillaryData #
@@ -27,7 +27,7 @@ Information about the chemical structures and biological processes at the molecu
 
 > Ancillary information for each MolecularDataAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

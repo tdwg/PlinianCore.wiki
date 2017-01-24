@@ -12,7 +12,7 @@ The permanent spreading of individuals away from each other not including return
 
 > Context in which dispersed information is expressed: e.g. time or geographical scale. 
 
-> <b>Class:</b> [MeasurementOrFactClass](https://github.com/pliniancore/documentation/wiki/MeasurementOrFactClass)
+> <b>Class:</b> [MeasurementOrFactClass](https://github.com/tdwg/PlinianCore/wiki/MeasurementOrFactClass)
 
 > # Type #
 
@@ -24,7 +24,7 @@ The permanent spreading of individuals away from each other not including return
 
 > <b>e.g.</b> Zoochory, Anemochory, Hydrochory, Barochory, Autochory
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # StructureDispersed #
 
@@ -34,7 +34,7 @@ The permanent spreading of individuals away from each other not including return
 
 > <b>e.g.</b> Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # Distance #
 
@@ -44,7 +44,7 @@ The permanent spreading of individuals away from each other not including return
 
 > <b>e.g.</b> 450 m
 
-> <b>Class:</b> [MeasurementOrFactClass](https://github.com/pliniancore/documentation/wiki/MeasurementOrFactClass)
+> <b>Class:</b> [MeasurementOrFactClass](https://github.com/tdwg/PlinianCore/wiki/MeasurementOrFactClass)
 
 
 > # AncillaryData #
@@ -53,7 +53,7 @@ The permanent spreading of individuals away from each other not including return
 
 > Ancillary information for each DispersalAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

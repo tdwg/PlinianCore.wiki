@@ -15,7 +15,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > Endemic element in structured format. List of areas structured and categorized by the degree of safety.
 
-> <b>Class:</b> [EndemicAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/EndemicAtomizedClass)
+> <b>Class:</b> [EndemicAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/EndemicAtomizedClass)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > Ancillary information of the EndemicAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -37,7 +37,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > Endemic element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > Ancillary information of the EndemicUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

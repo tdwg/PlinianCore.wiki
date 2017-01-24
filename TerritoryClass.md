@@ -15,7 +15,7 @@ Information, mostly associated to vertebrates, referring to the territorial exte
 
 > Territory element in structured format.
 
-> <b>Class:</b> [TerritoryAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/TerritoryAtomizedClass)
+> <b>Class:</b> [TerritoryAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/TerritoryAtomizedClass)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ Information, mostly associated to vertebrates, referring to the territorial exte
 
 > Ancillary information of the TerritoryAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -37,7 +37,7 @@ Information, mostly associated to vertebrates, referring to the territorial exte
 
 > Territory element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ Information, mostly associated to vertebrates, referring to the territorial exte
 
 > Ancillary information of the TerritoryUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

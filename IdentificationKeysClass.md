@@ -13,7 +13,7 @@ E.g. The register of a genre will include the keys of the species shown in this 
 
 > <b>e.g.</b> In plants: subspecies, varieties, forms
 
-><b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+><b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 ><h2>AncillaryData</h2>
 
@@ -21,7 +21,7 @@ E.g. The register of a genre will include the keys of the species shown in this 
 
 >Ancillary Data.
 
-><b>Class:</b> [AncillaryDataClass](https://github.com/pliniancore/documentation/wiki/AncillaryDataClass)
+><b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <h3><b>Legend:</b></h3>
 

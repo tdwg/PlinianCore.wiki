@@ -25,7 +25,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 >> # SourceOfInformationText #
 
->> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString) 
+>> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString) 
 
 > # Use-Value #
 
@@ -37,7 +37,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > <b>Reference:</b> [Acc. TDWG Economic Botany](http://www.kew.org/tdwguses/rptLevel1_2States.htm)
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # PartUsed #
 
@@ -49,7 +49,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > <b>Reference:</b> [Acc. TDWG Economic Botany](http://www.kew.org/tdwguses/rptLevel1_2States.htm)
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # Users #
 
@@ -59,7 +59,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > <b>e.g.</b> State ethnic group (tribe/caste /sect, etc.) with a language/dialect, in a locality/area.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
  
 > # Organisms #
 
@@ -69,7 +69,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > <b>e.g.</b> Birds, mammals, bacteria,...
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # VernacularNameUseAnnotations #
@@ -78,7 +78,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > Acc. TDWG Economic Botany. The name of the taxon must be distinguished from the name of the plant parts, the names of any processing stages, and the final product name. Names used in trade should be identified. It should also be mentioned if any vernacular name refers to more than one taxon. The use of some names may be restricted to a time of year or occasion, or have sacred connotations. The language or dialect to which the names belong should be stated along with details of the ethnic group. Care should be taken with transliteration into the Roman alphabet; if a standard system exists, use it and note which one it is.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # ProductionDetails #
@@ -88,7 +88,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 > TAcc. TDWG Economic Botany. (where relevant). Give details of protection, cultivation, harvesting, yields, processing and storage methods used and take note
 of special tools, timing etc.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # MeansOfApplication-Administration #
@@ -98,7 +98,7 @@ of special tools, timing etc.
 > Acc. TDWG Economic Botany. This is specific relevant for medicines,
 poisons (e.g. insecticides), social drugs and some environmental purposes (e.g. fertilisers).
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # SeasonOfAvailability-Use #
 
@@ -106,7 +106,7 @@ poisons (e.g. insecticides), social drugs and some environmental purposes (e.g. 
 
 > Acc. TDWG Economic Botany. The season in which the plant is available/is used and, if it's relevant the time of day.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # Conservation-ExplotationData #
 
@@ -115,7 +115,7 @@ poisons (e.g. insecticides), social drugs and some environmental purposes (e.g. 
 > Acc. TDWG Economic Botany. Frequency record of plants, details of regeneration, sustainability or
 over-exploitation and any locally imposed bans on felling or harvesting.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # UseTypeAtomized #
@@ -124,7 +124,7 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > Acc. TDWG Economic Botany. Type of use: traditional, modern, industrial or just a possible use
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # Economics #
@@ -133,7 +133,7 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > Acc. TDWG Economic Botany. Real or potential existence of trade in live plants, plant parts or derivatives and, if so, the trade scale.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # RatingPopularity #
@@ -142,7 +142,7 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > Acc. TDWG Economic Botany. Assessment of the plant for its use and possible preference to other species, pointing out, in this case, which species are they. It is useful to record the factors influencing any preference, e.g. rarity, inaccessibility, low quality or depleted source, ineffectiveness or difficult harvesting or processing requirements.
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # Properties #
@@ -153,7 +153,7 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > <b>e.g.</b> Nutritional value for foods; occurrence of bioactive compounds for medicines / poisons; mechanical and physical properties of woods; nectar flow periods and flowering dates for honey plants; calorific values and burning qualities of fuels, etc.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # Potential #
@@ -162,14 +162,14 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > Acc. TDWG Economic Botany. Potential increase in the use, cultivation or production or possibility of introduction in other areas or social groups.
 
-> <b>Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 
 > # UseNotes #
 
 > ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
 
-> <b> Class:</b> [NormalString](https://github.com/pliniancore/documentation/wiki/NormalString)
+> <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > Notes about how species are utilized by people.
 
@@ -179,7 +179,7 @@ over-exploitation and any locally imposed bans on felling or harvesting.
 
 > Ancillary information for each UsesAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 

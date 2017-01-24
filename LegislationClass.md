@@ -15,7 +15,7 @@ National and/or regional law or group of laws.
 
 > Legislation element in structured format.
 
-> <b>Class:</b> [LegislationAtomizedClass] (https://github.com/PlinianCore/Documentation/wiki/LegislationAtomizedClass)
+> <b>Class:</b> [LegislationAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ National and/or regional law or group of laws.
 
 > Ancillary information of the LegislationAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -37,7 +37,7 @@ National and/or regional law or group of laws.
 
 > Legislation element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/PlinianCore/Documentation/wiki/NormalString)
+> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ National and/or regional law or group of laws.
 
 > Ancillary information of the LegislationUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/PlinianCore/Documentation/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
