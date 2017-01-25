@@ -6,11 +6,11 @@
  <b>Abstract Model [Abstract Model v3.2.1 ] to be kept stable until Oct. 2016 </b>
 
 > (https://raw.githubusercontent.com/tdwg/PlinianCore/master/xsd/abstract%20models/stable%20version/PlinianCore_AbstractModel_v3.2.1.xsd)<BR />
-> In order to validate the Abstract Model schema, some additional schemas are needed. These are available at: [xsd abstract-model stable-version](https://github.com/PlinianCore/Sources/tree/master/xsd/abstract%20models/stable%20version)
+> In order to validate the Abstract Model schema, some additional schemas are needed. These are available at: [xsd abstract-model stable-version](https://github.com/tdwg/PlinianCore//tree/master/xsd/abstract%20models/stable%20version)
 
 <b>Application profiles already defined:</b>
 
-> It's important to know how we can deploy an Application Profile. If we want to check an AP, we have to download, in the same folder where we have our AP, all the files that are located in this link: [xsd abstract-model stable-version](https://github.com/PlinianCore/Sources/tree/master/xsd/abstract%20models/stable%20version). Then, when we open the AP in the editor, e.g: Altova, this one will validate the AP correctly.
+> It's important to know how we can deploy an Application Profile. If we want to check an AP, we have to download, in the same folder where we have our AP, all the files that are located in this link: [xsd abstract-model stable-version](https://github.com/tdwg/PlinianCore//tree/master/xsd/abstract%20models/stable%20version). Then, when we open the AP in the editor, e.g: Altova, this one will validate the AP correctly.
 
 > <b>- <a href='http://www.sibcolombia.net/'>SIB_COLOMBIA</a>:</b>
 [AP_SIB-COLOMBIA_v3.2.1](https://raw.githubusercontent.com/tdwg/PlinianCore/master/xsd/application%20profiles/stable%20version//PliC3.2.1_AP_SIB-COLOMBIA.xsd) 
