@@ -1,17 +1,17 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 Standard information for every known taxon.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p211.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p211.png)
 
 
 ##Atomized branch##
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 > # TaxonRecordName #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Complete information about the name of the taxon.
 
@@ -19,7 +19,7 @@ Standard information for every known taxon.
 
 > # Synonyms #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Different names for this taxon.
 
@@ -28,7 +28,7 @@ Standard information for every known taxon.
 
 > # CommonNames #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > A list of common names, in alphabetic order, optionally followed by language and region where it is used. If language or region is omitted, it is assumed to be unknown.
 
@@ -38,7 +38,7 @@ Standard information for every known taxon.
 
 > # Hierarchy #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Hierarchical categories. Modified from Linnean Core. Option: fill all or principal ranks and optionally provide keys.
 
@@ -47,7 +47,7 @@ Standard information for every known taxon.
 
 > # MiscDetails #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Miscellaneus: notes attached to the taxon information. 
 
@@ -57,11 +57,11 @@ Standard information for every known taxon.
 
 ##Unstructured branch##
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 > # NomenclatureAndClassificationUnstructured #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
 > NomenclatureAndClassification element in text block format.
 
@@ -69,7 +69,7 @@ Standard information for every known taxon.
 
 > # AncillaryData #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Ancillary information of the NomenclatureAndClassificationUnstructured element.
 
@@ -80,10 +80,10 @@ Standard information for every known taxon.
 
 |Image|Description|
 |:----|:----------|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|

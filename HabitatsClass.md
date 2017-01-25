@@ -1,17 +1,17 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 General description of the enviroments where the species is found (landscape, ecosystem, macro or microhabitat). 
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p159.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p159.png)
 
 
 ##Atomized branch##
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 > # HabitatAtomized #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > In the <b>DetailClass Attribute</b> field a <b>controlled vocabulary</b> is recommended. 
 
@@ -22,7 +22,7 @@ General description of the enviroments where the species is found (landscape, ec
 
 > # AncillaryData #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Ancillary information of the HabitatAtomized element.
 
@@ -32,11 +32,11 @@ General description of the enviroments where the species is found (landscape, ec
 
 ##Unstructured branch##
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 > # HabitatUnstructured #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
 > Habitats element in text block format.
 
@@ -44,7 +44,7 @@ General description of the enviroments where the species is found (landscape, ec
 
 > # AncillaryData #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Ancillary information of the HabitatUnstructured element.
 
@@ -56,10 +56,10 @@ General description of the enviroments where the species is found (landscape, ec
 
 |Image|Description|
 |:----|:----------|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|

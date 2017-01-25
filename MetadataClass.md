@@ -1,13 +1,13 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 Information about the collections of records.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p195.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p195.png)
 
 
 > # Dataset_ID #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
 > An identifier for the dataset.
 
@@ -17,7 +17,7 @@ Information about the collections of records.
 
 > # dateStamp #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
 > <b>Quick Reference:</b> http://www.w3.org/TR/xmlschema-2/#date
 
@@ -29,7 +29,7 @@ Information about the collections of records.
 
 > # citation #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > A single citation for use when citing the dataset.
 
@@ -40,7 +40,7 @@ Information about the collections of records.
 
 > # eml-dataset #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
 > The dataset element is a wrapper for all other elements relating to a single dataset.
 
@@ -49,7 +49,7 @@ Information about the collections of records.
 
 > # resourceLogoUrl #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > <b>Quick Reference:</b> http://www.w3.org/TR/xmlschema-2/#anyURI
 
@@ -61,7 +61,7 @@ Information about the collections of records.
 
 > # References #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > This element is from the EOL standard.
 
@@ -72,10 +72,10 @@ Information about the collections of records.
 
 |Image|Description|
 |:----|:----------|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|

@@ -1,17 +1,17 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 Role of the species in ecosystems. Could be referred to its position in food chains, ecosystems services or its use as bioindicators.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p146.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p146.png)
 
 
 ##Atomized branch##
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 > # EcologicalSignificanceAtomized #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > EcologicalSignificance element in structured format.
 
@@ -32,7 +32,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 > # AncillaryData #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Ancillary information of the EcologicalSignificanceAtomized element.
 
@@ -42,11 +42,11 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 ##Unstructured branch##
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 > # EcologicalSignificanceUnstructured #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) 
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
 > EcologicalSignificance element in text block format.
 
@@ -54,7 +54,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 > # AncillaryData #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Ancillary information of the EcologicalSignificanceUnstructured element.
 
@@ -66,10 +66,10 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 |Image|Description|
 |:----|:----------|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|

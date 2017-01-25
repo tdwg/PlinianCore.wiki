@@ -1,14 +1,14 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 The AncillaryData element contains information that could be an image, an audio, a list of references, a list of agents, rights, licenses...related with the element that belongs. It`s a redefinition of DataObject element from EOL scheme.
 
 **Quick reference:** [eol:dataObjectbaseType](http://eol.org/info/148)
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p2.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p2.png)
 
 > # dc:identifier #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > It is recommended to use a globally unique identifier to unambiguously refer to the resource.
 
@@ -26,7 +26,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # MimeType #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > Describes the file format of the resource. Recommended for use in media resources, but not needed for text descriptions.
 
@@ -36,7 +36,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # agent #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
 > Examples of an agent include a person, organization, and software agent which has contributed to the creation of the resource. Strongly recommended to include the role the agent played in the creation of the resource.
 
@@ -44,7 +44,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # dcterms:created #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > Date on which the resource was created.
 
@@ -52,7 +52,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # dcterms:modified #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) 
 
 > Date on which the resource was changed.
 
@@ -60,7 +60,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # dc:title #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) 
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) 
 
 > A name given to the resource. Recommended for use in all text descriptions as well as sound and video media. Detailed captions for media should be included in the description element below.
 
@@ -68,7 +68,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # license #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > License under which the resource is provided. To the greatest extent possible, the Encyclopedia of Life promotes an open-source, open-access approach.
 
@@ -76,7 +76,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # dc:rights #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > Statement of rights associated with the resource. Creative Commons licenses require the resource to be attributed "in the manner specified by the author or licensor", and this is where that should be specified.
 
@@ -84,7 +84,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # dcterms:rightsHolder #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > A person or organization owning or managing rights over the resource.
 
@@ -93,7 +93,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # dcterms:bibliographicCitation #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > A bibliographic reference for the resource. Sufficient bibliographic details should be included to identify the resources as unambiguously as possible.
 
@@ -102,7 +102,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # audience #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
 > A class of entity for whom the resource is intended or useful. Controlled vocabulary: Expert users, General public and Children.
 
@@ -110,7 +110,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # dc:source #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > The URL of a web page which describes the resource.
 
@@ -118,7 +118,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # subject #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
 > The topic of the resource. Controlled vocabulary: [subjectTypes] (http://eol.org/info/toc_subjects)
 
@@ -126,7 +126,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # dc:description #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > An account of the resource. For text descriptions, the entire account should be located here. For media resources, captions should be included here. Recommended to remove all embedded HTML tags and include only plain text.
 
@@ -134,7 +134,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # mediaURL #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
 > A URL reference directly to the media resource.
 
@@ -142,7 +142,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # thumbnailURL #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > An URL reference directly to a thumbnail image associated with the media resource.
 
@@ -150,7 +150,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # location #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > Natural language description of the locality where the resource was collected or created. Not recommended for use int text descriptions.
 
@@ -158,7 +158,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # geo:Point #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > Location of the entity in decimal WGS84 latitude and longitude (and optional altitude) as defined by the W3C Basic Geo Vocabulary. 
 
@@ -166,7 +166,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # reference #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
 > A related resource that is referenced, cited, or otherwise pointed to by the described resource. Recommended to use well-formed bibliographic citations. Strongly recommended to include identifiers which unambiguously refer to the specified resource when available. 
 
@@ -176,7 +176,7 @@ The AncillaryData element contains information that could be an image, an audio,
 
 > # additionalInformation #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > Anything can be put in here. Use only when necessary as information in this element may be ignored by consumers.
 
@@ -186,10 +186,10 @@ The AncillaryData element contains information that could be an image, an audio,
 
 |Image|Description|
 |:----|:----------|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|

@@ -1,10 +1,10 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 Information about invasive exotic species that could threaten native species, their habitats, and negatively impact human health, the economy (i.e. tourism, agriculture), and native ecosystems.
 
 Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p169.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p169.png)
 
 
 > # GISIN terms #
@@ -16,7 +16,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > # WhatImpact #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
 > An indication of the actual impact as a free text string.
 
@@ -32,7 +32,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > # vector #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > By which means a species occupies a new territory
 
@@ -42,7 +42,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > # Route #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > This is equivalent and probably replaceable by gisin:route
 
@@ -53,7 +53,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > # impactTarget #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
 > This is equivalent and probably replaceable by gisin:target
 
@@ -64,7 +64,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > # impactMechanism #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
 > Mechanism of introduction or impact to a new location. This is equivalent and probably replaceable by gisin:impactMechanism.
 
@@ -72,7 +72,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > # AncillaryData #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Ancillary information for each InvasivenessAtomized element.
 
@@ -84,10 +84,10 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 |Image|Description|
 |:----|:----------|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|

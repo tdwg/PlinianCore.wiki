@@ -5,7 +5,7 @@
 
  <b>Abstract Model [Abstract Model v3.2.1 ] to be kept stable until Oct. 2016 </b>
 
-> (https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/abstract%20models/stable%20version/PlinianCore_AbstractModel_v3.2.1.xsd)<BR />
+> (https://raw.githubusercontent.com/tdwg/PlinianCore/master/xsd/abstract%20models/stable%20version/PlinianCore_AbstractModel_v3.2.1.xsd)<BR />
 > In order to validate the Abstract Model schema, some additional schemas are needed. These are available at: [xsd abstract-model stable-version](https://github.com/PlinianCore/Sources/tree/master/xsd/abstract%20models/stable%20version)
 
 <b>Application profiles already defined:</b>
@@ -13,13 +13,13 @@
 > It's important to know how we can deploy an Application Profile. If we want to check an AP, we have to download, in the same folder where we have our AP, all the files that are located in this link: [xsd abstract-model stable-version](https://github.com/PlinianCore/Sources/tree/master/xsd/abstract%20models/stable%20version). Then, when we open the AP in the editor, e.g: Altova, this one will validate the AP correctly.
 
 > <b>- <a href='http://www.sibcolombia.net/'>SIB_COLOMBIA</a>:</b>
-[AP_SIB-COLOMBIA_v3.2.1](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/application%20profiles/stable%20version//PliC3.2.1_AP_SIB-COLOMBIA.xsd) 
+[AP_SIB-COLOMBIA_v3.2.1](https://raw.githubusercontent.com/tdwg/PlinianCore/master/xsd/application%20profiles/stable%20version//PliC3.2.1_AP_SIB-COLOMBIA.xsd) 
 
-> <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> [AP_CONABIO_v3.2.1](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/application%20profiles/stable%20version/PliC3.2.1_AP_CONABIO.xsd)
+> <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> [AP_CONABIO_v3.2.1](https://raw.githubusercontent.com/tdwg/PlinianCore/master/xsd/application%20profiles/stable%20version/PliC3.2.1_AP_CONABIO.xsd)
 
-> <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  [AP_MAGRAMA_v3.2.1](https://raw.githubusercontent.com/PlinianCore/Sources/master/xsd/application%20profiles/stable%20version/PliC3.2.1_AP_MAGRAMA.xsd)
+> <b>- <a href='http://www.magrama.gob.es/es/'>MAGRAMA</a>:</b>  [AP_MAGRAMA_v3.2.1](https://raw.githubusercontent.com/tdwg/PlinianCore/master/xsd/application%20profiles/stable%20version/PliC3.2.1_AP_MAGRAMA.xsd)
 
-> <b>Documentation AM v3.2.1: </b>[Flat format] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index.html) 
+> <b>Documentation AM v3.2.1: </b>[Flat format] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index.html) 
 
 > <b>Poster:</b> [posterTDWG2013] (http://purl.org/pliniancore/posterTDWG2013) - Florence <br/>
 > <b>Poster:</b> [posterTDWG2016] (http://www.gbif.es/pliniancore/PosterPlinianCore3-TDWGCostaRica16.pdf)  - Costa Rica

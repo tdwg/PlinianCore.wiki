@@ -1,13 +1,13 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 Management: actions aimed at conserving or recovering species / Conservation: undertaken interventions designed to preserve species.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p187.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p187.png)
 
 
 # Type #
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > Type of management.
 
@@ -20,7 +20,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > # Objectives #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > Specific purposes of the management actions. Each objective must be separated by ;
 
@@ -28,11 +28,11 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 >> # ManagementPlan #
 
->> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+>> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 >> A plan guiding the overall management project.
 
@@ -42,7 +42,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 >> # Actions #
 
->> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)
+>> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg)
 
 >> Individual tasks in which a management project can be atomized. Each action must be separated by ;
 
@@ -52,7 +52,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 >>> # ActionsTypeAttribute #
 
->>> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+>>> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 >>> A <b>controlled vocabulary</b> defining the Action types (Term Type). Each action must have one type. In the case that one action doesn't have type then put blank. e.g: IUCN Conservation Actions Classification Scheme. Each level must be separated by '-' and each type must be separated by ';'
 
@@ -62,7 +62,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > # HumanAndEnvironmentalrelevance #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > Impact or value an species has either on the environment or on humans, and that justify management measures.
 
@@ -71,7 +71,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > # AncillaryData #
 
-> ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Ancillary information for each ManagementAndConservationAtomized element.
 
@@ -83,10 +83,10 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 |Image|Description|
 |:----|:----------|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)|Complex Type|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)|Sequence structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/choice.jpg)|Choice structure|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg)|Obligatory element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/optional.jpg)|Optional element|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
-|![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|

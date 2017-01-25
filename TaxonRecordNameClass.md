@@ -1,12 +1,12 @@
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/sequence.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 Complete information about the name of the taxon.
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/doc/index_p245.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p245.png)
 
 <h2>ScientificName</h2>
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/element.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 <b>Quick Reference:</b> <a href='http://www.tdwg.org/schemas/tcs/1.01'>http://www.tdwg.org/schemas/tcs/1.01</a>
 
@@ -16,7 +16,7 @@ Canonical name enforcing strict inclusion of only nomenclatural information - <i
 
 <h2>AncillaryData</h2>
 
-![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/PlinianCore/Sources/master/images/Multiple.jpg)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 Additional information of scientific name.
 
