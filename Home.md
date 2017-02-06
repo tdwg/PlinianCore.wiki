@@ -3,7 +3,7 @@
 
 > [About Plinian Core] (https://github.com/tdwg/PlinianCore/wiki/About)
 
- <b>Abstract Model [Abstract Model v3.2.1 ] to be kept stable until Oct. 2016 </b>
+ <b>Abstract Model [Abstract Model v3.2.1 ] to be kept stable at least until Oct. 2016 </b>
 
 > (https://raw.githubusercontent.com/tdwg/PlinianCore/master/xsd/abstract%20models/stable%20version/PlinianCore_AbstractModel_v3.2.1.xsd)<BR />
 > In order to validate the Abstract Model schema, some additional schemas are needed. These are available at: [xsd abstract-model stable-version](https://github.com/tdwg/PlinianCore//tree/master/xsd/abstract%20models/stable%20version)
