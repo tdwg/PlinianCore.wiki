@@ -16,7 +16,7 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
-> # Patters #
+> # Patterns #
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
