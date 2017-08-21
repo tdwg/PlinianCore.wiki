@@ -31,7 +31,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > <b>e.g.</b>
 
-* InteractionSpeciesType:  "ecological role" . Others could be "food chain" and associate terms: feeds on, patasites, decomposes,…) 
+* InteractionSpeciesType:  "ecological role" . Others could be "food chain" and associate terms: feeds on, parasites, decomposes,…) 
 >
 
 > <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
