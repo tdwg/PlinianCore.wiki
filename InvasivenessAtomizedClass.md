@@ -9,7 +9,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > # GISIN terms #
 
-> <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Model_info.php?ModelID=1&WebSiteID=4
+> <b>Quick reference:</b> http://ibis-live1.nrel.colostate.edu/cwis438/websites/GISINDirectory/Tech/Model_info.php?ModelID=1&WebSiteID=4
 
 > <b>Class:</b> [ GISIN: SpeciesStatus](http://www.gisin.org/GISIN/SpeciesStatus_4_0_0.xsd)
 
@@ -46,7 +46,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > This is equivalent and probably replaceable by gisin:route
 
->  <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7
+>  <b>Quick reference:</b> http://ibis-live1.nrel.colostate.edu/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7
 
 > <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString) 
 
@@ -57,7 +57,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > This is equivalent and probably replaceable by gisin:target
 
-> <b>Quick reference:</b> http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5
+> <b>Quick reference:</b> http://ibis-live1.nrel.colostate.edu/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5
 
 > <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
