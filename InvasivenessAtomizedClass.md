@@ -44,7 +44,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
-> This is equivalent and probably replaceable by gisin:route
+> This is equivalent and probably replaceable by gisin:routewhen the GISIN [ImpactStatus](http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4) schema be implemented
 
 >  <b>Quick reference:</b> http://ibis-live1.nrel.colostate.edu/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7
 
@@ -55,7 +55,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
-> This is equivalent and probably replaceable by gisin:target
+> This is equivalent and replaceable by gisin:target when the GISIN [ImpactStatus](http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4) schema be implemented 
 
 > <b>Quick reference:</b> http://ibis-live1.nrel.colostate.edu/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5
 
@@ -66,7 +66,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
-> Mechanism of introduction or impact to a new location. This is equivalent and probably replaceable by gisin:impactMechanism.
+> Mechanism of introduction or impact to a new location. This is equivalent and replaceable by gisin:mechanism when the GISIN [ImpactStatus](http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4) schema be implemented
 
 > <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
