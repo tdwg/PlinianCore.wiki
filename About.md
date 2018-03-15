@@ -17,7 +17,24 @@ Plinian Core is currently used by the institutions mentioned above and the Chile
 
 <h1>History</h1>
 
-A previous version of Plinian Core, know as “Plinian Core Flat”, consisted  of a plain list of elements to represent the information associated to any given taxon. Limitations of this approach were evident and a new development was impulse to overcome them.
+Plinian Core started in 2004 as a dialog between Maria Mora (INBio, Costa Rica and Francisco Pando, GBIF-Spain) around the idea of developing a common system to gather, manage and publish "species-level information.  The basis and use cases for these ideas where the INBIO's "species pages" (UBIS) and the “CD-ROM of Flora Iberica". 
+ 
+More concrete ideas were developed during the GBIF-organized meeting " Building SpeciesBanks: How Shall We Shape the Future? (Amsterdam, 2005).
+ 
+In 2005-2006, an intense collaboration between INBio and GBIF.ES was maintained, from which the first version of the standard expressed as xsd is created, and receives its current name: Plinian Core.
+ 
+2007-2009
+University of Granada (Spain) andThe Humboldt Institute (Colombia) adheres to the initiative.
+ 
+INBio develops the first "implementable" version of the PliC: that is dubbed "Flat Plinian".
+ 
+A portal of "species and specimens" is developed on the architecture of the GBIF data portal (Tapir), by INBio, in the context of IABIN, and with the collaboration of GBIF.ES
+  
+2011
+Collaboration with Encyclopedia of Life started. Strategic decision to separate a conceptual model (later called "Abstract Model) from implementations adopted. CONABIO (Mexico) becomes an active partner in the development of PliC
+ 
+2012
+Plinian Core activities start aligning with TDWG and procedures; globalization of the developments.
 
 As a result of the process started in 2012, a new version, Plinian Core v3.1 was defined. This  provides more flexibility to fully represent the information of a species in a variety of scenarios. New elements to deal with aspects such as IPR, related resources, referenced, etc. were introduced, and elements already included were better-defined and documented.
 
