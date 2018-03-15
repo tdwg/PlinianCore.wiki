@@ -38,13 +38,13 @@ Plinian Core v3.1 incorporates a number of elements already defined within stand
 <tr><td>TCS</td><td>scientificName</td><td><a href='http://www.tdwg.org/schemas/tcs/1.01'>http://www.tdwg.org/schemas/tcs/1.01</a></td></tr>
 <tr><td>EOL</td><td>AncillaryData: DataObjectBase</td><td><a href='http://www.eol.org/transfer/content/0.3'>http://www.eol.org/transfer/content/0.3</a></td></tr></tbody></table>
 
-<h1>Application Profile</h1>
+<h1>Application Profiles</h1>
 
 As the Plinian Core Abstract Model would be impractical to implement, a generic application Profile –intended for production implementations, including GBIF’s IPT--  was developed. Besides, species information gathered under previous versions of Plinian Core can be easily imported into the new application profile.
 
 <img src='http://img600.imageshack.us/img600/6194/x9u4.jpg'>
 
-The use of controlled vocabularies is recommended in Plinian Core v3.1 for many elements. A controlled vocabulary will improve datasets interoperability and allow final users to search for detailed information from all structured fields.
+The use of controlled vocabularies is recommended in Plinian Core for many elements. Controlled vocabularies improve datasets interoperability and allow final users to search for detailed information from all structured fields.
 
 <h1>Data Flow</h1>
 
