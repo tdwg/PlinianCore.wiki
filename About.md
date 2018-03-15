@@ -1,6 +1,6 @@
 Based on the [poster presented at TDWG 2013](http://purl.org/pliniancore/posterTDWG2013), Firenze, Italy.
 
-# Abstract #
+# Presentation #
 
 Plinian Core aims to be a standard for sharing information mainly at the species level. It was conceived as a way to publish species information and to make it interoperable. By “species information” we refer to all kinds of properties and traits related to taxa (of any rank), including descriptions, nomenclature, conservation status, management, natural history, etc. Thus, Plinian Core coverage goes beyond taxonomic descriptions.
 
@@ -10,8 +10,7 @@ The development of Plinian Core has been lead by the National Institute of Biodi
 
 Plinian Core design requirements included to be easy to use, self-contained, able to support data integration from multiple databases, and ability to handle different levels of granularity. The current version of Plinian Core specifically supports species pages publication reasonably well, it is structured in 18 classes (i.e. complex elements) and it is well-documented:
 
-* Abstract Model: (<https://purl.org/pliniancore/am_v3.1>)
-* Application Profile (<https://purl.org/pliniancore/ap_v3.1>)
+* https://github.com/tdwg/PlinianCore/wiki
 
 Plinian Core is currently used by the institutions mentioned above and the Chilean Ministry of Environment. Now we aim to make Plinian Core a truly global standard by bringing together teams and institutions from all over the world under the umbrella of TDWG.
 
