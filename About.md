@@ -51,7 +51,7 @@ Plinian Core v3.1 incorporates a number of elements already defined within stand
 <tr><td>EML</td><td>associatedParty, keywordSet, coverage, dataset</td><td><a href='http://knb.ecoinformatics.org/software/eml/'>http://knb.ecoinformatics.org/software/eml/</a></td></tr>
 <tr><td>DWC</td><td>taxonConceptID, Hierarchy, MeasurementOrFact, ResourceRelationShip.</td><td><a href='http://rs.tdwg.org/dwc/terms/'>http://rs.tdwg.org/dwc/terms/</a></td></tr>
 <tr><td>GISIN</td><td>origin, presence, persistence, distribution, harmful, modified, startValidDate, endValidDate, countryCode, stateProvince, county, localityName, county, language, citation, abundance...</td><td><a href='http://www.gisin.org/GISIN/SpeciesStatus_4_0_0.xsd'>http://www.gisin.org/GISIN/SpeciesStatus_4_0_0.xsd</a></td></tr>
-<tr><td>TCS</td><td>scientificName</td><td><a href='http://www.tdwg.org/schemas/tcs/1.01'>http://www.tdwg.org/schemas/tcs/1.01</a></td></tr>
+<tr><td>TCS</td><td>scientificName</td><td><a href='https://www.tdwg.org/standards/tcs/'>https://www.tdwg.org/standards/tcs/</a></td></tr>
 <tr><td>EOL</td><td>AncillaryData: DataObjectBase</td><td><a href='http://www.eol.org/transfer/content/0.3'>http://www.eol.org/transfer/content/0.3</a></td></tr></tbody></table>
 
 <h1>Application Profiles</h1>
