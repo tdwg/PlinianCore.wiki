@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-Study of the variations in time and space, as well as in the size and density of populations, and the factors that cause such variations. 
+Population biology data in structured form﻿. 
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p214.png)
 
