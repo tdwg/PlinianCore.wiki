@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
-Most relevant description about the species: Life Form, Life Cycle, Reproduction, Annual Cycles, Feeding, Dispersal, Behavior, Interactions, Molecular Data, Migratory, Ecological Significance, Miscellaneous Details, Environmental Envelope and Ancillary Data.
+Most relevant descriptive information about the species: Life Form, Life Cycle, Reproduction, Annual Cycles, Feeding, Dispersal, Behavior, Interactions, Molecular Data, Migratory, Ecological Significance, Miscellaneous Details, Environmental Envelope and Ancillary Data.
 
 > **Class:** [NaturalHistoryClass] (https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass)
 
