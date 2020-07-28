@@ -10,6 +10,8 @@ The regular, usually seasonal, movement of all or part of an animal population t
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
+> Reasons for the species to move from one place to another in a specific lap.
+
 > A <b>controlled vocabulary</b> is recommended. 
 
 > <b>e.g.</b> Seasonal climatic variation, Resource availability and Reproduction
@@ -19,6 +21,8 @@ The regular, usually seasonal, movement of all or part of an animal population t
 > # Patterns #
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
+
+> Displacement of the species in space.
 
 > A <b>controlled vocabulary</b> is recommended. 
 
