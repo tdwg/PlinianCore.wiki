@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 
-Standard information for every known taxon: Taxon Record Name, Synomyms, Common Names, Hierarchy, Misc. Details and Ancillary Data.
+Information on the taxon's  name, synomyms, nomenclatural status, common names, and taxonomic hierarchy; plus  misc. details and ancillary data.
 
 > **Class:** [NomenclatureAndClassificationClass] (https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassificationClass)
 
