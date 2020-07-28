@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-Standard information for every known taxon.
+Information on the taxon's name, synomyms, nomenclatural status, common names, and taxonomic hierarchy; plus misc. details and ancillary data..
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p211.png)
 
