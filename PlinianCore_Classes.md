@@ -1,12 +1,12 @@
 To understand how the Plinian Core standard is built, we need to know how the elements of the standard are structured.
-
-Most of the time each element is defined as a complex type, in which case we talk about classes. These classes have two branches: the first branch is used to represent the information in the Atomized or Structured way and the second branch is used to represent the information in the Unstructured way. Let's see it with one example: e.g. in the [Distribution element] (DistributionClass) of Plinian Core we can find these two branches.
-
-We can fill the Ancillary information of these two branches: images, references, rights, ... Now we have to select which branch is the most suitable for our case, taking into account the information we have about the distribution of our species. If we have a text block that explains the distribution of our species, then we will use the unstructured branch, but if we have the distribution information in a structured way or we can build the information in this manner, (by using the Catalogue where the GeographicEntity element is documented) then we can use this branch.
-
-Plinian Core scheme allows us to use both branches. This feature is very important as it allows supporting the interoperability between the different applications profiles.
-
-List of the classes that make up the standard of Plinian Core:
+	
+Most elements are grouped in complex in complex terms, which are defined as "types". These types are called "classes" in some contexts.  For most of the content bearing terms, Plinian Core allows for containing information in two fashions: unstructured or structured. Thus, these types fork in two branches: one as a single element --in which content is contained as a text block (unstructured)-- and the other organizing the content in a series of elements, in an structured way, which is refereed in Plinian Core as "atomized". This arrangement allows for implementing Plinian Core with different levels of granularity depending of the specific project requirements while maintaining a a high degree of interoperability between projects.
+	
+Whether users choose to implement the unstructured or the atomized terms, they can add context to each content item  by using the the AncillaryData element, borrowed from the  Encyclopedia of Life Schema, where images, references, rights, etc. can be recorded.
+	
+Types in Plinian Core can be "Simple" --those containing only atomic terms, i.e., elements that do not contain other elements; or complex, types that contain elements containing other elements.
+	
+List of the types that make up the standard of Plinian Core:
 
 ##Complex classes:##
    - [AnnualCycles Class] (AnnualCyclesClass)
