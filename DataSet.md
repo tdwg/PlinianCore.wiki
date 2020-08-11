@@ -33,6 +33,7 @@ Root element from which all other elements will branch.
 
 
 <h3><b>Legend:</b></h3>
+
 |Image|Description|
 |:----|:----------|
 |![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
