@@ -31,10 +31,12 @@ List of the types that make up the standard of Plinian Core:
    - [Migratory Class] (MigratoryClass)
    - [MiscDetail Class] (MiscDetailClass)
    - [MolecularData Class] (MolecularDataClass)
+   - [NaturalHistory Type] (NaturalHistoryType)
    - [PopulationBiology Class] (PopulationBiologyClass)
    - [Reproduction Type] (ReproductionType)
    - [ResourceRelationship Class] (ResourceRelationshipClass)
    - [Synonyms Class] (SynonymsClass)
+   - [TaxonRecord Type] (TaxonRecordType)
    - [Territory Class] (TerritoryClass)
    - [Uses Class] (UsesClass)
 
