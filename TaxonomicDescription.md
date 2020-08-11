@@ -6,7 +6,8 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p98.png)
 
-<h3><b>Legend:</b></h3>
+<h3><b>Legend:</b></h3>  
+
 |Image|Description|
 |:----|:----------|
 |![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
