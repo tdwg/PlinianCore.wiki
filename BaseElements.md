@@ -2,7 +2,7 @@
 
 Basic information to identify the record.
 
-> <b>Class:</b> [BaseElementsClass] (https://github.com/tdwg/PlinianCore/wiki/BaseElementsClass)
+> <b>Type:</b> [BaseElementsType] (https://github.com/tdwg/PlinianCore/wiki/BaseElementsType)
 
 ![] (https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p8.png)
 
