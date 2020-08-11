@@ -1,7 +1,8 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-Information about the record.
+Container for all elements pertaining a certain view or instance of a taxon, for instance, Festuca glauca Vill. as in Flora iberica, or Panthera onca as in https://enciclovida.mx/especies/34460-panthera-onca
 
+ 
 ![] (https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p100.png)
 
 <h3><b>Legend:</b></h3>
