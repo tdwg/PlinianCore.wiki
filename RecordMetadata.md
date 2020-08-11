@@ -1,8 +1,8 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
-This element includes the information about the Version, Revision,the language and target audiences of the Taxon Record.
+This element includes the information about the Version, Revision, the language and target audiences of the Taxon Record.
 
-> <b>Class:</b> [RecordMetadataClass](https://github.com/tdwg/PlinianCore/wiki/RecordMetadataClass)
+> <b>Type:</b> [RecordMetadataType](https://github.com/tdwg/PlinianCore/wiki/RecordMetadataType)
 
 ![] (https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p88.png)
 
