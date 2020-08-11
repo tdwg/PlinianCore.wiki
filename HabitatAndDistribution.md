@@ -7,6 +7,7 @@ Habitat and Distribution of the species.
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p45.png)
 
 <h3><b>Legend:</b></h3>
+
 |Image|Description|
 |:----|:----------|
 |![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
