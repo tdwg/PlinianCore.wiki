@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-Set of changes or events that recurrently take place at the same time of year and are influenced by seasonal and interannual climate variations. For example: reproduction, flowering, fruiting, emergence of insects, etc. Also called phenology, mainly in plants. In the case of migration, it only makes reference to the timing; other data about this are gathered in MigratoryClass.
+Set of changes or events that recurrently take place at the same time of year and are influenced by seasonal and interannual climate variations. For example: reproduction, flowering, fruiting, emergence of insects, etc. Also called phenology, mainly in plants. In the case of migration, it only makes reference to the timing; other data about this are gathered in MigratoryType.
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p119.png)
 
@@ -17,7 +17,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > A<b> controlled vocabulary</b> is recommended
 
-> <b>Class:</b> [AnnualCyclesAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesAtomizedType)
+> <b>Type:</b> [AnnualCyclesAtomizedType] (https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesAtomizedType)
 
 > # AncillaryData #
 
@@ -25,7 +25,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > Ancillary information of the AnnualCylesAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
@@ -39,7 +39,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > AnnualCyles element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
