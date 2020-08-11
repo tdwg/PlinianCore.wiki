@@ -2,7 +2,7 @@
 
 Most relevant descriptive information about the species: Life Form, Life Cycle, Reproduction, Annual Cycles, Feeding, Dispersal, Behavior, Interactions, Molecular Data, Migratory, Ecological Significance, Miscellaneous Details, Environmental Envelope and Ancillary Data.
 
-> **Class:** [NaturalHistoryClass] (https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryClass)
+> **Type:** [NaturalHistoryType] (https://github.com/tdwg/PlinianCore/wiki/NaturalHistoryType)
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p82.png)
 
