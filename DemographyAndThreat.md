@@ -7,6 +7,7 @@ Information concerning the demographic aspects of the species: Territory, Popula
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p17.png)
 
 <h3><b>Legend:</b></h3>
+
 |Image|Description|
 |:----|:----------|
 |![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
