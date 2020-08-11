@@ -32,6 +32,7 @@ List of the types that make up the standard of Plinian Core:
    - [MiscDetail Class] (MiscDetailClass)
    - [MolecularData Class] (MolecularDataClass)
    - [PopulationBiology Class] (PopulationBiologyClass)
+   - [Reproduction Type] (ReproductionType)
    - [ResourceRelationship Class] (ResourceRelationshipClass)
    - [Synonyms Class] (SynonymsClass)
    - [Territory Class] (TerritoryClass)
