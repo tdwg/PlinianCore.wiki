@@ -4,7 +4,7 @@ A party associated with the resource. Parties have particular role. (EML-RESOURC
 
 > **Quick reference:** [agentWithRoleType] (https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-resource.html#associatedParty)
 
-> **Class:** [associatedPartyClass](https://github.com/tdwg/PlinianCore/wiki/associatedPartyClass)
+> **Type:** [associatedPartyType](https://github.com/tdwg/PlinianCore/wiki/associatedPartyType)
 
 <h3><b>Legend:</b></h3>
 
