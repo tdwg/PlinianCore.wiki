@@ -2,7 +2,7 @@
 
 Habitat and Distribution of the species.
 
-> **Class:** [HabitatAndDistributionClass] (https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistributionClass)
+> **Class:** [HabitatAndDistributionClass](https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistributionClass)
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p45.png)
 
