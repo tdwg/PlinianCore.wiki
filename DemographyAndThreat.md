@@ -2,7 +2,7 @@
 
 Information concerning the demographic aspects of the species: Territory, Population Biology, Threat Status, Direct Threats, Legislation and Ancillary Data.
 
-> **Class:** [DemographyAndThreatClass] (https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreatClass)
+> **Class:** [DemographyAndThreatClass](https://github.com/tdwg/PlinianCore/wiki/DemographyAndThreatClass)
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p17.png)
 
