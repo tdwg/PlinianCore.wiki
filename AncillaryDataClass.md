@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-The AncillaryData element contains information that could be an image, an audio, a list of references, a list of agents, rights, licenses...related with the element that belongs. It`s a redefinition of DataObject element from EOL scheme.
-
+The AncillaryData element contains information that could be an image, an audio, a list of references, a list of agents, rights, licenses...
+related with the element it belongs. Its definition is borrowed from the dataObjectBaseType element of the EOL scheme.
 **Quick reference:** [eol:dataObjectbaseType](http://eol.org/info/148)
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p2.png)
