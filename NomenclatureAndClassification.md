@@ -3,7 +3,7 @@
 
 Information on the taxon's  name, synomyms, nomenclatural status, common names, and taxonomic hierarchy; plus  misc. details and ancillary data.
 
-> **Class:** [NomenclatureAndClassificationClass] (https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassificationClass)
+> **Type:** [NomenclatureAndClassificationType] (https://github.com/tdwg/PlinianCore/wiki/NomenclatureAndClassificationType)
 
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p84.png)
