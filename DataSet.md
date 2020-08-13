@@ -12,7 +12,7 @@ Root element from which all other elements will branch.
 
 > Information about the collections of records.
 
-> <b>Class:</b>  [MetadataClass](https://github.com/tdwg/PlinianCore/wiki/MetadataClass)
+> <b>Type:</b>  [MetadataType](https://github.com/tdwg/PlinianCore/wiki/MetadataType)
 
 > # Taxon Record #
 
@@ -20,7 +20,7 @@ Root element from which all other elements will branch.
 
 > Information about the record.
 
-> <b>Class:</b>  [TaxonRecordClass](https://github.com/tdwg/PlinianCore/wiki/TaxonRecordClass)
+> <b>Type:</b>  [TaxonRecordType](https://github.com/tdwg/PlinianCore/wiki/TaxonRecordType)
 
 
 > # Ancillary Data #
@@ -29,7 +29,7 @@ Root element from which all other elements will branch.
 
 > Ancillary information of the TaxonRecord element.
 
-> <b>Class:</b>  [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Type:</b>  [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 
 <h3><b>Legend:</b></h3>
