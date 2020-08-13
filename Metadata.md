@@ -2,7 +2,7 @@
 
 Information about the collections of records.
 
-> **Class:** [MetadataClass] (https://github.com/tdwg/PlinianCore/wiki/MetadataClass)
+> **Type:** [MetadataType] (https://github.com/tdwg/PlinianCore/wiki/MetadataType)
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p74.png)
 <h3><b>Legend:</b></h3>
