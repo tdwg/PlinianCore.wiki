@@ -6,7 +6,7 @@ Management: actions aimed at conserving or recovering species.
 
 Conservation status.
  
-> **Class:** [UsesManagementAndConservationClass](https://github.com/tdwg/PlinianCore/wiki/UsesManagementAndConservationClass)
+> **Type:** [UsesManagementAndConservationType](https://github.com/tdwg/PlinianCore/wiki/UsesManagementAndConservationType)
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p110.png)
 <h3><b>Legend:</b></h3>
