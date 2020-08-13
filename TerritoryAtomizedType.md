@@ -1,0 +1,48 @@
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
+
+Information, mostly associated to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.).
+
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p246.png)
+
+
+
+> # ExtentOfOccurrence #
+
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
+
+> Area contained within the shortest continuous imaginary boundary which can be drawn to encompass all the known, inferred or projected sites of present occurrence of a taxon, excluding cases of  vagrancy.
+
+> <b> Type:</b> [DetailType](https://github.com/tdwg/PlinianCore/wiki/DetailType)
+
+
+> # AreaOfOccupancy #
+
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)  
+
+> Area within its 'extent of occurrence' (see EOO) which is occupied by a taxon, excluding cases of vagrancy. The measure reflects the fact that a taxon will not usually occur throughout the area of its extent of occurrence, which may contain unsuitable or unoccupied habitats. 
+
+> <b>Reference:</b> http://www.iucnredlist.org/technical-documents/categories-and-criteria/2001-categories-criteria#definitions
+
+> <b> Type:</b> [DetailType](https://github.com/tdwg/PlinianCore/wiki/DetailType)
+
+> # AncillaryData #
+
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
+
+> Ancillary information for each TerritoryAtomized element.
+
+> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+
+<BR />
+
+<h3><b>Legend:</b></h3>
+
+|Image|Description|
+|:----|:----------|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)|Complex Type|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)|Sequence structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/choice.jpg)|Choice structure|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)|Obligatory element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)|Optional element|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)|minOccurs=0 maxOccurs=unbounded|
+|![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg)|minOccurs=1 maxOccurs=unbounded|
