@@ -112,6 +112,8 @@ Population biology data in structured form﻿.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)  
 
+> Changes of a population over time and can include changes in  distribution, biogeography (e.g., size of population), life-history (e.g., birth and death rates), etc.
+
 > A <b>controlled vocabulary</b> is recommended. 
 
 > <b>e.g:</b> Stable, Increasing and Decreasing.
