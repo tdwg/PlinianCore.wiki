@@ -50,7 +50,7 @@ Population biology data in structured form﻿.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)  
 
-> Size estimation, usually expressed as a range, of the populations of a species. 
+> Number of individual organisms in a population. 
 
 > <b>e.g.</b> total population size is estimated between 200,000 to 400,000 ducks in its distribution area.
 
