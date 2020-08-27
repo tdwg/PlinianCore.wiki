@@ -125,7 +125,7 @@ Population biology data in structured form﻿.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)  
 
-> Proportion of plants or animals that reach a size or age when they become less vulnerable to a change in their environment. Stage in which plants or animals can be consumed and can survive, as well as reproduce.
+> Information on the process by which young individuals (e.g., seedlings, larvae, propagules) become part of the adult population. It can be rate, scale, a description, etc.
 
 > <b>Type:</b> [DetailType](https://github.com/tdwg/PlinianCore/wiki/DetailType)
 
