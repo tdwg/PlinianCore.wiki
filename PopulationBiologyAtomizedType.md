@@ -87,7 +87,7 @@ Population biology data in structured form﻿.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)  
 
-> Production of new individuals in a population.
+> Ratio of births to the total number of individuals in a population in a time period.
 
 > <b>Type:</b> [DetailType](https://github.com/tdwg/PlinianCore/wiki/DetailType)
 
