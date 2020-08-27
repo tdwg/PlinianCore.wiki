@@ -36,7 +36,7 @@ This element includes the information about the Version, Revision, the language 
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
->  Creators, revision status and dates of the entire data collection.
+>  Creators, revision status and dates of the record.
 
 
 > <b>Type:</b> [RevisionType](https://github.com/tdwg/PlinianCore/wiki/RevisionType)
