@@ -21,7 +21,7 @@ Population biology data in structured form﻿.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) 
 
-> Total number of individuals of a population.
+>  The relative representation of a species population in relation to other species or multiple species in a particular territory.
 
 > <b>Type:</b> [DetailType](https://github.com/tdwg/PlinianCore/wiki/DetailType) 
 
