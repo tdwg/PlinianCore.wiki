@@ -9,6 +9,8 @@ Population biology data in structured form﻿.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
+> A geographic area in which a population occurs.
+
 > A <b>controlled vocabulary</b> is recommended.
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
