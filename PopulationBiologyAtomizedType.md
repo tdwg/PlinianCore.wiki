@@ -38,7 +38,7 @@ Population biology data in structured form﻿.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) 
 
-> The spatial arrangement of the individuals of a population in the territory it occupies
+> The spatial arrangement of the individuals of a population in the territory it occupies.
 
 > A <b>controlled vocabulary</b> is recommended. 
 
