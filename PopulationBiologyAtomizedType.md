@@ -69,7 +69,7 @@ Population biology data in structured form﻿.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)  
 
-> Potential ability of an organism to produce eggs or young; rate of production of young by a female.
+> In the context of a population, is the combined maximum potential of its individuals to produce offspring.
 
 > <b>Type:</b> [DetailType](https://github.com/tdwg/PlinianCore/wiki/DetailType)
 
