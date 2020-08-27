@@ -134,7 +134,7 @@ Population biology data in structured form﻿.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)  ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)  
 
-> Rate that estimates the annual growth rate of a population based on the births, deaths, emigration and immigration.
+> Growth rate of a population in a given time period, based on births, deaths, emigration and immigration.
 
 > <b>Type:</b> [DetailType](https://github.com/tdwg/PlinianCore/wiki/DetailType)
 
