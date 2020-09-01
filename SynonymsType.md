@@ -1,6 +1,7 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-Different names for the taxon. 
+Different names for the taxon. A type of sequence of sequences of zero or more Atomized and Unstructured synonyms, each one with their optional ancillary data.
+
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p241.png)
 
 
