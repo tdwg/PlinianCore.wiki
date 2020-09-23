@@ -1,7 +1,7 @@
 <h1><b>Plinian Core 3</b></h1> Plinian Core is a standard oriented to share species level information. Its hierarchical schema allows --for instance-- to develop species pages or data sheets in websites.
 
 
-> [About Plinian Core] (https://github.com/tdwg/PlinianCore/wiki/About)
+> [About Plinian Core](https://github.com/tdwg/PlinianCore/wiki/About)
 
  <b>Abstract Model [Current v3.2.2 ] </b>
 
@@ -18,10 +18,10 @@
 
 > <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> [AP_CONABIO_v3.2.1](https://raw.githubusercontent.com/tdwg/PlinianCore/master/xsd/application%20profiles/stable%20version/PliC3.2.1_AP_CONABIO.xsd)
 
-> <b>Documentation AM v3.2.1: </b>[Flat format] (http://htmlpreview.github.io/?https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index.html) 
+> <b>Documentation AM v3.2.1: </b>[Flat format](http://htmlpreview.github.io/?https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index.html) 
 
-> <b>Poster:</b> [posterTDWG2013] (http://purl.org/pliniancore/posterTDWG2013) - Florence <br/>
-> <b>Poster:</b> [posterTDWG2016] (http://www.gbif.es/pliniancore/PosterPlinianCore3-TDWGCostaRica16.pdf)  - Costa Rica
+> <b>Poster:</b> [posterTDWG2013](http://purl.org/pliniancore/posterTDWG2013) - Florence <br/>
+> <b>Poster:</b> [posterTDWG2016](http://www.gbif.es/pliniancore/PosterPlinianCore3-TDWGCostaRica16.pdf)  - Costa Rica
 
 Below, you can see a structure that can be used to look at the elements that make up Plinian Core 3.
 Plinian core is made up for a group of elements that you can see below:
