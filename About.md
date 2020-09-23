@@ -37,11 +37,11 @@ Plinian Core activities start aligning with TDWG and procedures; globalization o
 
 As a result of the process started in 2012, a new version, Plinian Core v3.1 was defined. This  provides more flexibility to fully represent the information of a species in a variety of scenarios. New elements to deal with aspects such as IPR, related resources, referenced, etc. were introduced, and elements already included were better-defined and documented.
 
-<img src='http://img138.imageshack.us/img138/36/wpkg.jpg' />
+<!--- img src='http://img138.imageshack.us/img138/36/wpkg.jpg' / --->
 
 Other new features are the possibility to represent each element in unstructured or structured terms,  and attach provenance, references, or license information to them.
 
-<img src='http://img46.imageshack.us/img46/8936/no02.jpg' />
+<!--- img src='http://img46.imageshack.us/img46/8936/no02.jpg' / --->
 
 <h1>Other standards</h1>
 
@@ -58,13 +58,13 @@ Plinian Core v3.1 incorporates a number of elements already defined within stand
 
 As the Plinian Core Abstract Model would be impractical to implement, a generic application Profile –intended for production implementations, including GBIF’s IPT--  was developed. Besides, species information gathered under previous versions of Plinian Core can be easily imported into the new application profile.
 
-<img src='http://img600.imageshack.us/img600/6194/x9u4.jpg'>
+<!--- img src='http://img600.imageshack.us/img600/6194/x9u4.jpg' --->
 
 The use of controlled vocabularies is recommended in Plinian Core for many elements. Controlled vocabularies improve datasets interoperability and allow final users to search for detailed information from all structured fields.
 
 <h1>Data Flow</h1>
 
-<img src='http://img12.imageshack.us/img12/7862/zoxa.jpg' />
+<!--- img src='http://img12.imageshack.us/img12/7862/zoxa.jpg' / --->
 
 <h1>Future directions</h1>
 
