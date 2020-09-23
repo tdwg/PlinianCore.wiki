@@ -4,7 +4,7 @@ Based on the [poster presented at TDWG 2013](http://purl.org/pliniancore/posterT
 
 Plinian Core aims to be a standard for sharing information mainly at the species level. It was conceived as a way to publish species information and to make it interoperable. By “species information” we refer to all kinds of properties and traits related to taxa (of any rank), including descriptions, nomenclature, conservation status, management, natural history, etc. Thus, Plinian Core coverage goes beyond taxonomic descriptions.
 
-[http://img822.imageshack.us/img822/7586/h309.jpg](http://img822.imageshack.us/img822/7586/h309.jpg)
+<!--- [http://img822.imageshack.us/img822/7586/h309.jpg](http://img822.imageshack.us/img822/7586/h309.jpg) --->
 
 The development of Plinian Core has been lead by the National Institute of Biodiversity (INBio, Costa Rica), the Spanish Node of GBIF (GBIF Spain), the University of Granada (UG, Spain), the Alexander von Humboldt Institute (IAvH , Colombia), the National Commission for the Knowledge and Use of Biodiversity (Conabio, Mexico) and the University of Sao Paulo (USP, Brazil). This group reviewed the existing data standards to reuse as many elements as possible and avoid redundancy.
 
