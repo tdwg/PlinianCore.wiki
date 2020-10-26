@@ -20,7 +20,6 @@ Set of environmental conditions within which it is believed that the species can
 
 > A <b>controlled vocabulary</b> is recommended.
 
-> <b>e.g.</b> Environmental range in which the organism lives (e.g. annual precipitation/average/450/mm)
 
 > <b>Class:</b> [DetailClass] (https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
