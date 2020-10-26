@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-Organism that lives exclusively in a particular territory and can not be found anywhere else.
+The character of a species that lives exclusively in a particular territory and can not be found anywhere else.
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p150.png)
 
