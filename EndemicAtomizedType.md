@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-List of areas structured and categorized by territories in which the endemic species appears (EndemicIn) in relation to a wider area (EndemicTo) given as geographical context.
+List of areas structured and categorized by territories in which the endemic species appears (EndemicTo) in relation to a wider area (EndemicIn) given as geographical context.
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p147.png)
 
