@@ -35,7 +35,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Endemic element in text block format.
+> Information on the endemicity of a species as a text block.
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
