@@ -24,6 +24,8 @@ List of areas structured and categorized by territories in which the endemic spe
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
 > The area that works as a context for specifying endemic areas of a species.  A controlled vocabulary is recommended. The term may go from local to above-country levels. 
+>
+> If not specified, the Earth as a whole is assumed as the geographical context (EndemicIn). 
 
 > <b>e.g.</b>:
 
