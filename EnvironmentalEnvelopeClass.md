@@ -8,7 +8,7 @@ Set of environmental conditions within which it is believed that the species can
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p151.png)
 
 
-##Atomized branch##
+## Atomized branch ## 
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
