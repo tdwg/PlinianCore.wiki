@@ -1,17 +1,14 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-List of areas structured and categorized by the degree of safety.
+List of areas structured and categorized by territories in which the endemic species appears (EndemicIn) in relation to a wider area (EndemicTo) given as geographical context.
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p147.png)
-
-
-
 
 > # EndemicTo #
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
-> The concept is applied to one or several countries. 
+> A territory in which an endemic species appear. A controlled vocabulary is recommended. The term may go from local to above-country levels. 
 
 > <b>e.g.</b>
 
@@ -26,15 +23,19 @@ List of areas structured and categorized by the degree of safety.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
-> The concept is applied to an area either multinational or local. 
+> The area that works as a context for specifying endemic areas of a species.  A controlled vocabulary is recommended. The term may go from local to above-country levels. 
 
 > <b>e.g.</b>:
 
-> - Vicuña (Vicugna vicugna Molina, 1782) endemic to the Andean region.
+> - Vicuña (Vicugna vicugna Molina, 1782) endemic to the Andean region **in South America**.
 
-> - Manzanilla Real (Artemisia granatensis Boiss.) endemic to the peaks of Sierra Nevada (Spain).
+> - Manzanilla Real (Artemisia granatensis Boiss.) endemic in the peaks of Sierra Nevada (**Spain**).
 
 > <b>Type:</b> [NormalString](https://github.com/mcubillos/pliniancore/blob/wiki/NormalString)
+
+
+
+
 
 
 > # AncillaryData #
