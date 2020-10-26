@@ -16,7 +16,7 @@ Set of environmental conditions within which it is believed that the species can
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
-> Structured information category concerning measurements, facts, characteristics, or assertions about a resource (instances or records, such as Occurrence, Taxon, Location, Event).
+> Environmental envelope of a species expressed as an enumeration of measures and parameters.
 
 > A <b>controlled vocabulary</b> is recommended.
 
