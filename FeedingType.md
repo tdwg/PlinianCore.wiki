@@ -5,7 +5,7 @@ Information related to the food supply for the development and sustenance of the
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p156.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
