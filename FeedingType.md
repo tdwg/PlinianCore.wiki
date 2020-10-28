@@ -29,7 +29,7 @@ Information related to the food supply for the development and sustenance of the
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
