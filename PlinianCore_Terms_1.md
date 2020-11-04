@@ -1963,7 +1963,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 <TR>
     <TD>Definition:
 </TD>
-    <TD>Kingdom name./TD>
+    <TD>Kingdom name.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
