@@ -622,7 +622,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>An identifier for the set of data.</TD>
+    <TD>An identifier for the dataset.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
