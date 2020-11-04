@@ -11,7 +11,7 @@ Hierarchical categories. Modified from Plinean Core. Option: fill all or princip
 |classification|xs:string|(Ver)||
 |recommended|xs:integer|Flag used to know which of all classification is the recommended||
 |kingdom|xs:string|Kingdom name|http://rs.tdwg.org/dwc/2009-09-23/terms/index.htm#kingdom|
-|phylum|xs:string|superPhylum name|http://rs.tdwg.org/dwc/2009-09-23/terms/index.htm#phylum|
+|phylum|xs:string|Phylum name|http://rs.tdwg.org/dwc/2009-09-23/terms/index.htm#phylum|
 |class|xs:string|Class name|http://rs.tdwg.org/dwc/2009-09-23/terms/index.htm#class|
 |order|xs:string|Order name|http://rs.tdwg.org/dwc/2009-09-23/terms/index.htm#order|
 |family|xs:string|Family name|http://rs.tdwg.org/dwc/2009-09-23/terms/index.htm#family|
