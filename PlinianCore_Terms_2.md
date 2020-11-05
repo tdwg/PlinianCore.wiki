@@ -1726,7 +1726,7 @@ A controlled vocabulary is recommended.
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Organism that lives exclusively in a particular territory and can not be found anywhere else.</TD>
+    <TD>A marker that indicates that an organism lives exclusively in a particular territory and can not be found anywhere else.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
