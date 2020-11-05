@@ -698,11 +698,11 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A single citation for use when citing the dataset. e.g. http://www.researchgate.net/publication/28271701_Sobre_la_presencia_de_Callithamnion_sepositum_%28Ceramiales_Rhodophyta%29_en_las_costas_de_la_Pennsula_Ibrica</TD>
+    <TD>A single citation for use when citing the dataset. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g. http://www.researchgate.net/publication/28271701_Sobre_la_presencia_de_Callithamnion_sepositum_%28Ceramiales_Rhodophyta%29_en_las_costas_de_la_Pennsula_Ibrica</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -774,11 +774,11 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The URI of an icon/logo symbolizing the project. e.g. http://www.unex.es/theme/nuevo_tema/common/images/logo_60.png</TD>
+    <TD>The URI of an icon/logo symbolizing the project. 
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g. http://www.unex.es/theme/nuevo_tema/common/images/logo_60.png</TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
