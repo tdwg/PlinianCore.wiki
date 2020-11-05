@@ -1693,11 +1693,11 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A list of common names, in alphabetic order, optionally followed by language and region where it is used. If language or region is omitted, it is assumed to be unknown. e.g. name1 (language, region), name2 (language, region).</TD>
+    <TD>A list of common names, in alphabetic order, optionally followed by language and region where it is used. If language or region is omitted, it is assumed to be unknown. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g. name1 (language, region), name2 (language, region).</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -1732,11 +1732,11 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The name of the common name. e.g. Polar Bear</TD>
+    <TD>The name of the common name. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g. Polar Bear</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
