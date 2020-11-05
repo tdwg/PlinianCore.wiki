@@ -3523,11 +3523,11 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition: </TD>
-    <TD>A controlled vocabulary is recommended. e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals.</TD>
+    <TD>Mechanism or structure which seeds are dispersed. A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
