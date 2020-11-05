@@ -206,7 +206,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Study of the variations in time and space, as well as in the size and density of populations, and the factors that cause such variations.</TD>
+    <TD>Description of the variations in time and space, as well as in the size and density of populations, and the factors that cause such variations.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
