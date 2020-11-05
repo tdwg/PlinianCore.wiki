@@ -2424,11 +2424,11 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Miscellaneus: notes attached to the taxon information. e.g. Pronunciation, etymology, ...</TD>
+    <TD>Miscellaneus: notes attached to the taxon information. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g. Pronunciation, etymology, ...</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
