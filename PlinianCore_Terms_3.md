@@ -244,7 +244,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Total number of individuals of a population.</TD>
+    <TD>The relative representation of a species population in relation to other species or multiple species in a particular territory.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
