@@ -1455,11 +1455,11 @@ A controlled vocabulary is recommended.
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Name of the geographic entity.</TD>
+    <TD>Name of the geographic entity. A controlled vocabulary --as specified in the Catalogue element-- is recommended.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD></TD>
+    <TD>e.g. Spain; Aguascalientas; Alabama; Ambon</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
