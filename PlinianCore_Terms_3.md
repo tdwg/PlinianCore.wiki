@@ -320,11 +320,13 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A controlled vocabulary is recommended. e.g. Clumped, Uniform and Random.</TD>
+    <TD>The spatial arrangement of the individuals of a population in the territory it occupies.
+
+A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. Clumped, Uniform and Random.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
