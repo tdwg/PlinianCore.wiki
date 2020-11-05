@@ -4268,7 +4268,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD>Reference: Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.</TD>
+    <TD>Quick Reference: Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
