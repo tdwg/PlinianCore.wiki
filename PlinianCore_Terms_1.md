@@ -2424,7 +2424,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Miscellaneus: notes attached to the taxon information. </TD>
+    <TD>Miscellaneous: notes attached to the natural history information of the taxon.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
