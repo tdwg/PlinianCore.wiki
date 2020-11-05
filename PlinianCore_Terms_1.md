@@ -4111,7 +4111,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Season in which a species migrates.</TD>
+    <TD>Time of year in which a species migrates.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
