@@ -660,11 +660,11 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The date the metadata document was created or modified. e.g: 2002-10-10+13:00</TD>
+    <TD>The date the metadata document was created or modified. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g: 2002-10-10+13:00</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
