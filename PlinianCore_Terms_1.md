@@ -511,7 +511,7 @@
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD>Information category concerning measurements, facts, characteristics, or assertions about a resource. <a href="http://rs.tdwg.org/dwc/terms/MeasurementOrFact">dwc:MeasurementOrFactClass</a></TD>
+    <TD>Context is given by the included element "RelatedTo"</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
