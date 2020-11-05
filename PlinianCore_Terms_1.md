@@ -1081,7 +1081,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>List audience codes separated by means of comma or /.</TD>
+    <TD>Audience codes list separated by commas or /.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
