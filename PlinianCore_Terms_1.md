@@ -3761,7 +3761,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>e.g. * "Apis mellifera polinates Cistus ladanifer" * relationshipOfResource: polinator * resourceID: [the id of the taxon of the record] ("Apis mellifera") * relatedResourceID: [identifier for a related resource] ("Cistus ladanifer")</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
