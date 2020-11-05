@@ -8,7 +8,7 @@
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
-> A measurement of or fact about an rdfs:Resource (http://www.w3.org/2000/01/rdf-schema#Resource).
+> A measurements, fact, characteristic, or assertion about a resource.
 
 > <b>Type:</b> [MeassurementOrFactType](https://github.com/tdwg/PlinianCore/wiki/MeasurementOrFactType)
 
