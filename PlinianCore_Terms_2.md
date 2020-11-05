@@ -993,11 +993,11 @@ displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>By which means a species occupies a new territory. e.g. fishing boats; dirty boots, cars (Aedes albopictus)</TD>
+    <TD>By which means a species occupies a new territory. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g. fishing boats; dirty boots, cars (Aedes albopictus)</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
