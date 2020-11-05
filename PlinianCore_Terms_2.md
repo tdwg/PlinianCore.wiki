@@ -1257,7 +1257,7 @@ displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Information about the distribution of the species based on the studied specimens collection sites data.</TD>
+    <TD>Geographical distribution of the species.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
