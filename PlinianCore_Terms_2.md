@@ -20,12 +20,7 @@
   > (<a href="#Legislation">Legislation</a>) > <a href="#LegislationType">LegislationType</a> | <a href="#LegislationName">LegislationName</a> | <a href="#ProtectionLegalStatus">ProtectionLegalStatus</a> | <a href="#LegislationRead">LegislationRead</a> | <a href="#Status">Status</a> | <a href="#Legislation-Type">Type</a> | <a href="#Norm">Norm</a> | <a href="#Legislation-AppliesTo">AppliesTo</a> | <a href="#LegislationUnstructured">LegislationUnstructured</a><br />
   > <a href="#DemographyAndThreatUnstructured">DemographyAndThreatUnstructured</a></br>
 
- <h3><a href="#UsesManagementAndConservation">Uses, Management and Conservation</a></h3>
-  > (<a href="#Uses">Uses</a>) > <a href="#SourceOfInformation">SourceOfInformation</a> | <a href="#Use-Value">Use-Value</a> | <a href="#PartUsed">PartUsed</a> | <a href="#Users">Users</a> | <a href="#Organisms">Organisms</a> | <a href="#VernacularNameUseAnnotations">VernacularNameUseAnnotations</a> | <a href="#ProductionDetails">ProductionDetails</a> | <a href="#MeansOfApplication-Administration">MeansOfApplication-Administration</a> | <a href="#SeasonOfAvailability-Use">SeasonOfAvailability-Use</a> | <a href="#Conservation-ExplotationData">Conservation-ExplotationData</a> | <a href="#UseTypeAtomized">UseTypeAtomized</a> | <a href="#Economics">Economics</a> | <a href="#RatingPopularity">RatingPopularity</a> | <a href="#Properties">Properties</a> | <a href="#Potential">Potential</a> | <a href="#UseNotes">UseNotes</a> | <a href="#UsesUnstructured">UsesUnstructured</a><br>
-  > (<a href="#ManagementAndConservation">ManagementAndConservation</a>) > <a href="#ManagementAndConservationType">ManagementAndConservationType</a> | <a href="#Objetives">Objetives</a> | <a href="#ManagementPlan">ManagementPlan</a> | <a href="#Actions">Actions</a> | <a href="#ActionsType">ActionsType</a> | <a href="#HumanAndEnvironmentalrelevance">HumanAndEnvironmentalrelevance</a> | <a href="#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></br>
-  > <a href="#UsesManagementAndConservationUnstructured">UsesManagementAndConservationUnstructured</a></br>
-
-  <h3><a href="#associatedParty">associatedParty</a>, <a href="#MeasurementOrFact">MeasurementOrFact</a>, <a href="#References">References</a>, <a href="#AncillaryData">AncillaryData</a></h3></br>
+ 
 
 <BR />
 
