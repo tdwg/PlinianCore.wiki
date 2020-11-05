@@ -1572,11 +1572,11 @@ A controlled vocabulary is recommended.
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The full, unabbreviated name of the next smaller administrative region than stateProvince (county, shire, department, etc.) in which the Location occurs.</TD>
+    <TD>The name of the country or major administrative unit in which the Location occurs. It is recommended to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD><a href="http://rs.tdwg.org/dwc/terms/county">dwc:county</a></TD>
+    <TD>Quick Reference: http://rs.tdwg.org/dwc/terms/country</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
