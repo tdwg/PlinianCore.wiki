@@ -966,11 +966,11 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile, Reference Guide http://links.gbif.org/gbif_metadata_profile_guide_en_v1.e.g: spa, eng..</TD>
+    <TD>Language used to write the species information, [ISO 639-2] (https://www.loc.gov/standards/iso639-2/php/code_list.php) according to GBIF Metadata Profile, Reference Guide http://links.gbif.org/gbif_metadata_profile_guide_en_v1.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g: spa, eng.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
