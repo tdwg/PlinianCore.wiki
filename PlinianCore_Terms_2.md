@@ -1072,7 +1072,7 @@ displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD>Quick reference: http://ibis-live1.nrel.colostate.edu/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=87&CallingPage=Model_Info.php?ModelID=7</TD>
+    <TD>Quick reference: http://ibis-live1.nrel.colostate.edu/cwis438/websites/GISINDirectory/Tech/Concept_Info.php?ConceptID=80&CallingPage=Model_Info.php?ModelID=5</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
