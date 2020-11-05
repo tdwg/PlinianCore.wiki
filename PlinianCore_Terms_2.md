@@ -1851,7 +1851,7 @@ Manzanilla Real (Artemisia granatensis Boiss.) endemic in the peaks of Sierra Ne
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Endemic element in text block format.</TD>
+    <TD>Information on the endemicity of a species as a text block.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
