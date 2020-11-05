@@ -1924,7 +1924,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Hierarchical categories. Modified from Plinnean Core. Option: fill all or principal ranks and optionally provide keys.</TD>
+    <TD>Hierarchical categories. Modified from Linnean Core. Option: fill all or principal ranks and optionally provide keys..</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
