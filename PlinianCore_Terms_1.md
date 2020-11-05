@@ -2694,11 +2694,11 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>Dichotomic or multi-entrance keys. e.g. In plants: subspecies, varieties, forms</TD>
+    <TD>Dichotomic or multientrance keys. </TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>e.g. In plants: subspecies, varieties, forms</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
