@@ -546,7 +546,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>It represents the references that an element could have, in different formats.</TD>
+    <TD>This element is from the EOL standard.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
