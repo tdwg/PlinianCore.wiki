@@ -963,11 +963,15 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>An indication of the actual impact as a free text string. e.g. destroys riparian vegetation, destroys irrigation systems, displaces Arvicola sapidus</TD>
+    <TD>An indication of the actual impact as a free text string.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>e.g.
+
+destroys riparian vegetation
+destroys irrigation systems
+displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
