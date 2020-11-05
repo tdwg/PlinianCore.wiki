@@ -3485,11 +3485,11 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A controlled vocabulary is recommended. e.g. Zoochory, Anemochory, Hydrochory, Barochory, Autochory</TD>
+    <TD>Means or vector of dispersal.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>e.g. Zoochory, Anemochory, Hydrochory, Barochory, Autochory</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
