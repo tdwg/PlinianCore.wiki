@@ -3448,7 +3448,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Makes reference to any data being measured.</TD>
+    <TD>Context in which dispersed information is expressed: e.g. time or geographical scale.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
