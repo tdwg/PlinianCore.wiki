@@ -3795,11 +3795,13 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>String with the interaction type. A controlled vocabulary is recommended.</TD>
+    <TD>VC. String with the interaction type.
+
+A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>InteractionSpeciesType: "ecological role" . Others could be "food chain" and associate terms: feeds on, parasites, decomposes,…)</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
