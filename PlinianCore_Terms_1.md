@@ -931,7 +931,7 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g. A mottled bluish-grey rorqual which is the largest living animal and reaches lengths of up to 27 m [Balaenoptera musculus]</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
