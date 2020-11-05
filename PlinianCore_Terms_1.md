@@ -3716,12 +3716,12 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Mutual or reciprocal actions or influences. For example, predation, parasitism, mutualism, etc. Relations with products grown and stored by man (plagues) are also included.
+    <TD>Mutual or reciprocal actions or influences. 
 </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g. predation, parasitism, mutualism, etc. Relations with products grown and stored by man (plagues) are also included.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
