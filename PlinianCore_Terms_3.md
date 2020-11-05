@@ -438,7 +438,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Potential ability of an organism to produce eggs or young; rate of production of young by a female.</TD>
+    <TD>In the context of a population, is the combined maximum potential of its individuals to produce offspring.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
