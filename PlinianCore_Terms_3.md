@@ -1,40 +1,38 @@
+ <h3><a href="#DemographyAndThreat">Demography and Threat</a></h3>
+  > (<a href="#Territory">Territory</a>) > <a href="#ExtentOfOccurrence">ExtentOfOccurrence</a> | <a href="#AreaOfOccupancy">AreaOfOccupancy</a> | <a href="#TerritoryUnstructured">TerritoryUnstructured</a><br>
+  > (<a href="#PopulationBiology">PopulationBiology</a>) > <a href="#AbundanceData">AbundanceData</a> | <a href="#DensityData">DensityData</a> | <a href="#PatternDistribution">PatternDistribution</a> | <a href="#Size">Size</a> | <a href="#SexRatio">SexRatio</a> | <a href="#Fecundity">Fecundity</a> | <a href="#MortalityRate">MortalityRate</a> | <a href="#BirthRate">BirthRate</a> | <a href="#NumberIndividualsPerObservation">NumberIndividualsPerObservation</a> | <a href="#AverageDensity">AverageDensity</a> | <a href="#PopulationTrend">PopulationTrend</a> | <a href="#Recruitment">Recruitment</a> | <a href="#PopulationGrowthRate">PopulationGrowthRate</a> | <a href="#Emigration">Emigration</a> | <a href="#Immigration">Immigration</a> | <a href="#DescriptionLifeStages">DescriptionLifeStages</a> | <a href="#ProportionIndividualsPerStageLife">ProportionIndividualsPerStageLife</a> | <a href="#CarryingCapacity">CarryingCapacity</a> | <a href="#PopulationBiologyUnstructured">PopulationBiologyUnstructured</a><br>
+  > (<a href="#ThreatStatus">ThreatStatus</a>) > <a href="#ThreatCategory">ThreatCategory</a> | <a href="#Authority">Authority</a> | <a href="#ThreatStatus-AppliesTo">AppliesTo</a> | <a href="#ThreatStatusUnstructured">ThreatStatusUnstructured</a></br>
+  > (<a href="#DirectThreats">DirectThreats</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#DirectThreatUnstructured">DirectThreatUnstructured</a><br />
+  > (<a href="#Legislation">Legislation</a>) > <a href="#LegislationType">LegislationType</a> | <a href="#LegislationName">LegislationName</a> | <a href="#ProtectionLegalStatus">ProtectionLegalStatus</a> | <a href="#LegislationRead">LegislationRead</a> | <a href="#Status">Status</a> | <a href="#Legislation-Type">Type</a> | <a href="#Norm">Norm</a> | <a href="#Legislation-AppliesTo">AppliesTo</a> | <a href="#LegislationUnstructured">LegislationUnstructured</a><br />
+  > <a href="#DemographyAndThreatUnstructured">DemographyAndThreatUnstructured</a></br>
 
-<table cellspacing="0" class="border">
-<tbody>
-<TR><TH colspan="2"><A name="HabitatAndDistributionUnstructured">Term name: HabitatAndDistributionUnstructured</A></TH></TR>
-<TR><TD>Identifier:</TD>
-    <TD>purl.org/pliniancore/terms/HabitatAndDistributionUnstructured</TD>
-</TR>
-<TR><TD>Source:</TD>
-        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> HabitatAndDistributionUnstructured</TD>
-</TR>
-<TR><TD>MinOccurs:</TD>
-    <TD>1</TD>
-</TR>
-<TR><TD>MaxOccurs:</TD>
-    <TD>1</TD>
-</TR>
-<TR>
-    <TD>Class:</TD>
-    <TD>
-    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
-    </TD>
-</TR>
-<TR>
-    <TD>Definition: </TD>
-    <TD>HabitatAndDistribution element in text block format.</TD>
-</TR>
-<TR>
-    <TD>Comment: </TD>
-    <TD></TD>
-</TR>
-<TR>
-    <TD>Details:</TD>
-    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistributionClass#habitatanddistributionunstructured">HabitatAndDistributionUnstructured</a></TD>
-</TR>
-</tbody>
+ <h3><a href="#UsesManagementAndConservation">Uses, Management and Conservation</a></h3>
+  > (<a href="#Uses">Uses</a>) > <a href="#SourceOfInformation">SourceOfInformation</a> | <a href="#Use-Value">Use-Value</a> | <a href="#PartUsed">PartUsed</a> | <a href="#Users">Users</a> | <a href="#Organisms">Organisms</a> | <a href="#VernacularNameUseAnnotations">VernacularNameUseAnnotations</a> | <a href="#ProductionDetails">ProductionDetails</a> | <a href="#MeansOfApplication-Administration">MeansOfApplication-Administration</a> | <a href="#SeasonOfAvailability-Use">SeasonOfAvailability-Use</a> | <a href="#Conservation-ExplotationData">Conservation-ExplotationData</a> | <a href="#UseTypeAtomized">UseTypeAtomized</a> | <a href="#Economics">Economics</a> | <a href="#RatingPopularity">RatingPopularity</a> | <a href="#Properties">Properties</a> | <a href="#Potential">Potential</a> | <a href="#UseNotes">UseNotes</a> | <a href="#UsesUnstructured">UsesUnstructured</a><br>
+  > (<a href="#ManagementAndConservation">ManagementAndConservation</a>) > <a href="#ManagementAndConservationType">ManagementAndConservationType</a> | <a href="#Objetives">Objetives</a> | <a href="#ManagementPlan">ManagementPlan</a> | <a href="#Actions">Actions</a> | <a href="#ActionsType">ActionsType</a> | <a href="#HumanAndEnvironmentalrelevance">HumanAndEnvironmentalrelevance</a> | <a href="#ManagementAndConservationUnstructured">ManagementAndConservationUnstructured</a></br>
+  > <a href="#UsesManagementAndConservationUnstructured">UsesManagementAndConservationUnstructured</a></br>
+
+  <h3><a href="#associatedParty">associatedParty</a>, <a href="#MeasurementOrFact">MeasurementOrFact</a>, <a href="#References">References</a>, <a href="#AncillaryData">AncillaryData</a></h3></br>
+
+<BR />
+
+<BR />
+
+###  Term definitions:
+
+> The table below contains the essential terms information for most users. The complete documentation for each term can be found by following the link in the Details section of the description. The definitions for the fields describing each term are:
+  * Term Name: The name by which the latest version of the term is commonly known.
+  * Identifier: The unique identifier for the latest version of the term.
+  * Source: The site from which the element comes.
+  * MinOccurs: Minimum cardinality (minimum number of times the element can be used).
+  * MaxOccurs: Maximum cardinality (maximum number of times the element can be used).
+  * Class: The primary category of terms (Class) that this term describes.
+  * Definition: A description of the nature of the content of the term.
+  * Comment: Further commentary about the usage of the term, with examples and a reference to further information.
+  * Details: A link to the complete information about the term, including access to its history
 
 <BR>
+<BR>
+
 
 <table cellspacing="0" class="border">
 <tbody>
