@@ -34,7 +34,7 @@
   > (<a href="#LifeCycle">LifeCycle</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#LifeCycleUnstructured">LifeCycleUnstructured</a><br>
   > (<a href="#Reproduction">Reproduction</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#ReproductionUnstructured">ReproductionUnstructured</a><br>
   > (<a href="#AnnualCycles">AnnualCycles</a>) > <a href="#Event">Event</a> | <a href="#startTimeInterval">starTimeInterval</a> | <a href="#endTimeInterval">endTimeInterval</a> | <a href="#AnnualCyclesUnstructured">AnnualCyclesUnstructured</a> <br>
-  > (<a href="#Feeding">Feeding</a>) > <a href="#Type">Type</a> | <a href="#TrophicStrategy">TrophicStrategy</a> | <a href="#TrophicStrategyRemarks">TrophicStrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
+  > (<a href="#Feeding">Feeding</a>) > <a href="#FeedingType">FeedingType</a> | <a href="#TrophicStrategy">TrophicStrategy</a> | <a href="#TrophicStrategyRemarks">TrophicStrategyRemarks</a> | <a href="#FeedingUnstructured">FeedingUnstructured</a><br>
   > (<a href="#Dispersal">Dispersal</a>) > <a href="#Purpose">Purpose</a> | <a href="#Dispersal-Type">Type</a> | <a href="#StructureDispersed"> StructureDispersed </a> | <a href="#Distance">Distance</a> | <a href="#DispersalUnstructured">DispersalUnstructured</a><br>
   > (<a href="#Behavior">Behavior</a>) > <a href="#MeasurementOrFact">MeasurementOrFact </a> | <a href="#BehaviorUnstructured">BehaviorUnstructured</a> <br> 
   > (<a href="#Interactions">Interactions</a>) > <a href="#InteractionSpecies">InteractionSpecies</a> | <a href="#InteractionSpeciesType">InteractionSpeciesType</a> | <a href="#InteractionUnstructured">InteractionUnstructured</a><br>
