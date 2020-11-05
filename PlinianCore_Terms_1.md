@@ -280,7 +280,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Most relevant description about the species.</TD>
+    <TD>Most relevant descriptive information about the species: Life Form, Life Cycle, Reproduction, Annual Cycles, Feeding, Dispersal, Behavior, Interactions, Molecular Data, Migratory, Ecological Significance, Miscellaneous Details, Environmental Envelope and Ancillary Data.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
