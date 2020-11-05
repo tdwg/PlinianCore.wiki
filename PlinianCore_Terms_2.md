@@ -1416,11 +1416,11 @@ A controlled vocabulary is recommended.
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>This field specifies temporal coverage, and allows coverages to be a single point in time, multiple points in time, or a range of dates.
+    <TD>This field specifies temporal coverage, and allows coverages to be a single point in time, multiple points in time, or a range of dates. Dates can be expressed in terms of both calendar dates and geologic dating systems.
 </TD>
 </TR>
 <TR>
-    <TD>Comments:</TD>
+    <TD>Comments:</TD>Quick Reference: http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage
     <TD><a href="http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage">eml:temporalCoverage</a></TD>
 </TR>
 <TR>
