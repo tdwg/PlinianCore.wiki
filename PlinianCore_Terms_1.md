@@ -470,7 +470,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD> <TD>It provides the full name of other people, organizations, or positions who should be associated with the resource</TD>
-    <TD A party associated with the resource. Parties have particular role.</TD>
+    
 </TR>
 <TR>
     <TD>Comment:</TD>
