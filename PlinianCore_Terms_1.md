@@ -507,9 +507,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The MeasurementOrFactClass has been created to include the information to know with which element MeasurementOrFact is related ,thorugh the element called "relatedTo". The classes is used to defined in a conceptual way a ComplexType of the xsd file.
-
-Description of the morphology of the taxon (size, weight, perimeter, length, volume, life expectancy, etc.). Makes reference to any meristic data of the species (wing span/maximum/228.6/ cm).</TD>
+    <TD>A measurements, fact, characteristic, or assertion about a resource.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
