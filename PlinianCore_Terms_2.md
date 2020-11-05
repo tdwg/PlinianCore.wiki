@@ -1765,11 +1765,15 @@ A controlled vocabulary is recommended.
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The concept is applied to one or several countries. e.g. Giant panda (Ailuropoda melanoleuca (David, 1869) endemic to China. Quetzal Resplendent (Pharomachrus mocinno de la Llave, 1832) endemic to Mexico, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama.</TD>
+    <TD>A territory in which an endemic species appear. A controlled vocabulary is recommended. The term may go from local to above-country levels.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD></TD>
+    <TD>e.g.
+
+Giant panda (Ailuropoda melanoleuca (David, 1869) endemic to China.
+
+Quetzal Resplendent (Pharomachrus mocinno de la Llave, 1832) endemic to Mexico, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
