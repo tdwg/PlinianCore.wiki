@@ -1106,7 +1106,7 @@ displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Mechanism of introduction or impact to a new location.</TD>
+    <TD>Mechanism of introduction or impact to a new location. This is equivalent and replaceable by gisin:mechanism when the GISIN ImpactStatus schema be implemented</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
