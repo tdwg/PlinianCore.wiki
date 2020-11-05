@@ -1807,11 +1807,17 @@ Quetzal Resplendent (Pharomachrus mocinno de la Llave, 1832) endemic to Mexico, 
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The concept is applied to an area either multinational or local. e.g.: Vicuña (Vicugna vicugna Molina, 1782) endemic to the Andean region. Manzanilla Real (Artemisia granatensis Boiss.) endemic to the peaks of Sierra Nevada (Spain).</TD>
+    <TD>The area that works as a context for specifying endemic areas of a species. A controlled vocabulary is recommended. The term may go from local to above-country levels.
+
+If not specified, the Earth as a whole is assumed as the geographical context (EndemicIn).</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD></TD>
+    <TD>e.g.:
+
+Vicuña (Vicugna vicugna Molina, 1782) endemic to the Andean region in South America.
+
+Manzanilla Real (Artemisia granatensis Boiss.) endemic in the peaks of Sierra Nevada (Spain).</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
