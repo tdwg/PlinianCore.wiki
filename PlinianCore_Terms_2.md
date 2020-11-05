@@ -957,8 +957,8 @@
     <TD>Comment: </TD>
     <TD>e.g.
 
-destroys riparian vegetation
-destroys irrigation systems
+destroys riparian vegetation, 
+destroys irrigation systems, 
 displaces Arvicola sapidus</TD>
 </TR>
 <TR>
