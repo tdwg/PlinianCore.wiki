@@ -813,11 +813,11 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A unique identifier inside the database, for the species record. e.g: "8fa58e08-08de-4ac1-b69c-1235340b7001", "32567", "http://species.gbif.org/abies_alba_1753", "urn:lsid:gbif.org:usages:32567"</TD>
+    <TD>A unique identifier inside the database, for the species record. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g: "8fa58e08-08de-4ac1-b69c-1235340b7001", "32567", "http://species.gbif.org/abies_alba_1753", "urn:lsid:gbif.org:usages:32567"</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
