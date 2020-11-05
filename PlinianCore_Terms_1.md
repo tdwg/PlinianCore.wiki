@@ -3293,7 +3293,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD> <TD>e.g. Chemosynthetic organisms,Photosynthetic organisms,Parasites,Decomposers,Suspension feeders,Substrate feeders, Grazers,Fluid-feeders,Predators...</TD>
-    <TD>References:
+  References:
 Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA. 
 Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: http://dicciomed.eusal.es. Fecha de consulta 15/08/2012.
 Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.
