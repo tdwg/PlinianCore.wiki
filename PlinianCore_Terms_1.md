@@ -3561,11 +3561,11 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Dispersal distance. e.g. 450 m</TD>
+    <TD>Dispersal distance. </TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>e.g. 450 m</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
