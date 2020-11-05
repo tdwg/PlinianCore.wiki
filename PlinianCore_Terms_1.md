@@ -2770,11 +2770,13 @@ Description of the morphology of the taxon (size, weight, perimeter, length, vol
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>General appearance. Characteristic mode of growth or occurrence associated to the environment, particularly for plants. Comprising the size, shape, texture and orientation. A controlled vocabulary is recommended (https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form). e.g. tree, shrub, herb.</TD>
+    <TD>General appearance. Characteristic mode of growth or occurrence associated to the environment, particularly for plants. Comprising the size, shape, texture and orientation.
+A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g.
+Raunkiær system for categorizing plants life-form (https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form) tree, shrub, herb.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
