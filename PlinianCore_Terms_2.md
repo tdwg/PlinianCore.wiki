@@ -1691,7 +1691,7 @@ A controlled vocabulary is recommended.
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD></TD>
+    <TD>(https://github.com/tdwg/PlinianCore/wiki/NormalString)</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
