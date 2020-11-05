@@ -1864,5 +1864,42 @@ displaces Arvicola sapidus</TD>
 </tbody>
 </table>
 
+<table cellspacing="0" class="border">
+<tbody>
+<TR><TH colspan="2"><A name="HabitatAndDistributionUnstructured">Term name: HabitatAndDistributionUnstructured</A></TH></TR>
+<TR><TD>Identifier:</TD>
+    <TD>purl.org/pliniancore/terms/HabitatAndDistributionUnstructured</TD>
+</TR>
+<TR><TD>Source:</TD>
+        <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[HabitatAndDistribution|HabitatAndDistribution]] <B>></B> HabitatAndDistributionUnstructured</TD>
+</TR>
+<TR><TD>MinOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR><TD>MaxOccurs:</TD>
+    <TD>1</TD>
+</TR>
+<TR>
+    <TD>Class:</TD>
+    <TD>
+    	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
+    </TD>
+</TR>
+<TR>
+    <TD>Definition: </TD>
+    <TD>HabitatAndDistribution element in text block format.</TD>
+</TR>
+<TR>
+    <TD>Comment: </TD>
+    <TD></TD>
+</TR>
+<TR>
+    <TD>Details:</TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/HabitatAndDistributionClass#habitatanddistributionunstructured">HabitatAndDistributionUnstructured</a></TD>
+</TR>
+</tbody>
+
+<BR>
+
 <BR>
 
