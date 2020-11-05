@@ -1610,11 +1610,11 @@ A controlled vocabulary is recommended.
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The full, unabbreviated name of the next smaller administrative region than county (city, municipality, etc.) in which the Location occurs. Do not use this term for a nearby named place that does not contain the actual location.</TD>
+    <TD>The full, unabbreviated name of the next smaller administrative region than stateProvince (county, shire, department, etc.) in which the Location occurs.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD><a href="http://rs.tdwg.org/dwc/terms/municipality">dwc:municipality</a></TD>
+    <TD>Quick Reference: http://rs.tdwg.org/dwc/terms/county</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
