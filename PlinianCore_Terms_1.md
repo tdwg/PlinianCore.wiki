@@ -582,11 +582,12 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TDIt contains information that could be an image, an audio, a list of references, a list of agents, rights, licenses...related with the element that belongs. It`s a redefinition of DataObject element from EOL scheme.</TD>
+    <TD> This elements is a redefinition of the DataObject element that belongs to EOL.
+It contains information that could be an image, an audio, a list of references, a list of agents, rights, licenses...related with the element that belongs. It`s a redefinition of DataObject element from EOL scheme.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD> This elements is a redefinition of the DataObject element that belongs to EOL. This element is used, in the context of Plinian core, to store the ancillary information of the TaxonRecord or any element that we can use to define. e.g: Habitats, Distributions, Reproductions, LifeForm,.. In this way, we can use this element to store the images of the Distribution, the references of the Habitats or the rights of LifeForm. <BR /> Also this element will be used to facilitate the transformation process between Plinian core and EOL schemes.</TD>
+    <TD>  This element is used, in the context of Plinian core, to store the ancillary information of the TaxonRecord or any element that we can use to define. e.g: Habitats, Distributions, Reproductions, LifeForm,.. In this way, we can use this element to store the images of the Distribution, the references of the Habitats or the rights of LifeForm. <BR /> Also this element will be used to facilitate the transformation process between Plinian core and EOL schemes.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
