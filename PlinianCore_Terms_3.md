@@ -866,7 +866,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Percentage of individuals that belong to each life stage.</TD>
+    <TD>Sex/age categories or life stages of a species; can be size in the case of plants.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
