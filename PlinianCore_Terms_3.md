@@ -1446,11 +1446,11 @@ A controlled vocabulary is recommended. e.g: IUCN Red List Categories.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A controlled vocabulary is recommended. e.g. Consolidated, Repealed.</TD>
+    <TD>A controlled vocabulary is recommended. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. Consolidated, Repealed.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
