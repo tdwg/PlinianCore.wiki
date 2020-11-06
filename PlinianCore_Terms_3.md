@@ -632,11 +632,15 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A controlled vocabulary is recommended. e.g: Stable, Increasing and Decreasing.</TD>
+    <TD>Changes of a population over time and can include changes in distribution, biogeography.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD> (e.g., size of population), life-history (e.g., birth and death rates), etc.
+
+A controlled vocabulary is recommended.
+
+e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
