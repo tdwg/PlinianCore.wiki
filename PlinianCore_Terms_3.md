@@ -1290,11 +1290,11 @@ A controlled vocabulary is recommended. e.g: IUCN Red List Categories.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A controlled vocabulary is recommended. e.g. Included, not included.</TD>
+    <TD>A controlled vocabulary is recommended. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. Included, not included.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
