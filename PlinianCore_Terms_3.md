@@ -789,7 +789,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Individuals entering a population.</TD>
+    <TD>Information on individuals entering a population.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
