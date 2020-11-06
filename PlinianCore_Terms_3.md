@@ -1020,11 +1020,13 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Description of the conservation status. A controlled vocabulary is recommended. e.g. IUCN Red List Categories.</TD>
+    <TD>Description of the conservation status.
+
+A controlled vocabulary is recommended. e.g: IUCN Red List Categories.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>e.g. "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
