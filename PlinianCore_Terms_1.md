@@ -624,7 +624,7 @@
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g. 1, 8fa58e08-08de-4ac1-b69c-1235340b7001</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
