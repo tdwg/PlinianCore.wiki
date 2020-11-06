@@ -1769,11 +1769,12 @@ It contains information that could be an image, an audio, a list of references, 
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile. e.g. spa, eng,...</TD>
+    <TD>Language used to write the species information, ISO 639-2 according to GBIF Metadata Profile. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD>Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v1">http://links.gbif.org/gbif_metadata_profile_guide_en_v1</a></TD>
+    <TD>e.g. spa, eng,...
+Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v1">http://links.gbif.org/gbif_metadata_profile_guide_en_v1</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
