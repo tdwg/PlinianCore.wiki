@@ -1993,11 +1993,11 @@ e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Acc. TDWG Economic Botany. This is particulary relevant for medicines, poisons (e.g. insecticides), social drugs and some environmental purposes (e.g. fertilisers).</TD>
+    <TD>Acc. TDWG Economic Botany. This is specific relevant for medicines, poisons .</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>(e.g. insecticides), social drugs and some environmental purposes (e.g. fertilisers).</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
