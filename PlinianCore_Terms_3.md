@@ -1524,11 +1524,13 @@ A controlled vocabulary is recommended. e.g: IUCN Red List Categories.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A controlled vocabulary is recommended.</TD>
+    <TD>Norms are general legal principles that are widely accepted. This acceptance is evidenced in a number of ways, such as international agreements, national legislation, domestic and international judicial decisions, and scholarly writings.
+
+A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. Law 243 of 1995, International Convention for the Protection of Plants Varieties.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
