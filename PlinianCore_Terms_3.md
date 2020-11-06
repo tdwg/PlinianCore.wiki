@@ -555,7 +555,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>In case of having census data.</TD>
+    <TD>Mean number of individuals per observation event or unit.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
