@@ -888,11 +888,11 @@ It contains information that could be an image, an audio, a list of references, 
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>According to Darwin Core: An Uniform Resource Name (URN) used as an unique identifier of the taxon record. e.g: urn:lsid:ubio.org:namebank:11815</TD>
+    <TD>According to Darwin Core: An Uniform Resource Name (URN) used as an unique identifier of the taxon record. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g: urn:lsid:ubio.org:namebank:11815</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
