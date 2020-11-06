@@ -1175,11 +1175,11 @@ A controlled vocabulary is recommended. e.g: IUCN Red List Categories.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Direct threats are immediate human activities or processes that have caused, are causing, or may cause the destruction, degradation, and/or decline of biodiversity targets (e.g., unsustainable fishing or logging). Direct threats stand for stress sources and proximate pressures. Threats can be past (historical), ongoing, and/or likely to occur in the future.A controlled vocabulary is recommended.</TD>
+    <TD>Direct threats are immediate human activities or processes that have caused, are causing, or may cause the destruction, degradation, and/or decline of biodiversity targets. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>(e.g., unsustainable fishing or logging). Direct threats stand for stress sources and proximate pressures. Threats can be past (historical), ongoing, and/or likely to occur in the future.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
