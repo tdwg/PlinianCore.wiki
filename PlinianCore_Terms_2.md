@@ -60,11 +60,11 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Controlled vocabulary: Indigenous, Exotic, Unknown.</TD>
+    <TD></TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD>From GISIN: SpeciesStatus</TD>
+    <TD>Controlled vocabulary: Indigenous, Exotic, Unknown. From GISIN: SpeciesStatus</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
