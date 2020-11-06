@@ -1874,11 +1874,14 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Acc. TDWG Economic Botany. Organisms which use the plant/plant parts (e.g . for forage , medicines) or are affected by the plant (e.g. by poisons) e.g. Birds, mammals, bacteria,...</TD>
+    <TD>Acc. TDWG Economic Botany. Organisms which use the plant/plant parts.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>(e.g . for forage , medicines) or are affected by the plant 
+(e.g. by poisons)
+
+e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
