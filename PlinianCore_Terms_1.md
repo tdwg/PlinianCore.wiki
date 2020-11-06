@@ -3165,11 +3165,11 @@ x
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>AnnualCycles element in text block format.</TD>
+    <TD>Set of changes or events that recurrently take place at the same time of year and are influenced by seasonal and interannual climate variations. </TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>For example: reproduction, flowering, fruiting, emergence of insects, etc. Also called phenology, mainly in plants. In the case of migration, it only makes reference to the timing; other data about this are gathered in MigratoryData.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
