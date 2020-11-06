@@ -2223,11 +2223,11 @@ e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Acc. TDWG Economic Botany. Details of properties which influence its value for a specified purpose. e.g. Nutritional value for foods; occurrence of bioactive compounds for medicines / poisons; mechanical and physical properties of woods; nectar flow periods and flowering dates for honey plants; calorific values and burning qualities of fuels, etc.</TD>
+    <TD>Acc. TDWG Economic Botany. Details of properties which influence its value for a specified purpose.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. Nutritional value for foods; occurrence of bioactive compounds for medicines / poisons; mechanical and physical properties of woods; nectar flow periods and flowering dates for honey plants; calorific values and burning qualities of fuels, etc.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
