@@ -2645,7 +2645,7 @@ e.g. 5 Law and policy - 5.4 Compliance and enforcement - 5.4.2 National level; 4
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>ManagementAndConservation element in text block format.</TD>
+    <TD>ManagementAndConservation element in text block format. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
