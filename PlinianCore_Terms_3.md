@@ -1064,7 +1064,7 @@ A controlled vocabulary is recommended. e.g: IUCN Red List Categories.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>e.g. The International Union for Conservation of Nature (IUCN)</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
