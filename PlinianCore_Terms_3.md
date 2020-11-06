@@ -674,11 +674,11 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Rate that estimates the annual growth rate of a population based on the births, deaths, emigration and immigration.</TD>
+    <TD>Information on the process by which young individuals.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>(e.g., seedlings, larvae, propagules) become part of the adult population. It can be rate, scale, a description, etc.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
