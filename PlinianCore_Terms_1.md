@@ -582,7 +582,7 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD> This elements is a redefinition of the DataObject element that belongs to EOL.
+    <TD>
 It contains information that could be an image, an audio, a list of references, a list of agents, rights, licenses...related with the element that belongs. It`s a redefinition of DataObject element from EOL scheme.</TD>
 </TR>
 <TR>
