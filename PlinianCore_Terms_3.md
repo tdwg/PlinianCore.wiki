@@ -1760,8 +1760,9 @@ A controlled vocabulary is recommended.</TD>
     <TD>What is the plant used for, or what negative values does it have.</TD>
 </TR>
 <TR>
-    <TD>Comments:</TD>e.g. weeds affecting food production, poisons, environmental uses,...
-    <TD><a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
+    <TD>Comments:</TD>
+    <TD>e.g. weeds affecting food production, poisons, environmental uses,...
+<a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
