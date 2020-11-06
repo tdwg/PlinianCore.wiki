@@ -2456,11 +2456,11 @@ e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD></TD>
+    <TD>Specific purposes of the management actions. Each objective must be separated by ;</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. (a) Within the framework of the National Environmental Management Act, to provide for;(i) The management and conservation of biological diversity within the Republic and of the components of such biological diversity;(iA) the need to protect the ecosystem as a whole, including species which are not targeted for exploitation.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
