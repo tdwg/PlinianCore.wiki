@@ -516,7 +516,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Production of new individuals in a population.</TD>
+    <TD>Ratio of births to the total number of individuals in a population in a time period.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
