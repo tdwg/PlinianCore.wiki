@@ -2606,7 +2606,7 @@ e.g. 5 Law and policy - 5.4 Compliance and enforcement - 5.4.2 National level; 4
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD></TD>
+    <TD>Impact or value an species has either on the environment or on humans, and that justify management measures.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
