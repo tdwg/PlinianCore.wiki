@@ -2531,7 +2531,7 @@ e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD></TD>
+    <TD>Individual tasks in which a management project can be atomized. Each action must be separated by ;</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
