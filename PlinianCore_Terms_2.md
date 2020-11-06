@@ -7,7 +7,7 @@
  > <a href="#InvasivenessUnstructured">InvasivenessUnstructured</a><br>
 
   <h3><a href="#HabitatAndDistribution">Habitat and Distribution</a></h3>
-  > (<a href="#Habitats">Habitats</a>) > <a href="#MeasurementOrFact">MeasurementOrFact</a> | <a href="#HabitatUnstructured">HabitatUnstructured</a><br>
+  > (<a href="#Habitats">Habitats</a>) > <a href="https://github.com/tdwg/PlinianCore/wiki/PlinianCore_Terms_1#MeasurementOrFact">MeasurementOrFact</a> | <a href="#HabitatUnstructured">HabitatUnstructured</a><br>
   > (<a href="#Distribution">Distribution</a>) > <a href="#DistributionType">DistributionType</a> | <a href="#DistributionScope">DistributionScope</a> | <a href="#DistributionScopeType">DistributionScopeType</a> | <a href="#temporalCoverage">temporalCoverage</a> | <a href="#GeographicEntity">GeographicEntity</a> | <a href="#country">country</a> | <a href="#stateProvince">stateProvince</a> | <a href="#county">county</a> | <a href="#municipality">municipality</a> | <a href="#locality">locality</a> | <a href="#DistributionUnstructured">DistributionUnstructured</a><br>
   > (<a href="#Endemic">Endemic</a>) > <a href="#EndemicTo">EndemicTo</a> | <a href="#EndemicIn">EndemicIn</a> | <a href="#EndemicUnstructured">EndemicUnstructured</a></br>
   > <a href="#HabitatAndDistributionUnstructured">HabitatAndDistributionUnstructured</a></br>
