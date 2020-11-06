@@ -713,7 +713,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Rate that estimates the annual growth rate of a population based on the births, deaths, emigration and immigration.</TD>
+    <TD>Growth rate of a population in a given time period, based on births, deaths, emigration and immigration.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
