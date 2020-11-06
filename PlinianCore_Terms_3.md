@@ -2299,7 +2299,7 @@ e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD></TD>
+    <TD>Notes about how species are utilized by people.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
