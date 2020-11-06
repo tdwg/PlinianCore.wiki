@@ -1836,11 +1836,11 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Acc. TDWG Economic Botany. The one who recognizes the value and/or use of the plant. e.g. State ethnic group (tribe/caste /sect, etc.) with a language/dialect, in a locality/area.</TD>
+    <TD>Acc. TDWG Economic Botany. The one who recognizes the value and/or use of the plant. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. State ethnic group (tribe/caste /sect, etc.) with a language/dialect, in a locality/area.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
