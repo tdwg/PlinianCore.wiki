@@ -1385,11 +1385,11 @@ It contains information that could be an image, an audio, a list of references, 
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The date on which the resource was published. This type is the union of the built-in types for year and date. e.g:  1999, or 2001-03-15</TD>
+    <TD>The date on which the resource was published. This type is the union of the built-in types for year and date. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e.g:  1999, or 2001-03-15</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
