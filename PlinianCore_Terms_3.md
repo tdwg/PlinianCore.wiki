@@ -2494,11 +2494,11 @@ e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD></TD>
+    <TD>A plan guiding the overall management project.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. Bioregional plan contains measures for the effective management of biodiversity and the components of biodiversity in the region...</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
