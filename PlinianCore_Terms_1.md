@@ -2927,12 +2927,12 @@ Raunkiær system for categorizing plants life-form (https://en.wikipedia.org/wik
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD> All data related to the generation of offspring. A controlled vocabulary is recommended.
+    <TD> All data related to the generation of offspring. 
 </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
