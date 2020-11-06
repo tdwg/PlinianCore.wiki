@@ -751,7 +751,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Movement of individuals outside a population, or from one area to another.</TD>
+    <TD>Information on individuals entering a population.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
