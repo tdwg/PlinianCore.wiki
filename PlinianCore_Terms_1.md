@@ -1232,11 +1232,11 @@ It contains information that could be an image, an audio, a list of references, 
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Unconstrained text specifying status + optional number. e. g: 'beta', 'alpha', 'rc/release candidate', 'internal'. If missing, release status is assumed.</TD>
+    <TD>Unconstrained text specifying status + optional number. </TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>e. g: 'beta', 'alpha', 'rc/release candidate', 'internal'. If missing, release status is assumed.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
