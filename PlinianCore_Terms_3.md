@@ -2417,11 +2417,11 @@ e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Type of management. A controlled vocabulary is recommended. e.g. Conservation, Management, Restoration, Eradication...</TD>
+    <TD>Type of management. A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. Conservation, Management, Restoration, Eradication...</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
