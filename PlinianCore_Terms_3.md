@@ -1797,11 +1797,12 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Specific plant parts used. e.g. Entire plant, galls, seeds, bark,...</TD>
+    <TD>Specific plant parts used. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD><a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
+    <TD>e.g. Entire plant, galls, seeds, bark,...
+<a href="http://www.kew.org/tdwguses/rptLevel1_2States.htm">Acc. TDWG Economic Botany</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
