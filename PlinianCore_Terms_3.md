@@ -2535,7 +2535,7 @@ e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>e.g. The Minister may determine a region as a bioregion and publish a bioregional plan for that region either.; The MEC for environmental affairs may determine a region as a bioregion and publish a bioregional plan for that region only with the concurrence of the Minister.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
