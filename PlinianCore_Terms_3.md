@@ -1568,7 +1568,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>Please see the individual sub fields in DistributionType for specific examples.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
