@@ -905,7 +905,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Maximum population density defined by resources in the absence of predators and parasites.</TD>
+    <TD>Maximum population density possible as limited by the resources available for the population in the absence of predators and parasites.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
