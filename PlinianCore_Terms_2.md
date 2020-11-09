@@ -1652,7 +1652,7 @@ Quick Reference: http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-covera
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The specific description of the place. Less specific geographic information can be provided in other geographic terms (higherGeography, continent, country, stateProvince, county, municipality, waterBody, island, islandGroup). This term may contain information modified from the original to correct perceived errors or standardize the description.</TD>
+    <TD>The specific description of the place. Less specific geographic information can be provided in other geographic terms (higherGeography, continent, country, stateProvince, county, municipality, waterBody, island, islandGroup).</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
