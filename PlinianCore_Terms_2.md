@@ -1420,7 +1420,8 @@ A controlled vocabulary is recommended.
 </TD>
 </TR>
 <TR>
-    <TD>Comments:</TD>Quick Reference: http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage
+    <TD>Comments:</TD>Dates can be expressed in terms of both calendar dates and geologic dating systems.
+Quick Reference: http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage
     <TD><a href="http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage">eml:temporalCoverage</a></TD>
 </TR>
 <TR>
