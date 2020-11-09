@@ -2191,11 +2191,12 @@ e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Acc. TDWG Economic Botany. Assessment of the plant for its use and possible preference to other species, pointing out, in this case, which species are they. It is useful to record the factors influencing any preference.</TD>
+    <TD>Acc. TDWG Economic Botany. Assessment of the plant for its use and possible preference to other species, pointing out, in this case, which species are they. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>e.g. rarity, inaccessibility, low quality or depleted source, ineffectiveness or difficult harvesting or processing requirements.</TD>
+    <TD>It is useful to record the factors influencing any preference.
+e.g. rarity, inaccessibility, low quality or depleted source, ineffectiveness or difficult harvesting or processing requirements.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
