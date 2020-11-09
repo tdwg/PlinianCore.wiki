@@ -1530,11 +1530,12 @@ e.g. "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"</TD>
     <TD>Definition:</TD>
     <TD>Norms are general legal principles that are widely accepted. This acceptance is evidenced in a number of ways, such as international agreements, national legislation, domestic and international judicial decisions, and scholarly writings.
 
-A controlled vocabulary is recommended.</TD>
+</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>e.g. Law 243 of 1995, International Convention for the Protection of Plants Varieties.</TD>
+    <TD>e.g. Law 243 of 1995, International Convention for the Protection of Plants Varieties.
+A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
