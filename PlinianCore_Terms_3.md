@@ -327,6 +327,7 @@
 <TR>
     <TD>Comments:</TD>
     <TD>e.g. Clumped, Uniform and Random.
+
 A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
