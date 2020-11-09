@@ -1372,11 +1372,11 @@ e.g. "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Description of the legal status. A controlled vocabulary is recommended.</TD>
+    <TD>Description of the legal status. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
