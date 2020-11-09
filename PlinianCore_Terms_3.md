@@ -1727,8 +1727,8 @@ A controlled vocabulary is recommended.</TD>
     <TD>Where does the observation come from? Reference citations should be given. Where appropriate, voucher specimen details should be provided (collector, number, date, herbarium) as well as details of the recorded informant (name, gender, approximate age, occupation, ethnic identity, locality and spoken language).</TD>
 </TR>
 <TR>
-    <TD>Comments:<a href="http://www.kew.org/tdwguses/">Acc. TDWG Economic Botany</a></TD>
-    <TD></TD>
+    <TD>Comments:</TD>
+    <TD><a href="http://www.kew.org/tdwguses/">Acc. TDWG Economic Botany</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
