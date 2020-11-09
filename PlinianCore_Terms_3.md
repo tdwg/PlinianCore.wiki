@@ -2423,11 +2423,13 @@ e.g. rarity, inaccessibility, low quality or depleted source, ineffectiveness or
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Type of management. A controlled vocabulary is recommended.</TD>
+    <TD>Type of management. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>e.g. Conservation, Management, Restoration, Eradication...</TD>
+    <TD>A controlled vocabulary is recommended.
+
+e.g. Conservation, Management, Restoration, Eradication...</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
