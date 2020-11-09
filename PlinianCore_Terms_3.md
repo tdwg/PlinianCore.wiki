@@ -367,8 +367,9 @@ A controlled vocabulary is recommended.</TD>
 </TD>
 </TR>
 <TR>
-    <TD>Comments:</TD>e.g. total population size is estimated between 200,000 to 400,000 ducks in its distribution area.
-    <TD>e.g. total population size is estimated between 200,000 to 400,000 ducks in its distribution area.</TD>
+    <TD>Comments:</TD>
+ <TD>e.g. total population size is estimated between 200,000 to 400,000 ducks in its distribution area.
+   </TD>
 </TR>
 <TR>
     <TD>Details:</TD>
