@@ -1656,7 +1656,8 @@ Quick Reference: http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-covera
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD><a href="http://rs.tdwg.org/dwc/terms/locality">dwc:locality</a></TD>
+    <TD>This term may contain information modified from the original to correct perceived errors or standardize the description.
+<a href="http://rs.tdwg.org/dwc/terms/locality">dwc:locality</a></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
