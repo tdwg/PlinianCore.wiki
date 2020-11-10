@@ -11,6 +11,7 @@ National and/or regional law or group of laws.
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
 > Word or phrase to designate the law or group of laws.
+Environment Protection and Biodiversity Conservation Act 1999 (EPBC Act)' required='true-
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
