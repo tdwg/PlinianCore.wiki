@@ -2621,7 +2621,7 @@ A controlled vocabulary defining the Action types (Term Type). </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>Zika virus vector.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
