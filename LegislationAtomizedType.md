@@ -59,7 +59,8 @@ A <b>controlled vocabulary</b> is recommended.
 
 > A <b>controlled vocabulary</b> is recommended. 
 
-> <b>e.g.</b> Included, not included.
+> <b>controlled vocabulary</b> is recommended.
+e.g.</b> Included, not included.
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
