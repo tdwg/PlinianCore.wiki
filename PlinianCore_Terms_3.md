@@ -1376,7 +1376,7 @@ e.g. "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>A controlled vocabulary is recommended.</TD>
+    <TD>Endangered", "Sensitive to habitat alteration","Vulnerable" and "Of special interest A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
