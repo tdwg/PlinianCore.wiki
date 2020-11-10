@@ -24,7 +24,9 @@ Environment Protection and Biodiversity Conservation Act 1999 (EPBC Act)' requir
 > Endangered", "Sensitive to habitat alteration",     "Vulnerable" and "Of special interest.
 Description of the legal status. 
 
-> A <b>controlled vocabulary</b> is recommended
+> Whether a piece of legislation is in force, or superseded, etc. 
+
+A <b>controlled vocabulary</b> is recommended
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
