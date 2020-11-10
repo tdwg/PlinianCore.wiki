@@ -57,6 +57,8 @@ A <b>controlled vocabulary</b> is recommended.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 Category of the piece of legislation.
+
+
 > A <b>controlled vocabulary</b> is recommended. 
 
 > International treaty"; "EU Directive"; "National Law";  "By-law
