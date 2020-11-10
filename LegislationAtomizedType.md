@@ -56,10 +56,10 @@ A <b>controlled vocabulary</b> is recommended.
 > # Type #
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
-
+Category of the piece of legislation.
 > A <b>controlled vocabulary</b> is recommended. 
 
-> <b>controlled vocabulary</b> is recommended.
+> International treaty"; "EU Directive"; "National Law";  "By-law
 e.g.</b> Included, not included.
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
