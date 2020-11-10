@@ -2586,7 +2586,7 @@ e.g. Conservation, Management, Restoration, Eradication...</TD>
 <TR>
     <TD>Comments:</TD>
     <TD>e.g: IUCN Conservation Actions Classification Scheme. Each level must be separated by '-' and each type must be separated by ';'. 
-e.g. 5 Law and policy - 5.4 Compliance and enforcement - 5.4.2 National level; 4 Education and awareness-4.1 Formal education
+> 5 Law and policy - 5.4 Compliance and enforcement - 5.4.2 National level; 4 Education and awareness-4.1 Formal education
 
 A controlled vocabulary defining the Action types (Term Type). </TD>
 </TR>
