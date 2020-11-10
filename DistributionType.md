@@ -16,7 +16,7 @@ A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: Thr
 
 >> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
->> List of regions structured and categorized.
+>> Categorization of scope. A controled vocabulary is recommended.
 
 >> A <b>controlled vocabulary</b> is recommended.
 
