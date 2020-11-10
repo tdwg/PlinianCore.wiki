@@ -18,7 +18,8 @@ National and/or regional law or group of laws.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
-> Description of the legal status. 
+> Endangered", "Sensitive to habitat alteration",     "Vulnerable" and "Of special interest.
+Description of the legal status. 
 
 > A <b>controlled vocabulary</b> is recommended
 
