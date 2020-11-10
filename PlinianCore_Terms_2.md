@@ -1377,12 +1377,14 @@ A controlled vocabulary is recommended.
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A controlled vocabulary is recommended. 
+    <TD> 
 </TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD>e.g. Historical, Current, Restricted and Wide.</TD>
+    <TD>A controlled vocabulary is recommended.
+
+e.g. Historical, Current, Restricted and Wide.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
