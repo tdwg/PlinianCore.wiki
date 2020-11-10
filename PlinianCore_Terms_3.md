@@ -1451,11 +1451,13 @@ e.g. "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A controlled vocabulary is recommended. </TD>
+    <TD> Whether a piece of legislation is in force, or superseded, etc.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>e.g. Consolidated, Repealed.</TD>
+    <TD>A controlled vocabulary is recommended.
+
+e.g. Consolidated, Repealed.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
