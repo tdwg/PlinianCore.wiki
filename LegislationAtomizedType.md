@@ -45,7 +45,9 @@ https://www.legislation.gov.au/Details/C2016C00777
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
-> A <b>controlled vocabulary</b> is recommended. 
+> Whether a piece of legislation is in force, or superseded, etc.
+
+A <b>controlled vocabulary</b> is recommended. 
 
 > <b>e.g.</b> Consolidated, Repealed.
 
