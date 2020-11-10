@@ -1461,11 +1461,13 @@ Quick Reference: http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-covera
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Name of the geographic entity. A controlled vocabulary --as specified in the Catalogue element-- is recommended.</TD>
+    <TD>Name of the geographic entity. </TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD>e.g. Spain; Aguascalientas; Alabama; Ambon</TD>
+    <TD>A controlled vocabulary --as specified in the Catalogue element-- is recommended.
+
+e.g. Spain; Aguascalientas; Alabama; Ambon</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
