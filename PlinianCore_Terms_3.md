@@ -1337,7 +1337,8 @@ e.g. "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>Environment Protection and Biodiversity Conservation Act 1999 (EPBC Act)'
+                required='true</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
