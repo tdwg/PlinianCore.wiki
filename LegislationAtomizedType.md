@@ -35,7 +35,7 @@ Description of the legal status.
 
 > The official document in which the user can read the legislation.
 
-The official document in which the user can read the legislation.
+https://www.legislation.gov.au/Details/C2016C00777
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
