@@ -1377,7 +1377,7 @@ A controlled vocabulary is recommended.
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD> 
+    <TD> Categorization of scope. A controled vocabulary is recommended.
 </TD>
 </TR>
 <TR>
