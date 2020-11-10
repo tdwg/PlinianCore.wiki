@@ -1029,8 +1029,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD>A controlled vocabulary is recommended. e.g: IUCN Red List Categories.
-e.g. "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"</TD>
+    <TD>A controlled vocabulary is recommended. e.g: IUCN Red List Categories. > "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
