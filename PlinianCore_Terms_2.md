@@ -1298,12 +1298,13 @@ displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>With this term we can identify.
+    <TD>The kind of distribution it is presented.
 </TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD>e.g: in the IPT, if the Distribution is related with Species Distribution, ThreatStatus Distribution or Legislation Distribution. A controlled vocabulary is recommended: SD, THD, LED.</TD>
+    <TD>A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: ThreatStatus Distribution, LED: Legislation Distribution."
+                examples='"SD", "THD", "LED"'
 </TR>
 <TR>
     <TD>Details:</TD>
