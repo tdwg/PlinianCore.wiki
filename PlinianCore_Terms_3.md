@@ -1888,10 +1888,11 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>(e.g . for forage , medicines) or are affected by the plant 
-(e.g. by poisons)
+    <TD>e.g . for forage , medicines) or are affected by the plant 
 
-e.g. Birds, mammals, bacteria,...</TD>
+>e.g. by poisonS.
+
+>e.g. Birds, mammals, bacteria,...</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
