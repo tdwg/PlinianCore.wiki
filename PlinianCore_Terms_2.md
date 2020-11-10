@@ -1774,11 +1774,14 @@ e.g. Spain; Aguascalientas; Alabama; Ambon</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A territory in which an endemic species appear. A controlled vocabulary is recommended. The term may go from local to above-country levels.</TD>
+    <TD>A territory in which an endemic species appear.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD>e.g.
+    <TD>
+A controlled vocabulary is recommended. The term may go from local to above-country levels.
+
+e.g.
 
 Giant panda (Ailuropoda melanoleuca (David, 1869) endemic to China.
 
