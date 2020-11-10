@@ -1819,13 +1819,12 @@ Quetzal Resplendent (Pharomachrus mocinno de la Llave, 1832) endemic to Mexico, 
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>The area that works as a context for specifying endemic areas of a species. A controlled vocabulary is recommended. The term may go from local to above-country levels.
-
+    <TD>The area that works as a context for specifying endemic areas of a species. 
 If not specified, the Earth as a whole is assumed as the geographical context (EndemicIn).</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD>e.g.:
+    <TD>A controlled vocabulary is recommended. The term may go from local to above-country levels.e.g.:
 
 Vicuña (Vicugna vicugna Molina, 1782) endemic to the Andean region in South America.
 
