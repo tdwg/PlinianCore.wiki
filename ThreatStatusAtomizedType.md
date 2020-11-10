@@ -12,8 +12,7 @@
 > Description of the conservation status. 
 
 > A <b>controlled vocabulary</b> is recommended. e.g: IUCN Red List Categories.
-
->/b> "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"
+> "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
