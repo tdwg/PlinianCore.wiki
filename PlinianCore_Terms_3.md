@@ -1294,11 +1294,13 @@ e.g. "EX", "EW", "CR", "EN", "VU", "NT", "LC", "DD, "NE"</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A controlled vocabulary is recommended. </TD>
+    <TD>Category of the piece of legislation. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>e.g. Included, not included.</TD>
+    <TD>A controlled vocabulary is recommended.
+
+International treaty"; "EU Directive"; "National Law"; "By-law e.g. Included, not included.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
