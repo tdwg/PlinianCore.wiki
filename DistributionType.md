@@ -1,6 +1,7 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-Information about the distribution of the species based on the studied specimens collection sites data.
+The kind of distribution it is presented.
+A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: ThreatStatus Distribution, LED: Legislation Distribution." examples='"SD", "THD", "LED"'
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p144.png)
 
