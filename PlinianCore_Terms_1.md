@@ -2544,7 +2544,7 @@ Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>Cap 8–20(30)cm, brown often with a whitish bloom at first gradually lost on expanding leaving a white line at the margin, smooth and dry initially becoming greasy, in wet weather slightly viscid and polished. Stem 30–230 x 30–70(110)mm, robust, pallid with white net. Flesh white, unchanging, flushed dirty straw-colour or vinaceous in cap.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
