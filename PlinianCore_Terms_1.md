@@ -1084,7 +1084,7 @@ It contains information that could be an image, an audio, a list of references, 
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD>Teachers and students", "Decision makers</TD>
+    <TD>Teachers and students", "Decision makers"</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
