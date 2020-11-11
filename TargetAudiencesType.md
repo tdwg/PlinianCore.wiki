@@ -20,7 +20,9 @@ Users to which the information is addressed. The defined audiences are: Biodiver
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
-> Audience codes list separated by commas or /.
+> Users to which the information is addressed. The defined audiences are: Biodiversity researchers, teachers and students, decision makers, professionals from another areas and general public.This list audience codes has to be separated by means of comma or.
+
+Teachers and students", "Decision makers"
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
