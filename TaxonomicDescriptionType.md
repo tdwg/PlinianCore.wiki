@@ -14,6 +14,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 > Brief description, presented in a simple technical language, to distinguish the species from other close or similar ones.
 
+Cap 8–20(30)cm, brown often with a whitish bloom at first gradually lost on expanding leaving a white line at the margin, smooth and dry initially becoming greasy, in wet weather slightly viscid and polished. Stem 30–230 x 30–70(110)mm, robust, pallid with white net. Flesh white, unchanging, flushed dirty straw-colour or vinaceous in cap.
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # FullDescription #
