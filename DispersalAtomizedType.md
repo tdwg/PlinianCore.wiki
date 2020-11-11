@@ -34,7 +34,7 @@ The permanent spreading of individuals away from each other not including return
 
 > <b>A <b>controlled vocabulary</b> is recommended.
 
-e.g.</b> Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals
+> e.g.</b> Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
