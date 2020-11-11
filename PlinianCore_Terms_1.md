@@ -3612,11 +3612,11 @@ e.g. Zoochory, Anemochory, Hydrochory, Barochory, Autochory.</TD>
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>Dispersal element in text block format.</TD>
+    <TD>The permanent spreading of individuals away from each other not including return. Dispersal determines the range over which genetic mixing occurs, and thus, the degree of homogeneity and inbreeding in a population. In block text format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>It is dispersed by small fragments that are dragged or carried in the anchors or nets of the boats.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
