@@ -2424,13 +2424,11 @@ e.g. rarity, inaccessibility, low quality or depleted source, ineffectiveness or
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Type of management. </TD>
+    <TD>Management: actions aimed at conserving or recovering species / Conservation: undertaken interventions designed to preserve species. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>A controlled vocabulary is recommended.
-
-e.g. Conservation, Management, Restoration, Eradication...</TD>
+    <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
