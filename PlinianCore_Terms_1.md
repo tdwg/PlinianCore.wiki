@@ -3342,10 +3342,10 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Information notes about specific feeding strategies.</TD>
+    <TD>Unstructure notes about feeding strategies.</TD>
 </TR>
 <TR>
-    <TD></TD>
+    <TD>An occasional scavenger.</TD>
     <TD></TD>
 </TR>
 <TR>
