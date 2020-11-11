@@ -3381,11 +3381,11 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>Feeding element in text block format.</TD>
+    <TD>Information related to supply food for the development and sustenance of the individual and-or its offspring as text block.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>It hunts rabbits and other mammals (including rodents and insectivores), birds (especially the red-legged partridge[citation needed]), reptiles and amphibians, most actively during twilight and at night.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
