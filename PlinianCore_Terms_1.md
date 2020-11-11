@@ -3170,11 +3170,13 @@ x
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>Set of changes or events that recurrently take place at the same time of year and are influenced by seasonal and inter-annual climate variations. For example: reproduction, flowering, fruiting, emergence of insects, etc. Also called phenology, mainly in plants. In the case of migration, refers only to the timing of it; other data about this are gathered in MigratoryData. In block text format. </TD>
+    <TD>Set of changes or events that recurrently take place at the same time of year and are influenced by seasonal and inter-annual climate variations. . </TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD>The butterfly hibernates over winter, The pairs only mate once after overwintering, eggs are laid in early spring, in batches of up to 400 at a time.</TD>
+    <TD>For example: reproduction, flowering, fruiting, emergence of insects, etc. Also called phenology, mainly in plants. In the case of migration, refers only to the timing of it; other data about this are gathered in MigratoryData. In block text format.
+
+The butterfly hibernates over winter, The pairs only mate once after overwintering, eggs are laid in early spring, in batches of up to 400 at a time.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
