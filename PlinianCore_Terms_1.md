@@ -2617,7 +2617,7 @@ Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>FullDescription element in text block format.</TD>
+    <TD>Complete and detailed account of the taxonomic and systematic characters, usually comprising several sections, and not limited to the diagnostic features.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
