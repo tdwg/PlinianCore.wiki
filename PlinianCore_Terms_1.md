@@ -3695,7 +3695,7 @@ e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Ind
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD>It is able to leap up to 50 times its size. They use a tether of silk that they produce from their bodies to do so. They are able to use the hydraulic movement of their limbs in spite of not having muscles in their body to do so. They do have to stop now and then to be able to readjust their blood pressure. They are very curious by nature too. This is why they will leap when a human places their hand out. However, they may jump backwards too so that they can get enough distance from that object. They stay focused for long periods of time on what they approach too'</TD>
+    <TD>It is able to leap up to 50 times its size. They use a tether of silk that they produce from their bodies to do so. They are able to use the hydraulic movement of their limbs in spite of not having muscles in their body to do so. They do have to stop now and then to be able to readjust their blood pressure. They are very curious by nature too. This is why they will leap when a human places their hand out. However, they may jump backwards too so that they can get enough distance from that object. They stay focused for long periods of time on what they approach too.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
