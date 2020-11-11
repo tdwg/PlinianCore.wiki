@@ -9,9 +9,10 @@ Set of changes or events that recurrently take place at the same time of year an
 
 >![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
-> An action that occurs at some location during some time.
+> An action in the natural history of the species that occurs at some location during some time.
 
-> A <b>controlled vocabulary</b> is recommended.
+> A controlled vocabulary is recommended.
+"flowering", "migration", "courtship", "hatching ".
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
