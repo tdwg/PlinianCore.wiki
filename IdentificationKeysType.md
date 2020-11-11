@@ -9,7 +9,7 @@ E.g. The register of a genre will include the keys of the species shown in this 
 
 >![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
->Dichotomic or multientrance keys.
+>Dichotomic or  multi-access key.
 
 > <b>e.g.</b> In plants: subspecies, varieties, forms
 
