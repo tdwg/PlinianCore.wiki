@@ -28,7 +28,7 @@ tree, shrub, herb.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) 
 
-> Life history of a living organism: The course of developmental changes in an organism from fertilized zygote to maturity or stages through which an organism passes. In block text format.
+> Life history of a living organism: The course of developmental changes in an organism from fertilized zygote to maturity or stages through which an organism passes. 
 
 >Tree", "Shrubs", "Herbs"...
 
