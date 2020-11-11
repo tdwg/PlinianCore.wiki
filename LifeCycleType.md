@@ -47,8 +47,7 @@ The sequence of life stages that an organisms undergoes from  birth to reproduct
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> LifeCycle element in text block format.
-
+> Life history of a living organism: The course of developmental changes in an organism from fertilized zygote to maturity or stages through which an organism passes. In block text format.
 > <b>e.g.</b> "The fungus fruit body is the spore-producing stage of the life cycle. The spores produced by fruit bodies are usually the result of sexual reproduction. The fruit body is supported by and develops from an extensive network of thread-like filaments called hyphae. Hyphae are often collectively termed the mycelium; the food-absorbing part of the fungus. When conditions are favorable, and the mycelium is at the proper stage of development, fruit bodies are produced by the fungus. The spores produced by a fruit body are released  initiate the life cycle anew."
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
