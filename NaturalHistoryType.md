@@ -28,7 +28,9 @@ tree, shrub, herb.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) 
 
-> Life history of a living organism: The sequence of life stages that an organisms undergoes from the fertilized zygote to reproduction ending with the generation of the offspring, or stages through which an organism passes.
+> Life history of a living organism: The course of developmental changes in an organism from fertilized zygote to maturity or stages through which an organism passes. In block text format.
+
+>Tree", "Shrubs", "Herbs"...
 
 > <b>Type:</b>  [LifeCycleType](https://github.com/tdwg/PlinianCore/wiki/LifeCycleType)
 
