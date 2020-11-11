@@ -50,7 +50,9 @@ List of areas structured and categorized the degree of safety.
 
 >> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
->> Information notes about specific feeding strategies.
+>> Unstructure notes about feeding strategies.
+
+>> An occasional scavenger.
 
 >> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
