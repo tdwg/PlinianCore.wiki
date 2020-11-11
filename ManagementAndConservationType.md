@@ -2,6 +2,8 @@
 
 Management: actions aimed at conserving or recovering species / Conservation: undertaken interventions designed to preserve species.
 
+A controlled volcabulary is recomended, e.g. Conservation", "Management", "Restoration", "Eradication"
+
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p192.png)
 
 
