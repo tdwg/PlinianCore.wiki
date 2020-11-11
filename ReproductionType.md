@@ -48,7 +48,9 @@
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Reproduction element in text block format.
+> All data related to the production of offspring as a block of text.
+
+It has both sexual and asexual reproduction (fragmentation), although sexual reproduction is little known and its expansion is mainly due to the dispersion of fragments in coastal marine areas of low depth (up to 30 meters deep) where it finds the ecological conditions suitable for their settlement and proliferation.
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
