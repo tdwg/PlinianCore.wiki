@@ -36,7 +36,7 @@ Complete and detailed account of the taxonomic and systematic characters, i.e. t
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> FullDescription element in text block format.
+> Complete and detailed account of the taxonomic and systematic characters, usually comprising several sections, and not limited to the diagnostic features.
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
