@@ -2850,11 +2850,12 @@ Raunkiær system for categorizing plants life-form (https://en.wikipedia.org/wik
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Life history of a living organism: The sequence of life stages that an organisms undergoes from the fertilized zygote to reproduction ending with the generation of the offspring, or stages through which an organism passes.</TD>
+    <TD>Life history of a living organism: The course of developmental changes in an organism from fertilized zygote to maturity or stages through which an organism passes. In block text format.
+</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>Tree", "Shrubs", "Herbs",...</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
