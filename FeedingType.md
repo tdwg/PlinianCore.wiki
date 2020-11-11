@@ -37,7 +37,10 @@ Information related to the food supply for the development and sustenance of the
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Feeding element in text block format.
+> Information related to supply food for the development and sustenance of the individual and-or its offspring as  text block.
+
+> It hunts rabbits and other mammals (including rodents and insectivores), birds (especially the red-legged partridge[citation needed]), reptiles and amphibians, most actively during twilight and at night
+
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
