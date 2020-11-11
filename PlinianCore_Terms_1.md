@@ -2891,7 +2891,7 @@ Raunkiær system for categorizing plants life-form (https://en.wikipedia.org/wik
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>LifeCycle element in text block format</TD>
+    <TD>Life history of a living organism: The course of developmental changes in an organism from fertilized zygote to maturity or stages through which an organism passes. In block text format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
