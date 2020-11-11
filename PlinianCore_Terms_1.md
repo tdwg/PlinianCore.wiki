@@ -1080,7 +1080,7 @@ It contains information that could be an image, an audio, a list of references, 
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Users to which the information is addressed. The defined audiences are: Biodiversity researchers, teachers and students, decision makers, professionals from another areas and general public.This list audience codes has to be separated by means of comma or</TD>
+    <TD>Users to which the information is addressed. The defined audiences are: Biodiversity researchers, teachers and students, decision makers, professionals from another areas and general public.This list audience codes has to be separated by means of comma or.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
