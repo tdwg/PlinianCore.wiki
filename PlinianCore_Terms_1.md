@@ -3048,11 +3048,13 @@ Raunkiær system for categorizing plants life-form (https://en.wikipedia.org/wik
 <TR>
     <TD>Definition:
 </TD>
-    <TD>An action that occurs at some location during some time. A controlled vocabulary is recommended.</TD>
+    <TD>An action in the natural history of the species that occurs at some location during some time.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>A controlled vocabulary is recommended.
+
+"flowering", "migration", "courtship", "hatching "</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
