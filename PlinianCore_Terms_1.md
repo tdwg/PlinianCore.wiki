@@ -3297,7 +3297,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TD>
     <TD>Tactic used to obtain energy or nutrients.
 
-A controlled vocabulary is recommended.</TD>
+</TD>
 </TR>
 <TR>
     <TD>Comment: </TD> <TD>A controlled vocabulary is recommended.
