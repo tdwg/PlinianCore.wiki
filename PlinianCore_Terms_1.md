@@ -2969,11 +2969,11 @@ Raunkiær system for categorizing plants life-form (https://en.wikipedia.org/wik
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>Reproduction element in text block format.</TD>
+    <TD>All data related to the production of offspring as a  block of text.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>It has both sexual and asexual reproduction (fragmentation), although sexual reproduction is little known and its expansion is mainly due to the dispersion of fragments in coastal marine areas of low depth (up to 30 meters deep) where it finds the ecological conditions suitable for their settlement and proliferation.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
