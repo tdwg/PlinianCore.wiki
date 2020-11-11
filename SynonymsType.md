@@ -35,7 +35,9 @@ Different names for the taxon. A type of sequence of sequences of zero or more A
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Synonyms element in text block format.
+> A list of scientific names used for this taxon as a text block.
+
+Geranium acaule L., Geranium bangii Hieron., Geranium caespitosum Walp., Geranium malpasense R. Knuth.
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
