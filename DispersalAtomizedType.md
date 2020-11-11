@@ -30,9 +30,11 @@ The permanent spreading of individuals away from each other not including return
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
-> Mechanism or structure which seeds are dispersed. A <b>controlled vocabulary</b> is recommended.
+> Mechanism or structure which seeds are dispersed. 
 
-> <b>e.g.</b> Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals
+> <b>A <b>controlled vocabulary</b> is recommended.
+
+e.g.</b> Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
