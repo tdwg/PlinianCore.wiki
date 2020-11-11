@@ -1654,11 +1654,11 @@ It contains information that could be an image, an audio, a list of references, 
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Synonyms element in text block format.</TD>
+    <TD>A list of scientific names used for this taxon as a text block.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>Geranium acaule L., Geranium bangii Hieron., Geranium caespitosum Walp., Geranium malpasense R. Knuth.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
