@@ -3345,8 +3345,8 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
     <TD>Unstructure notes about feeding strategies.</TD>
 </TR>
 <TR>
+    <TD>Comment: </TD>
     <TD>An occasional scavenger.</TD>
-    <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
