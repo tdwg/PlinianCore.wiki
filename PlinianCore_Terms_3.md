@@ -2390,7 +2390,7 @@ e.g. rarity, inaccessibility, low quality or depleted source, ineffectiveness or
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>A controlled volcabulary is recomended, e.g. Conservation", "Management", "Restoration", "Eradication".</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
