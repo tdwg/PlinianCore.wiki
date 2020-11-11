@@ -3535,11 +3535,12 @@ e.g. Zoochory, Anemochory, Hydrochory, Barochory, Autochory.</TD>
 </TR>
 <TR>
     <TD>Definition: </TD>
-    <TD>Mechanism or structure which seeds are dispersed. A controlled vocabulary is recommended.</TD>
+    <TD>Mechanism or structure which seeds are dispersed. </TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD>e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals</TD>
+    <TD>A controlled vocabulary is recommended.
+e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Individuals</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
