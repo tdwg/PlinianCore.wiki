@@ -35,7 +35,11 @@ The permanent spreading of individuals away from each other not including return
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Dispersal element in text block format.
+> The permanent spreading of individuals away from each other not including return. Dispersal determines the range over which genetic mixing occurs, and thus, the degree of homogeneity and inbreeding in a population. In block text format.'
+ 
+ 
+It is dispersed by small fragments that are dragged or carried in the anchors or nets of the boats.
+
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
