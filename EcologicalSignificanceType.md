@@ -48,7 +48,9 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> EcologicalSignificance element in text block format.
+> Ecological importance of the taxon. (Placeholder). In block text format.	
+
+>They are vital within their ecosystem for the production of oxygen and organic material and they support numerous animal species that utilise them as a site for breeding, feeding and shelter.
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
