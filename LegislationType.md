@@ -35,7 +35,10 @@ National and/or regional law or group of laws.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Legislation element in text block format.
+> A national proposed law or group of laws. A regional proposed law or group of laws. In block text format.
+
+>Spain: Catálogo Español de Especies Exóticas Invasoras Norma: Real Decreto 630/2013, de 2 de agosto. Fecha: (BOE nº 185): 03.08.2013. Orden  de  20  de  marzo  de  1996.
+
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
