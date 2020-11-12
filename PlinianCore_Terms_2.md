@@ -1219,11 +1219,11 @@ displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Habitat element in text block format.</TD>
+    <TD>General description of the sites where the species is found (ecosystem, forest, environment or micro-habitat). (Placeholder). In block text format.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD></TD>
+    <TD>This plant grows at altitudes of between 1,500 and 3,400 meters, under high levels of ultraviolet radiation, Iow atmospheric pressure and extreme temperature and humidity.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
