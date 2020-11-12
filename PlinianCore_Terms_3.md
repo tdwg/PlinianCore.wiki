@@ -1217,11 +1217,11 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>DirectThreat element in text block format.</TD>
+    <TD>A free text describing sources of stress and proximate pressures that are impacting or may impact the threat status of the taxon. Threats can be past (historical), ongoing, and/or likely to occur in the future.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>Deforestation.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
