@@ -25,7 +25,8 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
-> VC. String with the interaction type. 
+> String with the type of interaction. Each element is seperated by comma and each list of elements by. 
+
 
 > A <b>controlled vocabulary</b> is recommended.
 
