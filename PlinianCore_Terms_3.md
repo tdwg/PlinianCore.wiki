@@ -1612,11 +1612,11 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Legislation element in text block format.</TD>
+    <TD>A national proposed law or group of laws. A regional proposed law or group of laws. In block text format.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD></TD>
+    <TD>Spain: Catálogo Español de Especies Exóticas Invasoras Norma: Real Decreto 630/2013, de 2 de agosto. Fecha: (BOE nº 185): 03.08.2013. Orden  de  20  de  marzo  de  1996.'</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
