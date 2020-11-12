@@ -32,7 +32,9 @@
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> ThreatStatus element in text block format.
+> Information about the status of the taxon.As a text block.
+
+> Poison and electrical cables considered the biggest threats.
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
