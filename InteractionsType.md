@@ -35,7 +35,9 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Interactions element in text block format.
+> Mutual or reciprocal actions or influences. For example, predation, parasitism, mutualism, etc. Relations with products grown and stored by man (plagues) are also included. In block text format.
+
+>It is a predator of small invertebrates. Leeches appear to be a major source of adult mortality. It is predated by birds, mammals, fish, and other amphibians, however many of them are deterred by the its toxic skin secretions.
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
