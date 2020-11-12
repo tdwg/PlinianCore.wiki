@@ -28,11 +28,11 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 > String with the type of interaction. Each element is seperated by comma and each list of elements by. 
 
 
-> A <b>controlled vocabulary</b> is recommended.
-
 > <b>e.g.</b>
 
 * InteractionSpeciesType:  "ecological role" . Others could be "food chain" and associate terms: feeds on, parasites, decomposes,…) 
+
+> A <b>controlled vocabulary</b> is recommended.
 >
 
 > <b> Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
