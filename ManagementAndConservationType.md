@@ -37,7 +37,9 @@ A controlled volcabulary is recomended, e.g. Conservation", "Management", "Resto
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> ManagementAndConservation element in text block format.
+> Management: actions directed at conserving or restoring species / Conservation: interventions undertaken designed to preserve species. As a text block.
+
+>The eradication work entailed physical and chemical methods, and avoided the use of heavy machinery in order to reduce damage to the environment. It consisted of hand-pulling seedlings (over 590 ha).
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
