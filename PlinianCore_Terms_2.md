@@ -1143,11 +1143,12 @@ displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Invasiveness element in block text format.</TD>
+    <TD>Information about invasive exotic species that could threaten to ecosystem, habitats and species. As a text block.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>In forests it competes with seedling trees and can slow their establishment and growth. Pampas grass creates a fire hazard with excessive build-up of dry leaves, leaf bases, and flowering stalks.
+</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
