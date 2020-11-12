@@ -37,7 +37,11 @@ Description of the variations in time and space, as well as in the size and dens
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> PopulationBiology element in text block format.
+> Study of the variations in time and space as well as size and density of populations, and the factors that cause such variations. As a text block.
+
+ 
+> In Europe, the population has grown in the Alps (with the emergence of new breeding pairs due to a reintroduction project, with 19 pairs in 2010), and in the Pyrenees, particularly in its central part (Aragon, Spain), from its population of 39 pairs in 1994 to 72 pairs in 2010. In Spain, two reintroduction projects are under way in Andalusia and the Cantabrian Mountains. The total population in EU countries was estimated at 175 pairs in 2010 (J. A. Gil Gallus in litt. 2011).
+
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
