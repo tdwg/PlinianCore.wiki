@@ -43,7 +43,10 @@ Set of environmental conditions within which it is believed that the species can
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> EnvironmetalEnvelope element in text block format.
+> Set of environmental conditions within which it is believed that the species can persist; that is where its environmental requirements can be satisfied. In block text format.
+ 
+>The temperature range for the Mediterranean strain is 7°C - 32.5°C, while the maximum salinity is 38 ppt (NIMPIS, 2002).
+
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
