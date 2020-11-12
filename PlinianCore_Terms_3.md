@@ -2654,11 +2654,12 @@ A controlled vocabulary defining the Action types (Term Type). </TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>ManagementAndConservation element in text block format. </TD>
+    <TD>Management: actions directed at conserving or restoring species / Conservation: interventions undertaken designed to preserve species. As a text block. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>The eradication work entailed physical and chemical methods, and avoided the use of heavy machinery in order to reduce damage to the environment. It consisted of hand-pulling seedlings (over 590 ha).
+</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
