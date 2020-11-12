@@ -4242,11 +4242,11 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>EcologicalSignificance element in text block format.</TD>
+    <TD>Ecological importance of the taxon. (Placeholder). In block text format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>They are vital within their ecosystem for the production of oxygen and organic material and they support numerous animal species that utilise them as a site for breeding, feeding and shelter.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
