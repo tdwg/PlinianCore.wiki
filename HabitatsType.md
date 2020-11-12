@@ -38,7 +38,9 @@ General description of the enviroments where the species is found (landscape, ec
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Habitats element in text block format.
+> General description of the sites where the species is found (ecosystem, forest, environment or micro-habitat). (Placeholder). In block text format.
+
+>This plant grows at altitudes of between 1,500 and 3,400 meters, under high levels of ultraviolet radiation, Iow atmospheric pressure and extreme temperature and humidity.
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
