@@ -43,7 +43,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) 
 
->  Specific plant parts used
+>  Acc. TDWG Economic Botany. Which plant parts are used, or have any negative values.
 
 >  <b>e.g.</b> Entire plant, galls, seeds, bark,...
 
