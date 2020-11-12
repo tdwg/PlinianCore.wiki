@@ -73,7 +73,9 @@ A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: Thr
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Distribution element in text block format.
+> Comment about the distribution of the species based on information from the collection sites of the studied specimens. A a text block.
+>Primarily in Turkey and far E Greece, secondarily in the Crimea, Caucasus coast, Azerbaijan, Iran, Iraq, Syria, Lebanon, Crete and Cyprus; primarily near coasts, in areas with a strongly Mediterranean climate.https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType
+
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
