@@ -4165,11 +4165,11 @@ A controlled vocabulary is recommended.</TD>
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>Migratory element in text block format.</TD>
+    <TD>The regular, usually seasonal, movement of all or part of an animal population to and from a given area, which can occur in variable periods of time and even involve more than one generation. In block text format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>Birds from northern and eastern Europe are migratory and move to southern Europe or Africa. Birds from central Europe often stay in the breeding areas, especially the males [Mebs & Schmidt 2006].</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
