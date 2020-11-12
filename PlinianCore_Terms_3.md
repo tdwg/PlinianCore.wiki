@@ -2345,11 +2345,11 @@ e.g. rarity, inaccessibility, low quality or depleted source, ineffectiveness or
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Uses element in text block format.</TD>
+    <TD>Ways in which species are utilized by people. Including Folklore. As a text block.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>The Common Osier has the ability to absorb some heavy metals like cadmium, and is often planted to reclaim industrial sites.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
