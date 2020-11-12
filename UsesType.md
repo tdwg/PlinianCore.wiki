@@ -37,7 +37,12 @@ Ways in which species are used by people, including Folklore
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Uses element in text block format.
+> Ways in which species are utilized by people. Including Folklore. As a text block.
+ 
+ 
+ 
+>The Common Osier has the ability to absorb some heavy metals like cadmium, and is often planted to reclaim industrial sites.
+
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
