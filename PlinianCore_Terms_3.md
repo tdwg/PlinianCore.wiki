@@ -947,11 +947,11 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>PopulationBiology element in text block format.</TD>
+    <TD>Study of the variations in time and space as well as size and density of populations, and the factors that cause such variations. As a text block.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>In Europe, the population has grown in the Alps (with the emergence of new breeding pairs due to a reintroduction project, with 19 pairs in 2010), and in the Pyrenees, particularly in its central part (Aragon, Spain), from its population of 39 pairs in 1994 to 72 pairs in 2010. In Spain, two reintroduction projects are under way in Andalusia and the Cantabrian Mountains. The total population in EU countries was estimated at 175 pairs in 2010 (J. A. Gil Gallus in litt. 2011).</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
