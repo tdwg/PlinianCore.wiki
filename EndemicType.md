@@ -35,7 +35,10 @@ The character of a species that lives exclusively in a particular territory and 
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Information on the endemicity of a species as a text block.
+> Organism that lives exclusively in a particular territory and not found anywhere else. As a text block.
+ 
+>I t is a South Iberian endemic (Spain).
+
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
