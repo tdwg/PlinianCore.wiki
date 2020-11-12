@@ -1697,11 +1697,13 @@ e.g. Spain; Aguascalientas; Alabama; Ambon</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Distribution element in text block format.</TD>
+    <TD>Comment about the distribution of the species based on information from the collection sites of the studied specimens. A a text block.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD>(https://github.com/tdwg/PlinianCore/wiki/NormalString)</TD>
+    <TD>Primarily in Turkey and far E Greece, secondarily in the Crimea, Caucasus coast, Azerbaijan, Iran, Iraq, Syria, Lebanon, Crete and Cyprus; primarily near coasts, in areas with a strongly Mediterranean climate.
+
+(https://github.com/tdwg/PlinianCore/wiki/NormalString)</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
