@@ -38,7 +38,7 @@ The regular, usually seasonal, movement of all or part of an animal population o
 
 > The regular, usually seasonal, movement of all or part of an animal population to and from a given area, which can occur in variable periods of time and even involve more than one generation. In block text format.
  
-Birds from northern and eastern Europe are migratory and move to southern Europe or Africa. Birds from central Europe often stay in the breeding areas, especially the males [Mebs &amp; Schmidt 2006].
+>Birds from northern and eastern Europe are migratory and move to southern Europe or Africa. Birds from central Europe often stay in the breeding areas, especially the males [Mebs &amp; Schmidt 2006].
 
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
