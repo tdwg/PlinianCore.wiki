@@ -37,7 +37,10 @@ Information about invasive exotic species that could threaten native species, th
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
-> Invasiveness information in text block format.
+> Information about invasive exotic species that could threaten to ecosystem, habitats and species. As a text block.
+ 
+>In forests it competes with seedling trees and can slow their establishment and growth. Pampas grass creates a fire hazard with excessive build-up of dry leaves, leaf bases, and flowering stalks.
+
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
