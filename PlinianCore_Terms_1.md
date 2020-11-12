@@ -3813,11 +3813,10 @@ e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Ind
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD> A controlled vocabulary is recommended.
+    <TD> e.g.
+InteractionSpeciesType: "ecological role" . Others could be "food chain" and associate terms: feeds on, parasites, decomposes,…)
 
-e.g.
-
-InteractionSpeciesType: "ecological role" . Others could be "food chain" and associate terms: feeds on, parasites, decomposes,…)</TD>
+A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
