@@ -3851,11 +3851,11 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Interactions element in text block format.</TD>
+    <TD>Mutual or reciprocal actions or influences. For example, predation, parasitism, mutualism, etc. Relations with products grown and stored by man (plagues) are also included. In block text format.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>It is a predator of small invertebrates. Leeches appear to be a major source of adult mortality. It is predated by  birds, mammals, fish, and other amphibians, however many of them are deterred by the its toxic skin secretions.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
