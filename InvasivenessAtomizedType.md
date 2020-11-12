@@ -68,6 +68,8 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > Mechanism of introduction or impact to a new location. This is equivalent and replaceable by gisin:mechanism when the GISIN [ImpactStatus](http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4) schema be implemented
 
+>They clog pipes by forming colonies inside of the pipes.
+
 > <b> Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
