@@ -1030,7 +1030,7 @@ displaces Arvicola sapidus</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>This is equivalent and replaceable by gisin:target when the GISIN ImpactStatus schema be implemented</TD>
+    <TD>This is equivalent and replaceable by gisin:target when the GISIN ImpactStatus schema be implemented.</TD>
 </TR>
 <TR>
     <TD>Comment:</TD>
