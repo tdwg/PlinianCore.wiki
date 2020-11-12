@@ -35,7 +35,9 @@ Information, mostly associated to vertebrates, referring to the territorial exte
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> Territory element in text block format.
+> Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.). As a text block.
+
+>The species will forage over vast distances (up to 700 km in one day has been recorded).
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
