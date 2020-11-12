@@ -1139,11 +1139,11 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>ThreatStatus element in text block format.</TD>
+    <TD>Information about the status of the taxon.As a text block.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>Poison and electrical cables considered the biggest threats.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
