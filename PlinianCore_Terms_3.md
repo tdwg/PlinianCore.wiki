@@ -1806,7 +1806,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Specific plant parts used. </TD>
+    <TD>Acc. TDWG Economic Botany. Which plant parts are used, or have any negative values. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
