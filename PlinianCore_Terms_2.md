@@ -1865,11 +1865,11 @@ Manzanilla Real (Artemisia granatensis Boiss.) endemic in the peaks of Sierra Ne
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Information on the endemicity of a species as a text block.</TD>
+    <TD>Organism that lives exclusively in a particular territory and not found anywhere else. As a text block.</TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD></TD>
+    <TD>It is a South Iberian endemic (Spain).</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
