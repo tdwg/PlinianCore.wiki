@@ -35,7 +35,10 @@ VCR. Direct threats are immediate human activities or processes that have caused
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg) 
 
-> DirectThreats element in text block format.
+> A free text describing sources of stress and proximate pressures that are impacting or may impact the threat status of the taxon. Threats can be past (historical), ongoing, and/or likely to occur in the future.
+ 
+>Deforestation.
+
 
 > <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
