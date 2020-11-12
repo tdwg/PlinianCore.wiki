@@ -169,11 +169,11 @@
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Territory element in text block format.</TD>
+    <TD>Information associated mostly to vertebrates, referring to the territorial extension of the individual or group in terms of its activities (feeding, mating, etc.). As a text block.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>The species will forage over vast distances (up to 700 km in one day has been recorded).</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
