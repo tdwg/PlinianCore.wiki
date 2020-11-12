@@ -3808,13 +3808,17 @@ e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Ind
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>VC. String with the interaction type.
+    <TD>String with the type of interaction. Each element is seperated by comma and each list of elements by.
 
 A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD>InteractionSpeciesType: "ecological role" . Others could be "food chain" and associate terms: feeds on, parasites, decomposes,…)</TD>
+    <TD> A controlled vocabulary is recommended.
+
+e.g.
+
+InteractionSpeciesType: "ecological role" . Others could be "food chain" and associate terms: feeds on, parasites, decomposes,…)</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
