@@ -3809,8 +3809,7 @@ e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Ind
 <TR>
     <TD>Definition:</TD>
     <TD>String with the type of interaction. Each element is seperated by comma and each list of elements by.
-
-A controlled vocabulary is recommended.</TD>
+</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
