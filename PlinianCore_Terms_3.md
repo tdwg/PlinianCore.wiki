@@ -2042,7 +2042,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>Winter, 29.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
