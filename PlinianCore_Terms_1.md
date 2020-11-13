@@ -701,7 +701,7 @@ It contains information that could be an image, an audio, a list of references, 
 </TR>
 <TR>
     <TD>Comment:</TD>
-    <TD>e.g. http://www.researchgate.net/publication/28271701_Sobre_la_presencia_de_Callithamnion_sepositum_%28Ceramiales_Rhodophyta%29_en_las_costas_de_la_Pennsula_Ibrica</TD>
+    <TD>e.g.http://www.researchgate.net/publication/28271701_Sobre_la_presencia_de_Callithamnion_sepositum_%28Ceramiales_Rhodophyta%29_en_las_costas_de_la_Pennsula_Ibrica</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
