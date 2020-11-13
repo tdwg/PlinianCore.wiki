@@ -108,6 +108,8 @@ poisons.
 
 > Acc. TDWG Economic Botany. The season in which the plant is available/is used and, if it's relevant the time of day.
 
+>Winter, 29.
+
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # Conservation-ExplotationData #
