@@ -1845,7 +1845,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Acc. TDWG Economic Botany. The one who recognizes the value and/or use of the plant. </TD>
+    <TD>Acc. TDWG Economic Botany. The user group who recognizes the value and/or use of the plant. </TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
