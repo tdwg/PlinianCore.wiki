@@ -96,7 +96,9 @@ of special tools, timing etc.
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) 
 
 > Acc. TDWG Economic Botany. This is specific relevant for medicines,
-poisons (e.g. insecticides), social drugs and some environmental purposes (e.g. fertilisers).
+poisons.
+
+>(e.g. insecticides), social drugs and some environmental purposes (> fertilisers).
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
