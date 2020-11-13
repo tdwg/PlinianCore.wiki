@@ -3458,11 +3458,11 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Context in which dispersed information is expressed: e.g. time or geographical scale.</TD>
+    <TD>Context in which dispersed information is expressed.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD> e.g. time or geographical scale.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
