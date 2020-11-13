@@ -1339,12 +1339,11 @@ displaces Arvicola sapidus</TD>
     <TD>Definition:</TD>
     <TD>List of regions structured and categorized.
 
-A controlled vocabulary is recommended.
 </TD>
 </TR>
 <TR>
     <TD>Comments: </TD>
-    <TD>e.g. Historical, Current, Restricted and Wide.</TD>
+    <TD>A controlled vocabulary is recommended. e.g. Historical, Current, Restricted and Wide.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
