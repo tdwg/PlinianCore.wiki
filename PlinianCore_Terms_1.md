@@ -2230,11 +2230,11 @@ Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v
 <TR>
     <TD>Definition: 
 </TD>
-    <TD>The taxonomic rank of the most specific name in the scientificName. Recommended best practice is to use a controlled vocabulary.</TD>
+    <TD>The taxonomic rank of the most specific name in the scientificName. </TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD></TD>
+    <TD>Recommended best practice is to use a controlled vocabulary.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
