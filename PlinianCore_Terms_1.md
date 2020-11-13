@@ -4009,13 +4009,11 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Reasons for the species to move from one place to another in a specific lap.
-
-A controlled vocabulary is recommended.</TD>
+    <TD>Reasons for the species to move from one place to another in a specific lap.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD>e.g. Seasonal climatic variation, Resource availability and Reproduction</TD>
+    <TD>A controlled vocabulary is recommended. e.g. Seasonal climatic variation, Resource availability and Reproduction</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
