@@ -4049,11 +4049,11 @@ A controlled vocabulary is recommended.</TD>
     <TD>Definition:</TD>
     <TD>Displacement of the species in space.
 
-A controlled vocabulary is recommended.</TD>
+</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
-    <TD>e.g. Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant</TD>
+    <TD>A controlled vocabulary is recommended. e.g. Latitudinal, Longitudinal , Altitudinal , Vertical in water columns and Local migrant</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
