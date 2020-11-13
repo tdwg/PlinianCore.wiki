@@ -2003,7 +2003,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>(e.g. insecticides), social drugs and some environmental purposes (e.g. fertilisers).</TD>
+    <TD>(e.g. insecticides), social drugs and some environmental purposes (> fertilisers).</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
