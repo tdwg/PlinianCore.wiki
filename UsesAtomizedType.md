@@ -65,9 +65,9 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) 
 
-> Acc. TDWG Economic Botany. Organisms which use the plant/plant parts (e.g . for forage , medicines) or are affected by the plant (e.g. by poisons)
+> Acc. TDWG Economic Botany. Organisms which use the plant/plant parts. 
 
-> <b>e.g.</b> Birds, mammals, bacteria,...
+> <b>e.g.</b> Birds, mammals, bacteria,...(> . for forage , medicines) or are affected by the plant (> by poisons).
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
