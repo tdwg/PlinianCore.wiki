@@ -55,7 +55,7 @@ Ways in which species are utilized by people, including Folklore. Also applied t
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)  
 
-> Acc. TDWG Economic Botany. The one who recognizes the value and/or use of the plant. 
+> Acc. TDWG Economic Botany. The user group who recognizes the value and/or use of the plant. 
 
 > <b>e.g.</b> State ethnic group (tribe/caste /sect, etc.) with a language/dialect, in a locality/area.
 
