@@ -9,7 +9,7 @@ Conservation: undertaken interventions designed to preserve species.
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p275.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -31,7 +31,7 @@ Conservation: undertaken interventions designed to preserve species.
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 
 > # UsesManagementAndConservationUnstructured #
