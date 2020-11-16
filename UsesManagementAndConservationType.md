@@ -36,7 +36,7 @@ Conservation: undertaken interventions designed to preserve species.
 
 > # UsesManagementAndConservationUnstructured #
 
-> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![]
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) 
 
 > UsesManagementAndConservation element in text block format.
 
