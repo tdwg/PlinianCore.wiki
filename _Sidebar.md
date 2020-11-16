@@ -1,4 +1,4 @@
-**Index**
+**Plinian Core terms documentation**
 * [[Home|Home]]
     * [[List of Terms|https://github.com/tdwg/PlinianCore/wiki#--list-of-terms]]
     * [[List of Classes|https://github.com/tdwg/PlinianCore/wiki#--list-of-classes]]
