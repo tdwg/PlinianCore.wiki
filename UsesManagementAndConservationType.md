@@ -33,7 +33,7 @@ Conservation: undertaken interventions designed to preserve species.
 
 ##Unstructured branch##
 
-![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > # UsesManagementAndConservationUnstructured #
 
