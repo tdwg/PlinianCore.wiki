@@ -66,7 +66,7 @@ Management: actions aimed at conserving or recovering species / Conservation: un
 
 > Impact or value an species has either on the environment or on humans, and that justify management measures.
 
-Zika virus vector.
+> <b>e.g.</b> Zika virus vector.
 
 > <b> Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
