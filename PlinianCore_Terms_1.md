@@ -3002,7 +3002,7 @@ Raunkiær system for categorizing plants life-form (https://en.wikipedia.org/wik
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/AnnualCyclesClass">purl.org/pliniancore/classes/AnnualCyclesClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesType">github.com/tdwg/PlinianCore/wiki/AnnualCyclesType</a>
     </TD>
 </TR>
 <TR>
