@@ -52,7 +52,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/TerritoryClass">purl.org/pliniancore/classes/TerritoryClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/TerritoryType">github.com/tdwg/PlinianCore/wiki/TerritoryType</a>
     </TD>
 </TR>
 <TR>
