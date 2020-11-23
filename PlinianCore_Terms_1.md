@@ -1457,7 +1457,7 @@ It contains information that could be an image, an audio, a list of references, 
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/TaxonRecordNameClass">purl.org/pliniancore/classes/TaxonRecordNameClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/TaxonRecordType">github.com/tdwg/PlinianCore/wiki/TaxonRecordType</a>
     </TD>
 </TR>
 <TR>
