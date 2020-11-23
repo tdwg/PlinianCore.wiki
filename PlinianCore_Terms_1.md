@@ -1535,7 +1535,7 @@ It contains information that could be an image, an audio, a list of references, 
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/SynonymsClass">purl.org/pliniancore/classes/SynonymsClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/SynonymsType">github.com/tdwg/PlinianCore/wiki/SynonymsType</a>
     </TD>
 </TR>
 <TR>
