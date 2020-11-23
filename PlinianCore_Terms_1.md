@@ -2765,7 +2765,7 @@ Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/LifeFormClass">purl.org/pliniancore/classes/LifeFormClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/LifeFormType">github.com/tdwg/PlinianCore/wiki/LifeFormType</a>
     </TD>
 </TR>
 <TR>
