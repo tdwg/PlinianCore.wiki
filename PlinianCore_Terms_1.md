@@ -2419,7 +2419,7 @@ Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/MiscDetailsClass">purl.org/pliniancore/classes/MiscDetailsClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/MiscDetailType">github.com/tdwg/PlinianCore/wiki/MiscDetailType</a>
     </TD>
 </TR>
 <TR>
