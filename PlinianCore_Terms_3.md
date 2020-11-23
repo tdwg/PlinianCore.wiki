@@ -1262,7 +1262,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/LegislationClass">purl.org/pliniancore/classes/LegislationClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/LegislationType">github.com/tdwg/PlinianCore/wiki/LegislationType</a>
     </TD>
 </TR>
 <TR>
