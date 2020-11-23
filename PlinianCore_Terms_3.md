@@ -398,7 +398,7 @@ A controlled vocabulary is recommended.</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass">purl.org/pliniancore/classes/MeasurementOrFactClass</a>
+    	<a href="https://github.com/tdwg/PlinianCore/wiki/DetailType">github.com/tdwg/PlinianCore/wiki/DetailType</a>
     </TD>
 </TR>
 <TR>
