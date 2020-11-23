@@ -1,4 +1,4 @@
-# Term index (2/3)#
+# Terms index (2/3)#
 
 >This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core classes (elements that have other elements to describe them). Elements describing any given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index.
 
