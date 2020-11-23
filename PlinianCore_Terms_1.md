@@ -999,7 +999,7 @@ It contains information that could be an image, an audio, a list of references, 
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/TargetAudiencesClass">https://github.com/tdwg/PlinianCore/wiki/TargetAudiencesType</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/TargetAudiencesType">github.com/tdwg/PlinianCore/wiki/TargetAudiencesType</a>
     </TD>
 </TR>
 <TR>
