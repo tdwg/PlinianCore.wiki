@@ -3645,7 +3645,7 @@ e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Ind
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/BehaviorClass">purl.org/pliniancore/classes/BehaviorClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/BehaviorType">github.com/tdwg/PlinianCore/wiki/BehaviorType</a>
     </TD>
 </TR>
 <TR>
