@@ -4273,7 +4273,7 @@ A controlled vocabulary is recommended.</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/EnvironmentalEnvelopeClass">purl.org/pliniancore/classes/EnvironmentalEnvelopeClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/EnvironmentalEnvelopeType">github.com/tdwg/PlinianCore/wiki/EnvironmentalEnvelopeType</a>
     </TD>
 </TR>
 <TR>
