@@ -3764,7 +3764,7 @@ e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Ind
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/ResourceRelationShipClass">purl.org/pliniancore/classes/ResourceRelationshipClass</a>
+    	<a href="https://github.com/tdwg/PlinianCore/wiki/ResourceRelationShipType">github.com/tdwg/PlinianCore/wiki/ResourceRelationShipType</a>
     </TD>
 </TR>
 <TR>
