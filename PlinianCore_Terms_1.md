@@ -3724,7 +3724,7 @@ e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Ind
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/InteractionsClass">purl.org/pliniancore/classes/InteractionsClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/InteractionsType">github.com/tdwg/PlinianCore/wiki/InteractionsType</a>
     </TD>
 </TR>
 <TR>
