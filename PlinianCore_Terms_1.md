@@ -1342,7 +1342,7 @@ It contains information that could be an image, an audio, a list of references, 
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://https://github.com/tdwg/PlinianCore/wiki/RevisionType">github.com/tdwg/PlinianCore/wiki/RevisionType</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/RevisionType">github.com/tdwg/PlinianCore/wiki/RevisionType</a>
     </TD>
 </TR>
 <TR>
