@@ -3413,7 +3413,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/DispersalClass">purl.org/pliniancore/classes/DispersalClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/DispersalType">github.com/tdwg/PlinianCore/wiki/DispersalType</a>
     </TD>
 </TR>
 <TR>
