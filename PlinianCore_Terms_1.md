@@ -503,7 +503,7 @@
 </TR>
 <TR>
     <TD>Class:</TD>
-<TD><a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass">purl.org/pliniancore/classes/MeasurementOrFactClass</a></TD>
+<TD><a href="https://github.com/tdwg/PlinianCore/wiki/MeasurementOrFactType">github.com/tdwg/PlinianCore/wiki/MeasurementOrFactType</a></TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
