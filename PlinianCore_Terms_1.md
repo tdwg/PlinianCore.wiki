@@ -3205,7 +3205,7 @@ The butterfly hibernates over winter, The pairs only mate once after overwinteri
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/FeedingClass">purl.org/pliniancore/classes/FeedingClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/FeedingType">github.com/tdwg/PlinianCore/wiki/FeedingType</a>
     </TD>
 </TR>
 <TR>
