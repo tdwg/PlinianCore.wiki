@@ -991,7 +991,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/ThreatStatusClass">purl.org/pliniancore/classes/ThreatStatusClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/ThreatStatusType">github.com/tdwg/PlinianCore/wiki/ThreatStatusType</a>
     </TD>
 </TR>
 <TR>
