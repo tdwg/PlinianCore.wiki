@@ -1735,7 +1735,7 @@ A controlled vocabulary is recommended.</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/ReferenceClass">purl.org/pliniancore/classes/ReferenceClass</a>
+    	<a href="https://tdwg.napier.ac.uk/tcs_doc100/#complexType_ReferenceType_Link03E533C0">tdwg.napier.ac.uk/tcs_doc100/#complexType_ReferenceType_Link03E533C0</a>
     </TD>
 </TR>
 <TR>
