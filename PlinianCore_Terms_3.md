@@ -2395,7 +2395,7 @@ e.g. rarity, inaccessibility, low quality or depleted source, ineffectiveness or
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/ManagementAndConservationClass">purl.org/pliniancore/classes/ManagementAndConservationClass</a>
+    	<a href="https://github.com/tdwg/PlinianCore/wiki/ManagementAndConservationType">github.com/tdwg/PlinianCore/wiki/ManagementAndConservationType</a>
     </TD>
 </TR>
 <TR>
