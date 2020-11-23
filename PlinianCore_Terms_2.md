@@ -1176,7 +1176,7 @@ displaces Arvicola sapidus</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/HabitatsClass">purl.org/pliniancore/classes/HabitatsClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/HabitatsType">github.com/tdwg/PlinianCore/wiki/HabitatsType</a>
     </TD>
 </TR>
 <TR>
