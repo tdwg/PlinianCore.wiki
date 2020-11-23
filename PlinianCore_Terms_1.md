@@ -1804,7 +1804,7 @@ Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://github.com/tdwg/PlinianCore/wiki/DistributionType">ithub.com/tdwg/PlinianCore/wiki/DistributionType</a>
+    	<a href="https://github.com/tdwg/PlinianCore/wiki/DistributionType">github.com/tdwg/PlinianCore/wiki/DistributionType</a>
     </TD>
 </TR>
 <TR>
