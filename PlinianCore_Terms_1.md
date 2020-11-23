@@ -4356,7 +4356,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>NaturalHistory element in text block format.</TD>
+    <TD>NaturalHistory element (i.e. anytning related to LifeForm, LifeCycle, Reproduction, AnnualCycles,  Feeding,  Dispersal,  Behavior,  Interactions, MolecularData, MigratoryData,  EcologicalSignificance,  EnvironmentalEnvelope) as a text block.</TD>
 </TR>
 <TR>
     <TD>Comment: </TD>
