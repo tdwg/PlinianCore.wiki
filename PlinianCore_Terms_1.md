@@ -1919,7 +1919,7 @@ Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/HierarchyClass">purl.org/pliniancore/classes/HierarchyClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/HierarchyType">github.com/tdwg/PlinianCore/wiki/HierarchyType</a>
     </TD>
 </TR>
 <TR>
