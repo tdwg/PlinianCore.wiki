@@ -3453,7 +3453,7 @@ Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Assoc
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass">purl.org/pliniancore/classes/MeasurementOrFactClass</a>
+    	<a href="https://github.com/tdwg/PlinianCore/wiki/MeasurementOrFactType">github.com/tdwg/PlinianCore/wiki/MeasurementOrFactType</a>
     </TD>
 </TR>
 <TR>
@@ -3569,7 +3569,7 @@ e.g. Seed, Fruit, Vegetative structure, Spores, Gametes, Eggs, Offspring and Ind
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/MeasurementOrFactClass">purl.org/pliniancore/classes/MeasurementOrFactClass</a>
+    	<a href="https://github.com/tdwg/PlinianCore/wiki/MeasurementOrFactType">github.com/tdwg/PlinianCore/wiki/MeasurementOrFactType</a>
     </TD>
 </TR>
 <TR>
