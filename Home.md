@@ -23,8 +23,7 @@
 > <b>Poster:</b> [posterTDWG2013](http://purl.org/pliniancore/posterTDWG2013) - Florence <br/>
 > <b>Poster:</b> [posterTDWG2016](https://www.gbif.es/wp-content/uploads/2017/12/PosterPlinianCore3-TDWGCostaRica16.pdf)  - Costa Rica
 
-Below, you can see a structure that can be used to look at the elements that make up Plinian Core 3.
-Plinian core is made up for a group of elements that you can see below:
+You can find the Plinian Core terms with their documentation and how they are organized using the index on the side. 
 
 
 
