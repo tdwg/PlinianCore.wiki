@@ -1,4 +1,4 @@
-# Term index (3/3)# 
+# Terms index (3/3)# 
 
 <h3><a href="#DemographyAndThreat">Demography and Threat</a></h3>
   > (<a href="#Territory">Territory</a>) > <a href="#ExtentOfOccurrence">ExtentOfOccurrence</a> | <a href="#AreaOfOccupancy">AreaOfOccupancy</a> | <a href="#TerritoryUnstructured">TerritoryUnstructured</a><br>
