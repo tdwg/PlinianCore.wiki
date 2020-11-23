@@ -1687,7 +1687,7 @@ It contains information that could be an image, an audio, a list of references, 
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/CommonNamesClass">purl.org/pliniancore/classes/CommonNamesClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/CommonNamesType">github.com/tdwg/PlinianCore/wiki/CommonNamesType</a>
     </TD>
 </TR>
 <TR>
