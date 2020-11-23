@@ -1108,7 +1108,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/DistributionClass">purl.org/pliniancore/classes/DistributionClass</a>
+    	<a href="https://github.com/tdwg/PlinianCore/wiki/DistributionType">github.com/tdwg/PlinianCore/wiki/DistributionType</a>
     </TD>
 </TR>
 <TR>
@@ -1580,7 +1580,7 @@ A controlled vocabulary is recommended.</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    	<a href="https://purl.org/pliniancore/classes/DistributionClass">purl.org/pliniancore/classes/DistributionClass</a>
+    	<a href="https://https://github.com/tdwg/PlinianCore/wiki/DistributionType">github.com/tdwg/PlinianCore/wiki/DistributionType</a>
     </TD>
 </TR>
 <TR>
