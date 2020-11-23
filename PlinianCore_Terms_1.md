@@ -2845,7 +2845,7 @@ Raunkiær system for categorizing plants life-form (https://en.wikipedia.org/wik
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://https://github.com/tdwg/PlinianCore/wiki/LifeCycleType">github.com/tdwg/PlinianCore/wiki/LifeCycleType</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/LifeCycleType">github.com/tdwg/PlinianCore/wiki/LifeCycleType</a>
     </TD>
 </TR>
 <TR>
