@@ -1342,7 +1342,7 @@ It contains information that could be an image, an audio, a list of references, 
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/RevisionClass"> purl.org/pliniancore/classes/RevisionClass</a>
+    <a href="https://https://github.com/tdwg/PlinianCore/wiki/RevisionType"> https://github.com/tdwg/PlinianCore/wiki/RevisionType</a>
     </TD>
 </TR>
 <TR>
