@@ -1,7 +1,7 @@
 **Plinian Core terms documentation**
 * [[Home|Home]]
 
-* [[Plinian Core Terms quick guide|PlinianCore_Terms]]
+* [[Plinian Core Terms Index|PlinianCore_Terms]]
 
 * [[Plinian Core Terms arranged hierarchically|Dataset|Dataset]]
     - [[Metadata|Metadata]]
