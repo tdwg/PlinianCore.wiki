@@ -4195,7 +4195,7 @@ A controlled vocabulary is recommended.</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/EcologicalSignificanceClass">purl.org/pliniancore/classes/EcologicalSignificanceClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/EcologicalSignificanceType">github.com/tdwg/PlinianCore/wiki/EcologicalSignificanceType</a>
     </TD>
 </TR>
 <TR>
