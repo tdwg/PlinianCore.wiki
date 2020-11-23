@@ -2923,7 +2923,7 @@ Raunkiær system for categorizing plants life-form (https://en.wikipedia.org/wik
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/ReproductionClass">purl.org/pliniancore/classes/ReproductionClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/ReproductionType">github.com/tdwg/PlinianCore/wiki/ReproductionType</a>
     </TD>
 </TR>
 <TR>
