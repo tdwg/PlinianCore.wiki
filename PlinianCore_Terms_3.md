@@ -201,7 +201,7 @@
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/PopulationBiologyClass">purl.org/pliniancore/classes/PopulationBiologyClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/PopulationBiologyType">github.com/tdwg/PlinianCore/wiki/PopulationBiologyType</a>
     </TD>
 </TR>
 <TR>
