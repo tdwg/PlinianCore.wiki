@@ -1732,7 +1732,7 @@ e.g. Spain; Aguascalientas; Alabama; Ambon</TD>
 <TR>
     <TD>Class:</TD>
     <TD>
-    <a href="https://purl.org/pliniancore/classes/EndemicClass">purl.org/pliniancore/classes/EndemicClass</a>
+    <a href="https://github.com/tdwg/PlinianCore/wiki/EndemicType">github.com/tdwg/PlinianCore/wiki/EndemicType</a>
     </TD>
 </TR>
 <TR>
