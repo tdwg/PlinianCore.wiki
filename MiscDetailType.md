@@ -5,7 +5,7 @@ Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etym
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p206.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
