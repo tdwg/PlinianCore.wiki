@@ -9,7 +9,7 @@ Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etym
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
-> # MiscDetailAtomized #
+> # DetailAtomized #
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/uno-infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
@@ -27,7 +27,7 @@ Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etym
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
