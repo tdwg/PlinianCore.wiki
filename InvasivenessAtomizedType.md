@@ -9,7 +9,7 @@ Quick Reference: http://www.cbd.int/doc/legal/cbd-es.pdf.
 
 > # GISIN terms #
 
-> <b>Quick reference:</b> http://ibis-live1.nrel.colostate.edu/cwis438/websites/GISINDirectory/Tech/Model_info.php?ModelID=1&WebSiteID=4
+> <b>Quick reference:</b> https://web.archive.org/web/20160528203805/http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Model_info.php?ModelID=1&WebSiteID=4
 
 > <b>Type:</b> [ GISIN: SpeciesStatus](http://www.gisin.org/GISIN/SpeciesStatus_4_0_0.xsd)
 
