@@ -1,6 +1,6 @@
 # Terms index (1/3)#
 
->This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core classes (elements that have other elements to describe them). Elements describing any given class (the class properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index.
+>This quick guide provides a list of all current elements of the Plinian core. The elements are organized by categories (in bold) in the index. The categories correspond to Plinian Core typess (elements that have other elements to describe them). Elements describing any given type (the type properties) appear in the list immediately below the name of the category in the index. The index provides links to the element descriptions in the table below the index.
 
   <h3><a href="#Metadata">Metadata</a></h3>
   > <a href="#Dataset_ID">Dataset_ID</a> | <a href="#dateStamp">dateStamp</a> | <a href="#citation">citation</a> | <a href="#eml-dataset">eml-dataset</a> | <a href="#resourceLogoUrl">resourceLogoUrl</a> | <a href="#References">References</a><br>
@@ -57,7 +57,7 @@
   * Source: The site from which the element comes.
   * MinOccurs: Minimum cardinality (minimum number of times the element can be used).
   * MaxOccurs: Maximum cardinality (maximum number of times the element can be used).
-  * Class: The primary category of terms (Class) that this term describes.
+  * Type: The primary category of terms (Type) that this term describes.
   * Definition: A description of the nature of the content of the term.
   * Comment: Further commentary about the usage of the term, with examples and a reference to further information.
   * Details: A link to the complete information about the term, including access to its history
