@@ -2446,7 +2446,7 @@ Reference Guide: <a href="http://links.gbif.org/gbif_metadata_profile_guide_en_v
     <TD>purl.org/pliniancore/terms/DetailUnstructured </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B> [MiscDetails|MiscDetailsClass] <B>></B>  DetailUnstructured </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[NomenclatureAndClassification|NomenclatureAndClassification]] <B>></B> [MiscDetails|MiscDetailsType] <B>></B>  DetailUnstructured </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
