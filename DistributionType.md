@@ -16,7 +16,7 @@ A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: Thr
 
 >> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
->> Categorization of scope. A controled vocabulary is recommended.
+>> Categorization of scope qualifying the distribution presented in time (e.g. "prior 1900", "current", "projected", "winter"), in space (e.g. "in the Canary Islands", "Boreal"), by biological activity (e.g., "foraging distribution", "reproductive area"), or any other criteria . A controled vocabulary is recommended.
 
 >> A <b>controlled vocabulary</b> is recommended.
 
