@@ -1,8 +1,8 @@
 <img src='http://imageshack.us/a/img16/5397/multipleg.jpg' width='26' height='24' /> <img src='http://img6.imageshack.us/img6/1315/sequencej.jpg' width='26' height='24' />
 
-A party associated with the resource. Parties have a particular role.
+Term borrowed from EML. This element provides the full name of other people, organizations, or positions who should be associated with the resource. 
 
-**Quick Reference:** [eml-ReponsibleParty](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/././eml-party.html#ResponsibleParty)
+**Quick Reference:** [eml-associatedParty](https://eml.ecoinformatics.org/schema/eml-resource_xsd.html#ResourceGroup_associatedParty)
 
 <h2><b>Legend:</b></h2>
 
