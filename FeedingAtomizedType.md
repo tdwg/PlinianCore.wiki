@@ -27,7 +27,7 @@ List of areas structured and categorized the degree of safety.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
->> # Strategy #
+>> # TrophicStrategy #
 
 >> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
@@ -46,7 +46,7 @@ List of areas structured and categorized the degree of safety.
 - Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión Nacional para el Conocimiento y Uso de la Biodiversidad.<br>
 - Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.<br>
 
->> # StrategyRemarks #
+>> # TrophicStrategyRemarks #
 
 >> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
