@@ -5,7 +5,7 @@ List of vernacular names.
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p129.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -15,7 +15,7 @@ List of vernacular names.
 
 > CommonNames element in structured format.
 
-> <b>Class:</b> [CommonNamesAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/CommonNamesAtomizedClass)
+> <b>Class:</b> [CommonNamesAtomizedClass](https://github.com/tdwg/PlinianCore/wiki/CommonNamesAtomizedClass)
 
 > # AncillaryData #
 
@@ -23,11 +23,11 @@ List of vernacular names.
 
 > Ancillary information of the CommonNamesAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -37,7 +37,7 @@ List of vernacular names.
 
 > CommonNames element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ List of vernacular names.
 
 > Ancillary information of the CommonNamesUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
