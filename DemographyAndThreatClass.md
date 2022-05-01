@@ -5,7 +5,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p130.png)
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -55,14 +55,14 @@ Information concerning the demographic aspects of the species, as well as their 
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 
 > # DemographyAndThreatUnstructured #
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
 > DemographyAndThreat element in text block format.
 
@@ -70,7 +70,7 @@ Information concerning the demographic aspects of the species, as well as their 
 
 > # AncillaryData #
 
-> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' /> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg)
 
 > Ancillary information of DemographyAndThreatUnstructured element.
 
