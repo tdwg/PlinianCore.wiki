@@ -5,7 +5,7 @@ Set of changes or events that recurrently take place at the same time of year an
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p119.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -29,7 +29,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 <BR />
 
-##Atomized branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
