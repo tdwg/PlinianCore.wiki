@@ -17,7 +17,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > A<b> controlled vocabulary</b> is recommended
 
-> <b>Class:</b> [AnnualCyclesAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesAtomizedClass)
+> <b>Class:</b> [AnnualCyclesAtomizedClass](https://github.com/tdwg/PlinianCore/wiki/AnnualCyclesAtomizedClass)
 
 > # AncillaryData #
 
@@ -25,7 +25,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > Ancillary information of the AnnualCylesAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
@@ -39,7 +39,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > AnnualCyles element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -47,7 +47,7 @@ Set of changes or events that recurrently take place at the same time of year an
 
 > Ancillary information of the AnnualCyclesUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
