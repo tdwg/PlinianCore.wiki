@@ -5,7 +5,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p123.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -15,7 +15,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Behavior element in structured format.
 
-> <b>Class:</b> [DetailClass] (https://github.com/tdwg/PlinianCore/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # AncillaryData #
 
@@ -23,11 +23,11 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Ancillary information of the BehaviorAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
@@ -37,7 +37,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Behavior element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ Responses, reactions or movements made by an organism in a particular situation.
 
 > Ancillary information of the BehaviorUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
