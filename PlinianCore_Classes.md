@@ -9,7 +9,7 @@ Types in Plinian Core can be "Simple" --those containing only atomic terms, i.e.
 List of the types that make up the standard of Plinian Core:
 
 ## Complex types: ##
-   - [AnnualCycles Class](../AnnualCyclesClass)
+   - [AnnualCycles Class](AnnualCyclesClass)
    - [Behavior Class](../BehaviorClass)
    - [CommonNames Class](../CommonNamesClass)
    - [DemographyAndThreat Class](../DemographyAndThreatClass)
