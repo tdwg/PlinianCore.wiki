@@ -5,7 +5,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p146.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -28,7 +28,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 > <b>References:</b>
 - Martínez Ramos, M. 2008. Grupos funcionales, en Capital natural de México, vol. I: Conocimiento actual de la biodiver¬sidad. Conabio, México, pp. 365-412.
 
-> <b>Class:</b> [DetailClass] (https://github.com/tdwg/PlinianCore/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # AncillaryData #
 
@@ -36,11 +36,11 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 > Ancillary information of the EcologicalSignificanceAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -50,7 +50,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 > EcologicalSignificance element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -58,7 +58,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 > Ancillary information of the EcologicalSignificanceUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
