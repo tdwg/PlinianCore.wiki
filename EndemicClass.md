@@ -5,7 +5,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p150.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -15,7 +15,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > Endemic element in structured format. List of areas structured and categorized by the degree of safety.
 
-> <b>Class:</b> [EndemicAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/EndemicAtomizedClass)
+> <b>Class:</b> [EndemicAtomizedClass](https://github.com/tdwg/PlinianCore/wiki/EndemicAtomizedClass)
 
 > # AncillaryData #
 
@@ -23,11 +23,11 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > Ancillary information of the EndemicAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -37,7 +37,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > Endemic element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ Organism that lives exclusively in a particular territory and can not be found a
 
 > Ancillary information of the EndemicUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
