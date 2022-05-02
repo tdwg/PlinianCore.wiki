@@ -5,7 +5,7 @@ VCR. Direct threats are immediate human activities or processes that have caused
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p135.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -15,7 +15,7 @@ VCR. Direct threats are immediate human activities or processes that have caused
 
 > DirectThreats element in structured format.
 
-> <b>Class:</b> [DetailClass] (https://github.com/tdwg/PlinianCore/wiki/DetailClass)
+> <b>Class:</b> [DetailClass](https://github.com/tdwg/PlinianCore/wiki/DetailClass)
 
 > # AncillaryData #
 
@@ -23,11 +23,11 @@ VCR. Direct threats are immediate human activities or processes that have caused
 
 > Ancillary information of the DirectThreatsAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -37,7 +37,7 @@ VCR. Direct threats are immediate human activities or processes that have caused
 
 > DirectThreats element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ VCR. Direct threats are immediate human activities or processes that have caused
 
 > Ancillary information of the DirectThreatUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
