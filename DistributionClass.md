@@ -25,7 +25,7 @@ Information about the distribution of the species based on the studied specimens
 
 >> <h2>Ancillary Data</h2>
 
->> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+>> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
 >> Ancillary information.
 
@@ -42,7 +42,7 @@ Information about the distribution of the species based on the studied specimens
 > <b>Quick Reference:</b> http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -52,7 +52,7 @@ Information about the distribution of the species based on the studied specimens
 
 > Distribution element in structured format.
 
-> <b>Class:</b> [DistributionAtomizedClass] (https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedClass)
+> <b>Class:</b> [DistributionAtomizedClass](https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedClass)
 
 > # AncillaryData #
 
@@ -60,11 +60,11 @@ Information about the distribution of the species based on the studied specimens
 
 > Ancillary information of the DistributionAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -74,7 +74,7 @@ Information about the distribution of the species based on the studied specimens
 
 > Distribution element in text block format.
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -82,7 +82,7 @@ Information about the distribution of the species based on the studied specimens
 
 > Ancillary information of the DistributionUnstructured element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
