@@ -17,9 +17,9 @@ Species geographical  distribution.
 
 > <b>e.g.</b> Spain; Aguascalientas; Alabama; Ambon
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
-> #Catalogue#
+> # Catalogue #
 
 > A listing of geographic entities
 
@@ -28,7 +28,7 @@ Species geographical  distribution.
 > <b>e.g. </b>
 > Countries ccording to [ISO 3166](https://www.iso.org/obp/ui/#search); World geographical scheme for recording plant distributions (https://github.com/tdwg/prior-standards/tree/master/world-geographical-scheme-for-recording-plant-distributions)
 
-> <b>Class:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 <BR />
 
@@ -83,7 +83,7 @@ Species geographical  distribution.
 
 > Ancillary information for each DistributionAtomized element.
 
-> <b>Class:</b> [AncillaryDataClass] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
+> <b>Class:</b> [AncillaryDataClass](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataClass)
 
 <BR />
 
