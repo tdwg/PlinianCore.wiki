@@ -26,7 +26,7 @@ Species geographical  distribution.
 > <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
 
 > <b>e.g. </b>
-> Countries ccording to [ISO 3166](https://www.iso.org/obp/ui/#search); World geographical scheme for recording plant distributions (https://github.com/tdwg/prior-standards/tree/master/world-geographical-scheme-for-recording-plant-distributions)
+> Countries according to [ISO 3166](https://www.iso.org/obp/ui/#search); World geographical scheme for recording plant distributions (https://github.com/tdwg/prior-standards/tree/master/world-geographical-scheme-for-recording-plant-distributions)
 
 > <b>Class:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
