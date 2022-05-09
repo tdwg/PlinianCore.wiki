@@ -26,7 +26,7 @@ A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: Thr
 
 >> <h2>Ancillary Data</h2>
 
->> <img src='http://img19.imageshack.us/img19/4356/infinitol.jpg' width='26' height='24' />
+>> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
 >> Ancillary information.
 
@@ -43,7 +43,7 @@ A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: Thr
 > <b>Quick Reference:</b> http://knb.ecoinformatics.org/software/eml/eml-2.1.1/eml-coverage.html#temporalCoverage
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -53,7 +53,7 @@ A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: Thr
 
 > Distribution element in structured format.
 
-> <b>Type:</b> [DistributionAtomizedType] (https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedType)
+> <b>Type:</b> [DistributionAtomizedType](https://github.com/tdwg/PlinianCore/wiki/DistributionAtomizedType)
 
 > # AncillaryData #
 
@@ -61,11 +61,11 @@ A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: Thr
 
 > Ancillary information of the DistributionAtomized element.
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -78,7 +78,7 @@ A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: Thr
 >Primarily in Turkey and far E Greece, secondarily in the Crimea, Caucasus coast, Azerbaijan, Iran, Iraq, Syria, Lebanon, Crete and Cyprus; primarily near coasts, in areas with a strongly Mediterranean climate.
 
 
-> <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -86,7 +86,7 @@ A controlled vocabulary is recommended, e.g.: SD: Species Distribution, THD: Thr
 
 > Ancillary information of the DistributionUnstructured element.
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
