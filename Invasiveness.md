@@ -2,7 +2,7 @@
 
 Information about invasive exotic species that could threaten ecosystems, habitats and species.
 
-> **Type:**  [InvasivenessType] (https://github.com/tdwg/PlinianCore/wiki/InvasivenessType)
+> **Type:**  [InvasivenessType](https://github.com/tdwg/PlinianCore/wiki/InvasivenessType)
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p56.png)
 
