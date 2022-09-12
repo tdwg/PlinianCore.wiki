@@ -4,7 +4,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p243.png)
 
-##Atomized branch##
+## Atomized branch
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -15,7 +15,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 > Brief description, presented in a simple technical language, to distinguish the species from other close or similar ones.
 
 Cap 8–20(30)cm, brown often with a whitish bloom at first gradually lost on expanding leaving a white line at the margin, smooth and dry initially becoming greasy, in wet weather slightly viscid and polished. Stem 30–230 x 30–70(110)mm, robust, pallid with white net. Flesh white, unchanging, flushed dirty straw-colour or vinaceous in cap.
-> <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # FullDescription #
 
@@ -23,7 +23,7 @@ Cap 8–20(30)cm, brown often with a whitish bloom at first gradually lost on ex
 
 > Complete and detailed account of the taxonomic and systematic characters, i.e. those that define and allow to recognize an organism.
 
-> <b>Type:</b> [FullDescriptionType] (https://github.com/tdwg/PlinianCore/wiki/FullDescriptionType)
+> <b>Type:</b> [FullDescriptionType](https://github.com/tdwg/PlinianCore/wiki/FullDescriptionType)
 
 > # IdentificationKeys #
 
@@ -35,7 +35,7 @@ Cap 8–20(30)cm, brown often with a whitish bloom at first gradually lost on ex
 
 > <b>Type:</b> [IdentificationKeysType](https://github.com/tdwg/PlinianCore/wiki/IdentificationKeysType)
 
-##Unstructured branch##
+## Unstructured branch
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -55,7 +55,7 @@ Cap 8–20(30)cm, brown often with a whitish bloom at first gradually lost on ex
 
 > Ancillary information of the TaxonomicDescriptionUnstructured element.
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 
 <h3><b>Legend:</b></h3>
