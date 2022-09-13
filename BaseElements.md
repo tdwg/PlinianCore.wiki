@@ -2,9 +2,9 @@
 
 Basic information to identify the record.
 
-> <b>Type:</b> [BaseElementsType] (https://github.com/tdwg/PlinianCore/wiki/BaseElementsType)
+> <b>Type:</b> [BaseElementsType](https://github.com/tdwg/PlinianCore/wiki/BaseElementsType)
 
-![] (https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p8.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p8.png)
 
 <h3><b>Legend:</b></h3>
 
