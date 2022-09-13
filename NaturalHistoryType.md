@@ -5,7 +5,7 @@ Relevant descriptive information about the species:
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p210.png)
 
 
-##Atomized branch##
+## Atomized branch
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -18,8 +18,7 @@ Relevant descriptive information about the species:
 > A<b> controlled vocabulary</b> is recommended.
 
 > <b>e.g.</b>  
-Raunkiær  system for categorizing plants life-form 
-(https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form)
+[Raunkiær  system for categorizing plants life-form: ](https://en.wikipedia.org/wiki/Raunki%C3%A6r_plant_life-form)
 tree, shrub, herb.
 
 > <b>type:</b>  [LifeFormType](https://github.com/tdwg/PlinianCore/wiki/LifeFormType)
@@ -123,7 +122,7 @@ tree, shrub, herb.
 
 > Miscellaneous: notes attached to the natural history information of the taxon.
 
-> <b>Type:</b> [MiscDetailType] (https://github.com/tdwg/PlinianCore/wiki/MiscDetailType)
+> <b>Type:</b> [MiscDetailType](https://github.com/tdwg/PlinianCore/wiki/MiscDetailType)
 
 > # EnvironmentalEnvelope #
 
@@ -131,11 +130,11 @@ tree, shrub, herb.
 
 > Set of environmental conditions within which it is believed that the species can persist; i.e. where its environmental requirements can be satisfied.
 
-> <b>Type:</b> [EnvironmentalEnvelopeType] (https://github.com/tdwg/PlinianCore/wiki/EnvironmentalEnvelopeType)
+> <b>Type:</b> [EnvironmentalEnvelopeType](https://github.com/tdwg/PlinianCore/wiki/EnvironmentalEnvelopeType)
 
 > <b>Quick Reference:</b> Walker, P.A. and Cocks, K.D. 1991. HABITAT: a procedure for modeling a disjoint environmental envelope for a plant or animal species. Global Ecology & Biogeography Letter 1: 108-118.
 
-##Unstructured branch##
+## Unstructured branch
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
