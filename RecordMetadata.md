@@ -4,7 +4,7 @@ This element includes the information about the Version, Revision, the language 
 
 > <b>Type:</b> [RecordMetadataType](https://github.com/tdwg/PlinianCore/wiki/RecordMetadataType)
 
-![] (https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p88.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p88.png)
 
 <h3><b>Legend:</b></h3>
 
