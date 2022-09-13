@@ -5,7 +5,7 @@ Different names for the taxon. A type of sequence of sequences of zero or more A
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p241.png)
 
 
-##Atomized branch##
+## Atomized branch
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -15,7 +15,7 @@ Different names for the taxon. A type of sequence of sequences of zero or more A
 
 > Synonyms element in structured format.
 
-> <b>Type:</b> [SynonymsAtomizedType] (https://github.com/tdwg/PlinianCore/wiki/SynonymsAtomizedType)
+> <b>Type:</b> [SynonymsAtomizedType](https://github.com/tdwg/PlinianCore/wiki/SynonymsAtomizedType)
 
 > # AncillaryData #
 
@@ -23,11 +23,11 @@ Different names for the taxon. A type of sequence of sequences of zero or more A
 
 > Ancillary information of the SynonymsAtomized element.
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -39,7 +39,7 @@ Different names for the taxon. A type of sequence of sequences of zero or more A
 
 Geranium acaule L., Geranium bangii Hieron., Geranium caespitosum Walp., Geranium malpasense R. Knuth.
 
-> <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -47,7 +47,7 @@ Geranium acaule L., Geranium bangii Hieron., Geranium caespitosum Walp., Geraniu
 
 > Ancillary information of the SynonymsUnstructured element .
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
