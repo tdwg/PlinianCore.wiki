@@ -13,7 +13,7 @@ Information about the collections of records.
 
 > <b>e.g.</b> 1, 8fa58e08-08de-4ac1-b69c-1235340b7001
 
-> <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # dateStamp #
 
