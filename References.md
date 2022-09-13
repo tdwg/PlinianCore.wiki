@@ -2,7 +2,7 @@
 
 It represents the references that an element could have, in different formats.
 
-><b>Quick reference:</b> [eol:referenceType] (http://eol.org/info/148).
+><b>Quick reference:</b> [eol:referenceType](http://eol.org/info/148).
 
 > **Type:** [ReferencesType](https://github.com/tdwg/PlinianCore/wiki/ReferencesType)
 
