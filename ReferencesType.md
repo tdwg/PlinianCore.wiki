@@ -2,7 +2,7 @@
 
 From EOL. It represents the references that an element could have, in one or more of the different format and schemas: BICI, CODEN,DOI, EISSN, HANDLE, ISBN, ISSN, LSID, OCLC, SICI, URL, URN.
 
-<b>Type Reference:</b> [eol:referenceType] (http://eol.org/info/148).
+<b>Type Reference:</b> [eol:referenceType](http://eol.org/info/148).
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p89.png)
 
