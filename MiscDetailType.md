@@ -15,7 +15,7 @@ Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etym
 
 > MiscDetail element in structured format.
 
-> <b>Type:</b> [DetailType] (https://github.com/tdwg/PlinianCore/wiki/DetailType)
+> <b>Type:</b> [DetailType](https://github.com/tdwg/PlinianCore/wiki/DetailType)
 
 > # AncillaryData #
 
@@ -23,7 +23,7 @@ Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etym
 
 > Ancillary information of the MiscDetailAtomized element.
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
@@ -37,7 +37,7 @@ Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etym
 
 > MiscDetail element in text block format.
 
-> <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -45,7 +45,7 @@ Miscellaneous: notes attached to the taxon information. E.g. pronunciation, etym
 
 > Ancillary information of the MiscDetailUnstructured element.
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
