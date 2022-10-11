@@ -1,4 +1,4 @@
-Based on the [poster presented at TDWG 2013](http://purl.org/pliniancore/posterTDWG2013), Firenze, Italy.
+Based on the [poster presented at TDWG 2013](https://www.gbif.es/wp-content/uploads/2022/10/PosterPlinianCore3.pdf), Firenze, Italy.
 
 # Presentation #
 
