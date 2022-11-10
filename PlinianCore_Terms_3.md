@@ -1307,9 +1307,10 @@ International treaty"; "EU Directive"; "National Law"; "By-law e.g. Included, no
     	<a href="https://purl.org/pliniancore/classes/NormalString">purl.org/pliniancore/classes/NormalString</a>
     </TD>
 </TR>
+</TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>National and/or regional law or group of laws. </TD>
+    <TD>A piece of legislation.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
