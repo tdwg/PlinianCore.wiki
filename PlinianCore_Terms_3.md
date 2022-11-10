@@ -1261,6 +1261,7 @@ e.g: Stable, Increasing and Decreasing.</TD>
 <TR><TD>MaxOccurs:</TD>
     <TD>1</TD>
 </TR>
+
 <TR>
     <TD>Class:</TD>
     <TD>
@@ -1269,13 +1270,11 @@ e.g: Stable, Increasing and Decreasing.</TD>
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>Category of the piece of legislation.</TD>
+    <TD>A piece of legislation.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>A controlled vocabulary is recommended.
-
-International treaty"; "EU Directive"; "National Law"; "By-law e.g. Included, not included.</TD>
+    <TD></TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -1310,11 +1309,13 @@ International treaty"; "EU Directive"; "National Law"; "By-law e.g. Included, no
 </TR>
 <TR>
     <TD>Definition:</TD>
-    <TD>A piece of legislation.</TD>
+    <TD>Category of the piece of legislation.</TD>
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD></TD>
+    <TD>A controlled vocabulary is recommended.
+
+e.g.: "International treaty"; "EU Directive"; "National Law"; "By-law e.g. Included, not included.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
@@ -1353,8 +1354,7 @@ International treaty"; "EU Directive"; "National Law"; "By-law e.g. Included, no
 </TR>
 <TR>
     <TD>Comments:</TD>
-    <TD>Environment Protection and Biodiversity Conservation Act 1999 (EPBC Act)'
-                required='true</TD>
+    <TD>Environment Protection and Biodiversity Conservation Act 1999 (EPBC Act) </TD>
 </TR>
 <TR>
     <TD>Details:</TD>
