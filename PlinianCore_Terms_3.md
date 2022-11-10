@@ -1446,12 +1446,12 @@ e.g.: "International treaty"; "EU Directive"; "National Law"; "By-law e.g. Inclu
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Status">Term name: Status</A></TH></TR>
+<TR><TH colspan="2"><A name="legislationStatus">Term name: legislationStatus</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Status</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[Legislation|LegislationClass]] <B>></B>  [[LegislationAtomized|LegislationAtomizedClass]] <B>></B> Status</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[Legislation|LegislationClass]] <B>></B>  [[LegislationAtomized|LegislationAtomizedClass]] <B>></B> legislationStatus</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1477,7 +1477,7 @@ e.g. Consolidated, Repealed.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#status">Status</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#legislationStatus">legislationStatus</a></TD>
 </TR>
 </tbody>
 </table>
@@ -1489,12 +1489,12 @@ e.g. Consolidated, Repealed.</TD>
 
 <table cellspacing="0" class="border">
 <tbody>
-<TR><TH colspan="2"><A name="Norm">Term name: Norm</A></TH></TR>
+<TR><TH colspan="2"><A name="legalNorm">Term name: legalNorm</A></TH></TR>
 <TR><TD>Identifier:</TD>
     <TD>purl.org/pliniancore/terms/Norm</TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[Legislation|LegislationClass]] <B>></B>  [[LegislationAtomized|LegislationAtomizedClass]] <B>></B> Norm</TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B> [[DemographyAndThreat|DemographyAndThreat]] <B>></B> [[Legislation|LegislationClass]] <B>></B>  [[LegislationAtomized|LegislationAtomizedClass]] <B>></B> legalNorm</TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>0</TD>
@@ -1521,7 +1521,7 @@ A controlled vocabulary is recommended.</TD>
 </TR>
 <TR>
     <TD>Details:</TD>
-    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#norm">Norm</a></TD>
+    <TD><a href="https://github.com/tdwg/PlinianCore/wiki/LegislationAtomizedClass#legalNorm">legalNorm</a></TD>
 </TR>
 </tbody>
 </table>
