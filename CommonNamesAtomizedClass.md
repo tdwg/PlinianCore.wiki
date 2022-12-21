@@ -4,7 +4,7 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p124.png)
 
 
-> # Name #
+> # CommonName #
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
