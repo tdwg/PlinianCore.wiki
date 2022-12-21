@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/Multiple.jpg) ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
 
-![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p123.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p1240.png)
 
 
 > # CommonName #
