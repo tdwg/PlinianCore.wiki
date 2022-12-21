@@ -1715,7 +1715,7 @@ It contains information that could be an image, an audio, a list of references, 
     <TD>purl.org/pliniancore/terms/CommonName </TD>
 </TR>
 <TR><TD>Source:</TD>
-    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B> > </B>  [[CommonNames|CommonNamesClass]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomizedClass]] <B>></B> Name </TD>
+    <TD>[[Dataset|Dataset]] <B>></B> [[TaxonRecord|TaxonRecord]] <B>></B>[[NomenclatureAndClassification|NomenclatureAndClassification]] <B> > </B>  [[CommonNames|CommonNamesClass]]  <B>></B>  [[CommonNamesAtomized|CommonNamesAtomizedClass]] <B>></B> CommonName </TD>
 </TR>
 <TR><TD>MinOccurs:</TD>
     <TD>1</TD>
