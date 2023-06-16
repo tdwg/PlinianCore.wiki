@@ -17,18 +17,19 @@ Species geographical  distribution.
 
 > <b>e.g.</b> Spain; Aguascalientas; Alabama; Ambon
 
-> <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
-> #Catalogue#
+> # Catalogue #
 
 > A listing of geographic entities
 
-> <img src='http://img52.imageshack.us/img52/2777/elementkw.jpg' width='26' height='24' />
+<!---  ![](http://img52.imageshack.us/img52/2777/elementkw.jpg) --->
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/element.jpg)
 
 > <b>e.g. </b>
-> Countries ccording to [ISO 3166](https://www.iso.org/obp/ui/#search); World geographical scheme for recording plant distributions (https://github.com/tdwg/prior-standards/tree/master/world-geographical-scheme-for-recording-plant-distributions)
+> Countries according to [ISO 3166](https://www.iso.org/obp/ui/#search); [World geographical scheme for recording plant distributions](https://github.com/tdwg/prior-standards/tree/master/world-geographical-scheme-for-recording-plant-distributions)
 
-> <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 <BR />
 
@@ -83,7 +84,7 @@ Species geographical  distribution.
 
 > Ancillary information for each DistributionAtomized element.
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
