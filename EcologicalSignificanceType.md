@@ -5,7 +5,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p146.png)
 
 
-##Atomized branch##
+## Atomized branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -26,9 +26,9 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 |Ecosystem services|Pollinator|
 
 > <b>References:</b>
-- Martínez Ramos, M. 2008. Grupos funcionales, en Capital natural de México, vol. I: Conocimiento actual de la biodiver¬sidad. Conabio, México, pp. 365-412.
+- Martínez Ramos, M. 2008. Grupos funcionales, en Capital natural de México, vol. I: Conocimiento actual de la biodiversidad. Conabio, México, pp. 365-412.
 
-> <b>Type:</b> [DetailType] (https://github.com/tdwg/PlinianCore/wiki/DetailType)
+> <b>Type:</b> [DetailType](https://github.com/tdwg/PlinianCore/wiki/DetailType)
 
 > # AncillaryData #
 
@@ -36,11 +36,11 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 > Ancillary information of the EcologicalSignificanceAtomized element.
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
-##Unstructured branch##
+## Unstructured branch ##
 
 ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/sequence.jpg)
 
@@ -52,7 +52,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 >They are vital within their ecosystem for the production of oxygen and organic material and they support numerous animal species that utilise them as a site for breeding, feeding and shelter.
 
-> <b>Type:</b> [NormalString] (https://github.com/tdwg/PlinianCore/wiki/NormalString)
+> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
 > # AncillaryData #
 
@@ -60,7 +60,7 @@ Role of the species in ecosystems. Could be referred to its position in food cha
 
 > Ancillary information of the EcologicalSignificanceUnstructured element.
 
-> <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+> <b>Type:</b> [AncillaryDataType](https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
 
 <BR />
 
