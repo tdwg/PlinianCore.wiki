@@ -3,7 +3,7 @@
 
 > [About Plinian Core](https://github.com/tdwg/PlinianCore/wiki/About)
 
- <b>Abstract Model [Current v3.2.2.4 ] </b>
+ <b>Abstract Model [Current v3.2.2.7] </b>
 
 > Available at: https://github.com/tdwg/PlinianCore/tree/master/xsd/abstract%20models/stable%20version<BR />
 
