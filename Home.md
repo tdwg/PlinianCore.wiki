@@ -18,7 +18,7 @@
 
 > <b>- <a href='http://www.conabio.gob.mx/'>CONABIO</a>:</b> [AP_CONABIO_v3.2.1](https://raw.githubusercontent.com/tdwg/PlinianCore/master/xsd/application%20profiles/stable%20version/PliC3.2.1_AP_CONABIO.xsd)
 
-> <b>Documentation AM v3.2.1: </b>[Flat format](http://htmlpreview.github.io/?https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index.html) 
+> <b>Documentation AM v3.2.1: </b>[Flat format](http://htmlpreview.github.io/?https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index.html) Deprecated!
 
 > <b>Poster:</b> [posterTDWG2013](http://purl.org/pliniancore/posterTDWG2013) - Florence <br/>
 > <b>Poster:</b> [posterTDWG2016](https://www.gbif.es/wp-content/uploads/2017/12/PosterPlinianCore3-TDWGCostaRica16.pdf)  - Costa Rica
