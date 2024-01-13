@@ -2,11 +2,11 @@
 
 Mutual or reciprocal actions or influences.  For example, predation, parasitism, mutualism, etc.  Relations with products grown and stored by man (plagues) are also included.
 
-![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p165.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p165_new.png)
 
 
 
-> # InteractionSpecies #
+> # SpeciesInteraction #
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
@@ -21,7 +21,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > <b> Type:</b> [ResourceRelationShipType](https://github.com/tdwg/PlinianCore/wiki/ResourceRelationShipType)
 
-> # InteractionSpeciesType #
+> # SpeciesInteractionType #
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/infinito.jpg)
 
@@ -31,7 +31,7 @@ Mutual or reciprocal actions or influences.  For example, predation, parasitism,
 
 > <b>e.g.</b>
 
-* InteractionSpeciesType:  "ecological role" . Others could be "food chain" and associate terms: feeds on, parasites, decomposes,…) 
+* SpeciesInteractionType:  "ecological role" . Others could be "food chain" and associate terms: feeds on, parasites, decomposes,…) 
 >
 
 > <b> Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
