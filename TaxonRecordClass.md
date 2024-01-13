@@ -3,7 +3,7 @@
 Container for all elements pertaining a certain view or instance of a taxon, for instance, Festuca glauca Vill. as in Flora iberica, or Panthera onca as in https://enciclovida.mx/especies/34460-panthera-onca
 
  
-![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p100.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p100_new.png)
 
 <h3><b>Legend:</b></h3>
 
