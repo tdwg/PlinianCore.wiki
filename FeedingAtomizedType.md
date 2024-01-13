@@ -2,26 +2,8 @@
 
 List of areas structured and categorized the degree of safety.
 
-![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p152.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p152_new.png)
 
-
-
-# type #
-
-> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
-
-> Primary diet source. 
-
-> A <b>controlled vocabulary</b> is recommended.
-
-> <b>e.g.</b> Autotrophs, Heterotrophs-Herbivores, Heterotrophs-Carnivores, Heterotrophs-Omnivores, Heterotrophs-Saprophagous, Heterotrophs-Detitivores...
-
-> <b>References</b>
-> - Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA.<br>
-> - Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: <a href='http://dicciomed.eusal.es'>http://dicciomed.eusal.es</a>. Fecha de consulta 15/08/2012.<br>
-> - Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.<br>
-> - Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión ¬¬Nacional para el Conocimiento y Uso de la Biodiversidad.<br>
-> - Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.<br></li></ul>
 
 > # Trophic#
 
@@ -55,6 +37,7 @@ List of areas structured and categorized the degree of safety.
 >> An occasional scavenger.
 
 >> <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
+<BR />
 
 > # AncillaryData #
 
@@ -63,6 +46,24 @@ List of areas structured and categorized the degree of safety.
 > Ancillary information for each FeedingAtomized element.
 
 > <b>Type:</b> [AncillaryDataType] (https://github.com/tdwg/PlinianCore/wiki/AncillaryDataType)
+
+# FeedingType #
+
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
+
+> Primary diet source. 
+
+> A <b>controlled vocabulary</b> is recommended.
+
+> <b>e.g.</b> Autotrophs, Heterotrophs-Herbivores, Heterotrophs-Carnivores, Heterotrophs-Omnivores, Heterotrophs-Saprophagous, Heterotrophs-Detitivores...
+
+> <b>References</b>
+> - Campbell, N. A., J. B. Reece, et al. 1999. Biology. Addison Wesley Longman, Inc. Menlo Park, CA.<br>
+> - Gabaudan, F. C. and J. Ureña Bracero. 2011. Diccionario médico-biológico, histórico y etimológico. Ediciones Universidad de Salamanca. Disponible en línea en: <a href='http://dicciomed.eusal.es'>http://dicciomed.eusal.es</a>. Fecha de consulta 15/08/2012.<br>
+> - Lawrence, E. E. 2003. Diccionario Akal de Términos biológicos. Madrid, España, Akal.<br>
+> - Martínez-Ramos, M. 2008. Grupos Funcionales. In J. Soberón, G. Halffter and J. Llorente Bousquets (Eds.), Capital Natural de México Vol. I, pp. 365-412. México Comisión ¬¬Nacional para el Conocimiento y Uso de la Biodiversidad.<br>
+> - Sadava D., D. M. Hills, et al. 2011. Life, the science of biology. Sinauer Associates Inc., Gordonsville USA.<br></li></ul>
+
 
 <BR />
 
