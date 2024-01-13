@@ -3,7 +3,7 @@
 Basic information to identify the record.
 
 
-![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p120.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p120_new.png)
 
 
 > # TaxonRecordID #
@@ -15,6 +15,14 @@ Basic information to identify the record.
 > <b>e.g.</b> "8fa58e08-08de-4ac1-b69c-1235340b7001", "32567", "http://species.gbif.org/abies_alba_1753", "urn:lsid:gbif.org:usages:32567"
 
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
+
+> # nameAccordingTo #
+
+> ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
+
+> <b>Quick Reference:</b> http://rs.tdwg.org/dwc/terms/nameAccordingTo
+
+> <b>Type:</b> http://rs.tdwg.org/dwc/terms/Taxon
 
 > # taxonConceptID #
 
@@ -40,7 +48,7 @@ Basic information to identify the record.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
-> General description of the taxon. This concept could point out any information about the taxon.  Its main goal is summarize the most relevant  or attractive characteristics of this taxon to the general public.
+> A brief summary of the most relevant or attractive features of this taxon to the general public. Could point to any kind of information. Example: Blue whale is the largest mammal in the world.
 
 > <b>e.g.</b>
 > A mottled bluish-grey rorqual which is the largest living animal and reaches lengths of up to 27 m [Balaenoptera musculus]
