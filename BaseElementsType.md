@@ -48,10 +48,10 @@ Basic information to identify the record.
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
-> A brief summary of the most relevant or attractive features of this taxon to the general public. Could point to any kind of information. Example: Blue whale is the largest mammal in the world.
+> A brief summary of the most relevant or attractive features of this taxon to the general public. Could point to any kind of information.
 
 > <b>e.g.</b>
-> A mottled bluish-grey rorqual which is the largest living animal and reaches lengths of up to 27 m [Balaenoptera musculus]
+> Blue whale is the largest mammal in the world.
 >
 > <b>Type:</b> [NormalString](https://github.com/tdwg/PlinianCore/wiki/NormalString)
 
