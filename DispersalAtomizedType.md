@@ -2,7 +2,7 @@
 
 The permanent spreading of individuals away from each other not including return. Dispersal determines the range over which genetic mixing occurs, and thus, the degree of homogeneity and inbreeding in a population.
 
-![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p136.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p136_new.png)
 
 
 
@@ -14,7 +14,7 @@ The permanent spreading of individuals away from each other not including return
 
 > <b>Type:</b> [MeasurementOrFactType](https://github.com/tdwg/PlinianCore/wiki/MeasurementOrFactType)
 
-> # Type #
+> # DispersalMeans #
 
 > ![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/images/optional.jpg)
 
