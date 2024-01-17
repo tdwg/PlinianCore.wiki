@@ -20,7 +20,7 @@
 
 > <b>Documentation AM v3.2.1: </b>[Flat format](http://htmlpreview.github.io/?https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index.html) Deprecated!
 
-> <b>Poster:</b> [posterTDWG2013](http://purl.org/pliniancore/posterTDWG2013) - Florence <br/>
+> <b>Poster:</b> [posterTDWG2013](https://www.gbif.es/wp-content/uploads/2024/01/posterPlinianCoreTDWG-FlorenciaFinal.pdf) - Florence <br/>
 > <b>Poster:</b> [posterTDWG2016](https://www.gbif.es/wp-content/uploads/2017/12/PosterPlinianCore3-TDWGCostaRica16.pdf)  - Costa Rica
 
 You can find the Plinian Core terms with their documentation and how they are organized using the index on the side. 
