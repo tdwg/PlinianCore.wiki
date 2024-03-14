@@ -5,7 +5,7 @@
 
  <b>Abstract Model [Current v3.2.2.7] </b>
 
-> Available at: https://github.com/tdwg/PlinianCore/tree/master/xsd/abstract%20models/stable%20version<BR />
+> Available at: [xsd abstract-model stable-version](https://github.com/tdwg/PlinianCore//tree/master/xsd/abstract%20models/stable%20version)<BR />
 
 > In order to validate the abstract model schema, some additional schemas are needed. These are also available at the same location.
 
