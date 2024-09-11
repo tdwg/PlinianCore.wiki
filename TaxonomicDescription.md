@@ -4,7 +4,7 @@ Description of Taxon: Brief description, Full description, Identification keys a
 
 > **Type:** [TaxonomicDescriptionType](https://github.com/tdwg/PlinianCore/wiki/TaxonomicDescriptionType)
 
-![](https://raw.githubusercontent.com/tdwg/PlinianCore/masterdoc/index_p98.png)
+![](https://raw.githubusercontent.com/tdwg/PlinianCore/master/doc/index_p98.png)
 
 <h3><b>Legend:</b></h3>  
 
